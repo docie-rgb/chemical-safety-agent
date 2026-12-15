@@ -4,8 +4,8 @@
  "models": [
   {"provider": "gemini", "model": "gemini-3.6-flash", "rpm": null, "tpm_input": null, "rpd": null, "tpd": null,
    "verified_by_owner": false, "source": "owner to fill from AI Studio rate-limit page"},
-  {"provider": "gemini", "model": "gemini-3.5-flash-lite", "rpm": null, "tpm_input": null, "rpd": null, "tpd": null,
-   "verified_by_owner": false, "source": "owner to fill from AI Studio rate-limit page"},
+  {"provider": "gemini", "model": "gemini-3.5-flash-lite", "rpm": 12, "tpm_input": 200000, "rpd": 400, "tpd": null,
+   "verified_by_owner": true, "source": "AI Studio rate-limit page, Free tier, verified by owner 2026-12-15: RPM 15, TPM 250000, RPD 500, TPD not displayed. App limits set below provider limits."},
   {"provider": "ollama", "model": "qwen3.5:4b", "rpm": null, "tpm_input": null, "rpd": null, "tpd": null,
    "verified_by_owner": true, "source": "local — no provider quota; workflow limits still apply"}
  ],
