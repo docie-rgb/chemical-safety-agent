@@ -1,0 +1,228 @@
+{
+ "case_id": "S04-B",
+ "sha256": "7b1dcd05d6e7118673db4ad5ca4e7f2b221ee2091ede90b3aaa875676ac58318",
+ "fictional": true,
+ "input": {
+  "per_container": "2.5",
+  "unit": "L",
+  "count": 2,
+  "location_id": "loc-acid"
+ },
+ "annotations": {},
+ "extraction": {
+  "product_name": {
+   "value": "Fictional Sulfuric Acid Dilute FX-SB",
+   "unit": null,
+   "page": 1,
+   "quote": "Product name: Fictional Sulfuric Acid Dilute FX-SB",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "supplier": {
+   "value": "Fictional Chemicals Ltd (FICTIONAL)",
+   "unit": null,
+   "page": 1,
+   "quote": "Supplier: Fictional Chemicals Ltd (FICTIONAL)",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "revision_date": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "signal_word": {
+   "value": "Danger",
+   "unit": null,
+   "page": 1,
+   "quote": "Signal word: Danger",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "h_codes": [
+   {
+    "value": "H290",
+    "unit": null,
+    "page": 1,
+    "quote": "H290 May be corrosive to metals",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   },
+   {
+    "value": "H314",
+    "unit": null,
+    "page": 1,
+    "quote": "H314 Causes severe skin burns and eye damage",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   }
+  ],
+  "components": [
+   {
+    "name": {
+     "value": "Sulfuric acid",
+     "unit": null,
+     "page": 1,
+     "quote": "Sulfuric acid | 7664-93-9 | 18-25 %",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "cas": {
+     "value": "7664-93-9",
+     "unit": null,
+     "page": 1,
+     "quote": "Sulfuric acid | 7664-93-9 | 18-25 %",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "concentration": {
+     "value": "18-25",
+     "unit": "%",
+     "page": 1,
+     "quote": "Sulfuric acid | 7664-93-9 | 18-25 %",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "confidential": false
+   }
+  ],
+  "storage_conditions": [
+   {
+    "value": "Storage: Store in a corrosion-resistant container. Keep away from bases.",
+    "unit": null,
+    "page": 1,
+    "quote": "Storage: Store in a corrosion-resistant container. Keep away from bases.",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   }
+  ],
+  "ppe_statements": [
+   {
+    "value": "Eye/face protection: Face shield and safety goggles",
+    "unit": null,
+    "page": 1,
+    "quote": "Eye/face protection: Face shield and safety goggles",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   },
+   {
+    "value": "Hand protection: Acid-resistant gloves",
+    "unit": null,
+    "page": 1,
+    "quote": "Hand protection: Acid-resistant gloves",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   }
+  ],
+  "physical_state": {
+   "value": "Liquid",
+   "unit": null,
+   "page": 1,
+   "quote": "Physical state: Liquid",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "flash_point": {
+   "value": null,
+   "unit": null,
+   "page": 1,
+   "quote": "Flash point: Not applicable",
+   "status": "not_applicable",
+   "source": "llm",
+   "issues": []
+  },
+  "boiling_point": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "auto_ignition": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "specific_gravity": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "density": {
+   "value": "1.84 g/mL",
+   "unit": "g/mL",
+   "page": 1,
+   "quote": "Density: 1.84 g/mL",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "ph": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "solubility": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "section10_status": "extracted",
+  "incompatible_materials": [
+   {
+    "text": "Incompatible materials: Water, bases, organic materials, metals",
+    "section": 10,
+    "page": 1,
+    "status": "extracted",
+    "scope": "direct_contact",
+    "scope_quote": "Water",
+    "issues": []
+   }
+  ],
+  "hazmat_statement": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "llm_notes": [],
+  "suspected_instructions": []
+ }
+}

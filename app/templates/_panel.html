@@ -1,0 +1,52 @@
+{% set active = ctx.state in ['created','extracting','validating','reviewing','approved','registering','generating_documents'] %}
+<div data-active="{{ 1 if active else 0 }}"></div>
+<div class="banner mode-{{ ctx.mode }}">{{ labels[ctx.mode] }}</div>
+<div class="card"><b>상태:</b> <span class="tag">{{ ctx.state }}</span> {% if active %}<span class="muted">처리 중…</span>{% endif %}
+{% if ctx.error %}<p class="err">{{ ctx.error }}</p>{% endif %}
+<p class="muted">필수 체크리스트: {% for k, v in ctx.checklist.items() %}<span class="tag {{ 'met' if v=='done' else 'review_required' if v=='stale' else '' }}">{{ k }}:{{ v }}</span> {% endfor %}</p>
+{% if ctx.injection %}<p class="err">문서 안에서 지시문으로 보이는 글 {{ ctx.injection|length }}건 — 데이터로만 취급하고 따르지 않음</p>{% endif %}
+{% if ctx.state not in ['completed','cancelled','failed','blocked'] %}<form method="post" action="/runs/{{ ctx.run_id }}/cancel"><input type="hidden" name="csrf" value="{{ sess.csrf }}"><button>실행 취소</button></form>{% endif %}
+</div>
+
+{% if ctx.request.external_permitted() %}<div class="banner mode-mock">외부 전송 허용됨 ({{ ctx.request.data_class }}) — {% if ctx.escalated %}외부 모델로 보낸 항목: {{ ctx.escalated|join(', ') }}{% else %}아직 외부 전송 없음{% endif %}</div>{% elif ctx.mode == 'hybrid' %}<div class="banner mode-local">외부 전송 허용 없음 — 로컬 모델만 사용</div>{% endif %}
+{% if ctx.state == 'waiting_for_quota' %}
+<div class="card"><h3>API 한도 대기</h3><p>{{ ctx.quota_wait.kind }} — {{ ctx.quota_wait.detail }}</p><p class="muted">진행 상태는 저장되어 있습니다. 재설정 예정: {{ ctx.quota_wait.retry_after or '알 수 없음' }}. 유료 결제로 한도를 넘지 않습니다.</p>
+<form method="post" action="/runs/{{ ctx.run_id }}/resume_quota"><input type="hidden" name="csrf" value="{{ sess.csrf }}"><button>다시 시도</button></form></div>{% endif %}
+
+{% if ctx.state == 'waiting_for_input' %}
+<div class="card"><h3>확인이 필요합니다</h3><form method="post" action="/runs/{{ ctx.run_id }}/answer"><input type="hidden" name="csrf" value="{{ sess.csrf }}">
+{% for q in ctx.questions %}<p><b>{{ q.prompt }}</b><br><span class="muted">이유: {{ q.reason }}</span><br>
+{% if q.kind == 'choice' %}<select name="q:{{ q.qid }}">{% for c in q.choices %}<option value="{{ c }}">{{ c }}</option>{% endfor %}</select>
+{% elif q.field == 'components' %}<textarea name="q:{{ q.qid }}" rows="3" cols="60"></textarea>{% else %}<input name="q:{{ q.qid }}" size="40">{% endif %}</p>{% endfor %}
+<button>제출</button></form></div>{% endif %}
+
+{% if ctx.classification %}
+<div class="card"><h3>분류 후보 (체계별 분리 · 자동 확정 아님)</h3><table>
+<tr><th>GHS (SDS 제2항)</th><td>{{ ctx.classification.ghs_h_codes|join(', ') }}</td></tr>
+{% for c in ctx.classification.kr_hazmat %}<tr><th>위험물안전관리법</th><td><span class="tag {{ c.status }}">{{ c.status }}</span> {{ c.label }}<div class="muted">{{ c.basis|join('; ') }} {{ c.missing|join(', ') }}</div></td></tr>{% endfor %}
+{% for c in ctx.classification.kr_osh %}<tr><th>안전보건규칙 별표 1</th><td><span class="tag {{ c.status }}">{{ c.status }}</span> {{ c.label }}<div class="muted">{{ c.review_reasons|join('; ') }}</div></td></tr>{% endfor %}
+</table>{% for n in ctx.classification.notes %}<p class="muted">{{ n }}</p>{% endfor %}</div>{% endif %}
+
+{% if ctx.quantity %}<div class="card"><h3>수량·지정수량 배수</h3><p>총량 {{ ctx.quantity.total }}</p><table>
+{% for q in ctx.quantity.dq %}<tr><td>{{ q.variant or q.item_id }}</td><td>지정수량 {{ q.dq }}</td><td>{{ q.multiple or '보류' }}</td><td class="muted">{{ q.held_reason or '' }} {{ q.notes|join('; ') }}</td></tr>{% endfor %}</table>
+{% if ctx.quantity.note %}<p class="muted">{{ ctx.quantity.note }}</p>{% endif %}</div>{% endif %}
+
+{% if ctx.compatibility %}<div class="card"><h3>보관 혼재 검토 <span class="tag {{ ctx.compatibility.overall }}">{{ ctx.compatibility.overall }}</span></h3>
+<p class="muted">전략 {{ ctx.compatibility.strategy }} · '충돌 미발견'은 안전함을 뜻하지 않습니다. {{ ctx.compatibility.scope_note or '' }}</p><table>
+{% for p in ctx.compatibility.pairs %}{% for f in p.findings %}<tr><td>{{ p.existing_product }}</td><td><span class="tag {{ f.result }}">{{ f.result }}</span></td><td>{{ f.detail }}{% if f.evidence %}<div class="muted">근거: {{ f.evidence.text if f.evidence.text is defined else f.evidence }}</div>{% endif %}</td></tr>{% endfor %}{% endfor %}
+{% for f in ctx.compatibility.location_findings %}<tr><td>장소</td><td><span class="tag {{ f.result }}">{{ f.result }}</span></td><td>{{ f.detail }}</td></tr>{% endfor %}</table>
+{% if ctx.state in ['waiting_for_approval','reviewing','waiting_for_input'] %}<form method="post" action="/runs/{{ ctx.run_id }}/location"><input type="hidden" name="csrf" value="{{ sess.csrf }}">보관 장소 변경:
+<select name="location_id">{% for l in locs %}<option value="{{ l.id }}" {% if l.id == ctx.request.location_id %}selected{% endif %}>{{ l.name }}</option>{% endfor %}</select><button>변경 후 재검토</button></form>{% endif %}</div>{% endif %}
+
+{% if ctx.signs %}<div class="card"><h3>안전보건표지 후보</h3><table>{% for s in ctx.signs %}<tr><td>{{ s.sign_no }}</td><td>{{ s.official_name }}</td><td>{{ s.candidate_type }}{% if s.requires_conditions %}<div class="muted">확인 조건: {{ s.requires_conditions|join('; ') }}</div>{% endif %}</td><td class="muted">{{ s.reasons|join('; ') }}</td></tr>{% endfor %}</table>
+<p class="muted">표지 치수는 최소값 계산이며 최종 적합 판정이 아닙니다.</p></div>{% endif %}
+
+{% if ctx.state == 'waiting_for_approval' %}
+<div class="card"><h3>승인</h3><p>패키지 해시 <code>{{ ctx.package_hash }}</code></p>
+{% if sess.role in ['approver','admin'] %}<form method="post" action="/runs/{{ ctx.run_id }}/decision"><input type="hidden" name="csrf" value="{{ sess.csrf }}"><input type="hidden" name="package_hash" value="{{ ctx.package_hash }}">
+의견 <input name="comment" size="50"><br><button name="decision" value="approved">승인 → 등록·문서 생성</button> <button name="decision" value="changes_requested">수정 요청</button> <button name="decision" value="rejected">반려</button></form>
+{% else %}<p class="muted">승인자 계정으로 로그인해야 승인할 수 있습니다.</p>{% endif %}</div>{% endif %}
+
+{% if docs %}<div class="card"><h3>생성 문서</h3><table>{% for d in docs %}<tr><td>{{ d.kind }}</td><td><span class="tag">{{ d.status }}</span></td><td>{% if d.status == 'verified' %}<a href="/documents/{{ d.id }}">{{ d.filename }}</a>{% endif %}</td></tr>{% endfor %}</table></div>{% endif %}
+
+<div class="card"><h3>실행 기록 (trace)</h3><table>{% for e in events %}<tr><td>{{ e.seq }}</td><td>{{ e.kind }}</td><td>{{ e.name }}</td><td class="muted">{% if e.kind == 'tool_call' %}{{ e.payload.summary }}{% elif e.kind == 'guard' %}{{ 'OK' if e.payload.ok else '거부 ' ~ e.payload.code ~ ' ' ~ e.payload.reason }} [{{ e.payload.source }}] {{ e.payload.purpose }}{% elif e.kind == 'llm_call' %}{{ e.payload.mode }} {{ e.payload.provider }}:{{ e.payload.model }} in {{ e.payload.input_tokens }} / out {{ e.payload.output_tokens }} · {{ e.payload.latency_ms }} ms{% if e.payload.external_transmission %} · <b>외부 전송</b>{% endif %}{% if e.payload.replayed %} · 기록 재생{% endif %} · {{ e.payload.status }}{% else %}{{ e.payload.reason or '' }}{% endif %}</td></tr>{% endfor %}</table></div>

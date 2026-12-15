@@ -1,0 +1,19 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>Chemical Safety Agent</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{font-family:"Noto Sans KR","Malgun Gothic",sans-serif;margin:0;color:#1b1b1b;background:#f6f6f4}
+header{background:#22313f;color:#fff;padding:10px 20px;display:flex;justify-content:space-between}
+header a{color:#fff}main{max-width:1100px;margin:20px auto;padding:0 16px}
+.banner{padding:8px 12px;border-radius:4px;margin:8px 0;font-weight:600}
+.mode-mock,.mode-demo{background:#fff3cd;border:1px solid #e0c36a}.mode-live,.mode-local{background:#dff0d8;border:1px solid #8cc38c}
+.card{background:#fff;border:1px solid #ddd;border-radius:6px;padding:14px 16px;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid #eee;padding:5px 6px;text-align:left;vertical-align:top}
+.err{color:#a00}.muted{color:#666;font-size:13px}.tag{display:inline-block;padding:1px 6px;border-radius:3px;font-size:12px;background:#eee}
+.conflict_detected{background:#f8d7da}.conditional_review,.review_required,.insufficient_data{background:#fff3cd}.no_conflict_detected,.met{background:#e2e3e5}
+code{font-size:12px;word-break:break-all}button{padding:6px 14px}
+</style></head><body>
+<header><b>Chemical Safety Agent</b><span>{% if sess %}{{ sess.name }} ({{ sess.role }}) · <a href="/">실행 목록</a>{% endif %}</span></header>
+<main><div class="banner mode-demo" role="note">교육용 개념 증명(PoC) — 모두의연구소 과제용입니다. 법정 판정이나 안전 확인을 대신하지 않으며, 모든 결과는 담당자 검토가 필요합니다.
+모드: <b>Local</b> 로컬 모델(외부 전송 없음) · <b>Cloud</b> Gemini 무료 등급 실제 호출 · <b>Recorded Demo</b> 기록된 실제 실행 재생(이번 실행에서 모델 호출 없음, 원 실행 공급자 표시) · <b>Mock</b> 시험용 대역(모델 아님)</div>
+{% block body %}{% endblock %}</main>
+<script src="/static/poll.js"></script></body></html>

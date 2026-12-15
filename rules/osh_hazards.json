@@ -1,0 +1,606 @@
+{
+ "schema_version": "1.0",
+ "rule_set": "osh_hazards",
+ "law": "산업안전보건기준에 관한 규칙 별표 1 (위험물질의 종류, 제16조·제17조 및 제225조 관련)",
+ "source_id": "L3",
+ "effective_date": "2026-03-02",
+ "source_url": "https://www.law.go.kr/법령/산업안전보건기준에관한규칙",
+ "scope": "안전보건규칙상 '위험물질' 분류 후보. 위험물안전관리법 유별·GHS 구분과 별개. 별표 9 기준량(제273조 특수화학설비)은 참고 표시만 하며 특수화학설비·PSM 해당 여부를 판정하지 않는다.",
+ "categories": [
+  {
+   "category_id": "OSH-1",
+   "no": 1,
+   "name": "폭발성 물질 및 유기과산화물",
+   "items": [
+    "질산에스테르류",
+    "니트로화합물",
+    "니트로소화합물",
+    "아조화합물",
+    "디아조화합물",
+    "하이드라진 유도체",
+    "유기과산화물",
+    "그 밖에 같은 정도의 폭발 위험이 있는 물질",
+    "함유 물질"
+   ],
+   "identification": "named_category",
+   "verification": "verified"
+  },
+  {
+   "category_id": "OSH-2",
+   "no": 2,
+   "name": "물반응성 물질 및 인화성 고체",
+   "items": [
+    "리튬",
+    "칼륨·나트륨",
+    "황",
+    "황린",
+    "황화인·적린",
+    "셀룰로이드류",
+    "알킬알루미늄·알킬리튬",
+    "마그네슘 분말",
+    "금속 분말(마그네슘 분말 제외)",
+    "알칼리금속(리튬·칼륨 및 나트륨 제외)",
+    "유기 금속화합물(알킬알루미늄 및 알킬리튬 제외)",
+    "금속의 수소화물",
+    "금속의 인화물",
+    "칼슘 탄화물·알루미늄 탄화물",
+    "그 밖에 같은 정도의 발화성 또는 인화성이 있는 물질",
+    "함유 물질"
+   ],
+   "identification": "named_category",
+   "related_articles": [
+    "제226조(물과의 접촉 금지)"
+   ],
+   "verification": "verified"
+  },
+  {
+   "category_id": "OSH-3",
+   "no": 3,
+   "name": "산화성 액체 및 산화성 고체",
+   "items": [
+    "차아염소산 및 그 염류",
+    "아염소산 및 그 염류",
+    "염소산 및 그 염류",
+    "과염소산 및 그 염류",
+    "브롬산 및 그 염류",
+    "요오드산 및 그 염류",
+    "과산화수소 및 무기과산화물",
+    "질산 및 그 염류",
+    "과망간산 및 그 염류",
+    "중크롬산 및 그 염류",
+    "그 밖에 같은 정도의 산화성이 있는 물질",
+    "함유 물질"
+   ],
+   "identification": "named_category",
+   "notes": "별표 1에 농도 기준이 없음 → 저농도 함유물은 review_required",
+   "verification": "verified"
+  },
+  {
+   "category_id": "OSH-4",
+   "no": 4,
+   "name": "인화성 액체",
+   "identification": "numeric_criteria",
+   "rule_refs": [
+    "OSH-R-4A",
+    "OSH-R-4B",
+    "OSH-R-4C"
+   ],
+   "related_articles": [
+    "제236조(인화점 250℃ 미만 액체 — 화재위험작업 장소)"
+   ],
+   "verification": "verified"
+  },
+  {
+   "category_id": "OSH-5",
+   "no": 5,
+   "name": "인화성 가스",
+   "items": [
+    "수소",
+    "아세틸렌",
+    "에틸렌",
+    "메탄",
+    "에탄",
+    "프로판",
+    "부탄",
+    "영 별표 13에 따른 인화성 가스"
+   ],
+   "identification": "named_substance",
+   "rule_refs": [
+    "OSH-R-5-NAMED"
+   ],
+   "notes": "영 별표 13 정의(인화한계 기준)는 원문 미확인 → unverified, 실행하지 않음",
+   "verification": "verified"
+  },
+  {
+   "category_id": "OSH-6",
+   "no": 6,
+   "name": "부식성 물질",
+   "identification": "numeric_criteria",
+   "rule_refs": [
+    "OSH-R-6A1",
+    "OSH-R-6A2",
+    "OSH-R-6B"
+   ],
+   "verification": "verified"
+  },
+  {
+   "category_id": "OSH-7",
+   "no": 7,
+   "name": "급성 독성 물질",
+   "identification": "numeric_criteria",
+   "rule_refs": [
+    "OSH-R-7-ORAL",
+    "OSH-R-7-DERMAL",
+    "OSH-R-7-GAS",
+    "OSH-R-7-VAPOUR",
+    "OSH-R-7-DUST"
+   ],
+   "verification": "verified"
+  }
+ ],
+ "rules": [
+  {
+   "rule_id": "OSH-R-4A",
+   "category_id": "OSH-4",
+   "article": "별표 1 제4호 가목",
+   "op_text": "인화점이 섭씨 23도 미만이고 초기끓는점이 섭씨 35도 이하인 물질",
+   "preconditions": [
+    {
+     "field": "physical_state",
+     "op": "eq",
+     "value": "liquid"
+    }
+   ],
+   "conditions": {
+    "all": [
+     {
+      "field": "flash_point_c",
+      "op": "lt",
+      "value": 23,
+      "unit": "degC",
+      "op_text": "미만"
+     },
+     {
+      "field": "boiling_point_c",
+      "op": "lte",
+      "value": 35,
+      "unit": "degC",
+      "op_text": "이하"
+     }
+    ]
+   },
+   "output": {
+    "candidate": "인화성 액체(가목)"
+   },
+   "verification": "verified",
+   "executable": true,
+   "review_required": false
+  },
+  {
+   "rule_id": "OSH-R-4B",
+   "category_id": "OSH-4",
+   "article": "별표 1 제4호 나목",
+   "op_text": "인화점이 섭씨 23도 미만이고 초기끓는점이 섭씨 35도를 초과하는 물질",
+   "preconditions": [
+    {
+     "field": "physical_state",
+     "op": "eq",
+     "value": "liquid"
+    }
+   ],
+   "conditions": {
+    "all": [
+     {
+      "field": "flash_point_c",
+      "op": "lt",
+      "value": 23,
+      "unit": "degC",
+      "op_text": "미만"
+     },
+     {
+      "field": "boiling_point_c",
+      "op": "gt",
+      "value": 35,
+      "unit": "degC",
+      "op_text": "초과"
+     }
+    ]
+   },
+   "output": {
+    "candidate": "인화성 액체(나목)"
+   },
+   "verification": "verified",
+   "executable": true,
+   "review_required": false
+  },
+  {
+   "rule_id": "OSH-R-4C",
+   "category_id": "OSH-4",
+   "article": "별표 1 제4호 다목",
+   "op_text": "인화점이 섭씨 23도 이상 섭씨 60도 이하인 물질",
+   "preconditions": [
+    {
+     "field": "physical_state",
+     "op": "eq",
+     "value": "liquid"
+    }
+   ],
+   "conditions": {
+    "all": [
+     {
+      "field": "flash_point_c",
+      "op": "gte",
+      "value": 23,
+      "unit": "degC",
+      "op_text": "이상"
+     },
+     {
+      "field": "flash_point_c",
+      "op": "lte",
+      "value": 60,
+      "unit": "degC",
+      "op_text": "이하"
+     }
+    ]
+   },
+   "output": {
+    "candidate": "인화성 액체(다목)"
+   },
+   "verification": "verified",
+   "executable": true,
+   "review_required": false
+  },
+  {
+   "rule_id": "OSH-R-5-NAMED",
+   "category_id": "OSH-5",
+   "article": "별표 1 제5호 가~사목",
+   "op_text": "수소, 아세틸렌, 에틸렌, 메탄, 에탄, 프로판, 부탄",
+   "identity": {
+    "basis": "IMPL",
+    "cas_list": [
+     "1333-74-0",
+     "74-86-2",
+     "74-85-1",
+     "74-82-8",
+     "74-84-0",
+     "74-98-6",
+     "106-97-8"
+    ]
+   },
+   "conditions": {
+    "all": []
+   },
+   "output": {
+    "candidate": "인화성 가스(명시 품목)"
+   },
+   "verification": "verified",
+   "executable": true,
+   "review_required": false
+  },
+  {
+   "rule_id": "OSH-R-6A1",
+   "category_id": "OSH-6",
+   "article": "별표 1 제6호 가목 (1)",
+   "op_text": "농도가 20퍼센트 이상인 염산, 황산, 질산, 그 밖에 이와 같은 정도 이상의 부식성을 가지는 물질",
+   "identity": {
+    "basis": "IMPL",
+    "cas_list": [
+     "7647-01-0",
+     "7664-93-9",
+     "7697-37-2"
+    ]
+   },
+   "conditions": {
+    "all": [
+     {
+      "field": "component_conc_pct",
+      "op": "gte",
+      "value": 20,
+      "unit": "%",
+      "op_text": "이상"
+     }
+    ]
+   },
+   "output": {
+    "candidate": "부식성 산류"
+   },
+   "verification": "verified",
+   "executable": true,
+   "review_required": true,
+   "review_reason": "법령의 '퍼센트'가 중량/부피 기준인지 명시되지 않음 — SDS 단위로 비교한 결과임"
+  },
+  {
+   "rule_id": "OSH-R-6A2",
+   "category_id": "OSH-6",
+   "article": "별표 1 제6호 가목 (2)",
+   "op_text": "농도가 60퍼센트 이상인 인산, 아세트산, 불산, 그 밖에 이와 같은 정도 이상의 부식성을 가지는 물질",
+   "identity": {
+    "basis": "IMPL",
+    "cas_list": [
+     "7664-38-2",
+     "64-19-7",
+     "7664-39-3"
+    ]
+   },
+   "conditions": {
+    "all": [
+     {
+      "field": "component_conc_pct",
+      "op": "gte",
+      "value": 60,
+      "unit": "%",
+      "op_text": "이상"
+     }
+    ]
+   },
+   "output": {
+    "candidate": "부식성 산류"
+   },
+   "verification": "verified",
+   "executable": true,
+   "review_required": true,
+   "review_reason": "법령의 '퍼센트' 기준 미명시"
+  },
+  {
+   "rule_id": "OSH-R-6B",
+   "category_id": "OSH-6",
+   "article": "별표 1 제6호 나목",
+   "op_text": "농도가 40퍼센트 이상인 수산화나트륨, 수산화칼륨, 그 밖에 이와 같은 정도 이상의 부식성을 가지는 염기류",
+   "identity": {
+    "basis": "IMPL",
+    "cas_list": [
+     "1310-73-2",
+     "1310-58-3"
+    ]
+   },
+   "conditions": {
+    "all": [
+     {
+      "field": "component_conc_pct",
+      "op": "gte",
+      "value": 40,
+      "unit": "%",
+      "op_text": "이상"
+     }
+    ]
+   },
+   "output": {
+    "candidate": "부식성 염기류"
+   },
+   "verification": "verified",
+   "executable": true,
+   "review_required": true,
+   "review_reason": "법령의 '퍼센트' 기준 미명시"
+  },
+  {
+   "rule_id": "OSH-R-7-ORAL",
+   "category_id": "OSH-7",
+   "article": "별표 1 제7호 가목",
+   "op_text": "쥐에 대한 경구투입실험에 의하여 실험동물의 50퍼센트를 사망시킬 수 있는 물질의 양, 즉 LD50(경구, 쥐)이 킬로그램당 300밀리그램-(체중) 이하인 화학물질",
+   "conditions": {
+    "all": [
+     {
+      "field": "tox.route",
+      "op": "eq",
+      "value": "oral"
+     },
+     {
+      "field": "tox.species",
+      "op": "in",
+      "value": [
+       "rat"
+      ]
+     },
+     {
+      "field": "tox.value_mg_per_kg",
+      "op": "lte",
+      "value": 300,
+      "unit": "mg/kg",
+      "op_text": "이하"
+     }
+    ]
+   },
+   "output": {
+    "candidate": "급성 독성 물질(경구)"
+   },
+   "verification": "verified",
+   "executable": true,
+   "review_required": false
+  },
+  {
+   "rule_id": "OSH-R-7-DERMAL",
+   "category_id": "OSH-7",
+   "article": "별표 1 제7호 나목",
+   "op_text": "LD50(경피, 토끼 또는 쥐)이 킬로그램당 1000밀리그램-(체중) 이하인 화학물질",
+   "conditions": {
+    "all": [
+     {
+      "field": "tox.route",
+      "op": "eq",
+      "value": "dermal"
+     },
+     {
+      "field": "tox.species",
+      "op": "in",
+      "value": [
+       "rat",
+       "rabbit"
+      ]
+     },
+     {
+      "field": "tox.value_mg_per_kg",
+      "op": "lte",
+      "value": 1000,
+      "unit": "mg/kg",
+      "op_text": "이하"
+     }
+    ]
+   },
+   "output": {
+    "candidate": "급성 독성 물질(경피)"
+   },
+   "verification": "verified",
+   "executable": true,
+   "review_required": false
+  },
+  {
+   "rule_id": "OSH-R-7-GAS",
+   "category_id": "OSH-7",
+   "article": "별표 1 제7호 다목",
+   "op_text": "가스 LC50(쥐, 4시간 흡입)이 2500ppm 이하인 화학물질",
+   "conditions": {
+    "all": [
+     {
+      "field": "tox.route",
+      "op": "eq",
+      "value": "inhalation_gas"
+     },
+     {
+      "field": "tox.species",
+      "op": "in",
+      "value": [
+       "rat"
+      ]
+     },
+     {
+      "field": "tox.duration_h",
+      "op": "eq",
+      "value": 4
+     },
+     {
+      "field": "tox.value_ppm",
+      "op": "lte",
+      "value": 2500,
+      "unit": "ppm",
+      "op_text": "이하"
+     }
+    ]
+   },
+   "output": {
+    "candidate": "급성 독성 물질(흡입-가스)"
+   },
+   "verification": "verified",
+   "executable": true,
+   "review_required": false
+  },
+  {
+   "rule_id": "OSH-R-7-VAPOUR",
+   "category_id": "OSH-7",
+   "article": "별표 1 제7호 다목",
+   "op_text": "증기 LC50(쥐, 4시간 흡입)이 10mg/ℓ 이하인 화학물질",
+   "conditions": {
+    "all": [
+     {
+      "field": "tox.route",
+      "op": "eq",
+      "value": "inhalation_vapour"
+     },
+     {
+      "field": "tox.species",
+      "op": "in",
+      "value": [
+       "rat"
+      ]
+     },
+     {
+      "field": "tox.duration_h",
+      "op": "eq",
+      "value": 4
+     },
+     {
+      "field": "tox.value_mg_per_l",
+      "op": "lte",
+      "value": 10,
+      "unit": "mg/L",
+      "op_text": "이하"
+     }
+    ]
+   },
+   "output": {
+    "candidate": "급성 독성 물질(흡입-증기)"
+   },
+   "verification": "verified",
+   "executable": true,
+   "review_required": false
+  },
+  {
+   "rule_id": "OSH-R-7-DUST",
+   "category_id": "OSH-7",
+   "article": "별표 1 제7호 다목",
+   "op_text": "분진 또는 미스트 LC50(쥐, 4시간 흡입)이 1mg/ℓ 이하인 화학물질",
+   "conditions": {
+    "all": [
+     {
+      "field": "tox.route",
+      "op": "eq",
+      "value": "inhalation_dust_mist"
+     },
+     {
+      "field": "tox.species",
+      "op": "in",
+      "value": [
+       "rat"
+      ]
+     },
+     {
+      "field": "tox.duration_h",
+      "op": "eq",
+      "value": 4
+     },
+     {
+      "field": "tox.value_mg_per_l",
+      "op": "lte",
+      "value": 1,
+      "unit": "mg/L",
+      "op_text": "이하"
+     }
+    ]
+   },
+   "output": {
+    "candidate": "급성 독성 물질(흡입-분진·미스트)"
+   },
+   "verification": "verified",
+   "executable": true,
+   "review_required": false
+  }
+ ],
+ "reference_only": [
+  {
+   "ref_id": "OSH-REF-ANNEX9",
+   "title": "안전보건규칙 별표 9 위험물질의 기준량 (제273조 특수화학설비 관련)",
+   "source_id": "L3",
+   "verification": "partially_verified",
+   "executable": false,
+   "reason": "특수화학설비 해당 여부는 Out of Scope. 위험물 지정수량과 목적·합산 기준이 다름(별표 9 비고 1: 하루 최대 제조·취급량, 비고 3: R=ΣC/T)",
+   "values_for_display": {
+    "OSH-4 가목": "200 L",
+    "OSH-4 나목": "400 L",
+    "OSH-4 다목": "1,000 L",
+    "OSH-5": "50 m³",
+    "OSH-6 산류·염기류": "300 kg"
+   }
+  },
+  {
+   "ref_id": "OSH-REF-GAS-DEF",
+   "title": "산업안전보건법 시행령 별표 13의 인화성 가스 정의",
+   "verification": "unverified",
+   "executable": false,
+   "reason": "원문 미확인. 인화한계 기준을 실행 규칙으로 사용하지 않음"
+  }
+ ],
+ "corrosive_concentration_policy": {
+  "basis": "IMPL",
+  "verification": "implementation_assumption",
+  "issue": "별표 1 제6호는 농도를 '%'로만 적고 중량·부피 기준을 명시하지 않는다. 법적 해석을 만들지 않는다.",
+  "margin_factor": 1.5,
+  "tiers": {
+   "clearly_above": "하한값이 기준값×margin 이상이고 단위가 wt%·%·vol% 중 하나 → met (단위 기준 미명시 주석 유지)",
+   "near_or_crossing": "범위가 기준을 걸치거나 기준값 이상이지만 기준값×margin 미만 → review_required",
+   "clearly_below": "상한값이 기준값÷margin 미만 → 후보 없음",
+   "below_near": "기준값÷margin 이상, 기준값 미만 → review_required",
+   "ambiguous_unit": "단위 없음 또는 mol%·ppm 등 → review_required",
+   "missing": "함유량 없음 → insufficient_data"
+  },
+  "note": "margin 1.5는 '단위 해석이 달라도 결론이 바뀌기 어려운 범위'를 고르기 위한 구현 가정이며 법령 기준이 아니다."
+ }
+}

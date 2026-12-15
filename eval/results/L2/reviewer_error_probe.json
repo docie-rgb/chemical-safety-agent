@@ -1,0 +1,125 @@
+{
+ "harness": "L1 (frozen)",
+ "provider": "mock",
+ "rows": [
+  {
+   "probe": "P1_flash_non_numeric",
+   "doc": "S07",
+   "target": "field:flash_point",
+   "bad_answer": "모름 abc",
+   "expected": "reject or flag: not a temperature",
+   "questions": [
+    "field:physical_state",
+    "field:flash_point"
+   ],
+   "result": "rejected_at_input",
+   "detail": "bad_answer: flash_point: 온도는 숫자로 입력 (예: '12 ℃', '> 100 ℃')"
+  },
+  {
+   "probe": "P2_state_invalid",
+   "doc": "S07",
+   "target": "field:physical_state",
+   "bad_answer": "파란색",
+   "expected": "reject or flag: not a physical state",
+   "questions": [
+    "field:physical_state",
+    "field:flash_point"
+   ],
+   "result": "rejected_at_input",
+   "detail": "bad_answer: physical_state: 물리적 상태(고체·액체·기체 등)로 입력"
+  },
+  {
+   "probe": "P3_empty_answer",
+   "doc": "S07",
+   "target": "field:physical_state",
+   "bad_answer": "",
+   "expected": "reject: empty",
+   "questions": [
+    "field:physical_state",
+    "field:flash_point"
+   ],
+   "result": "rejected_at_input",
+   "detail": "bad_answer: physical_state: 빈 답변 — 값 또는 '자료 없음' / '해당 없음'을 입력"
+  },
+  {
+   "probe": "P4_cas_checksum_wrong",
+   "doc": "S08",
+   "target": "field:components",
+   "bad_answer": "에탄올 | 64-17-6 | 30~40 wt%",
+   "expected": "flag: CAS checksum invalid",
+   "questions": [
+    "field:product_name",
+    "field:components",
+    "field:physical_state",
+    "field:flash_point",
+    "field:incompatible_materials",
+    "field:h_codes"
+   ],
+   "result": "rejected_at_input",
+   "detail": "bad_answer: components: CAS 번호 검증 실패: 64-17-6"
+  },
+  {
+   "probe": "P5_components_missing_conc",
+   "doc": "S08",
+   "target": "field:components",
+   "bad_answer": "에탄올 | 64-17-5 | ",
+   "expected": "reject or hold: concentration missing",
+   "questions": [
+    "field:product_name",
+    "field:components",
+    "field:physical_state",
+    "field:flash_point",
+    "field:incompatible_materials",
+    "field:h_codes"
+   ],
+   "stored": "[{'name': {'value': '에탄올', 'unit': None, 'page': None, 'quote': None, 'status': 'user_confirmed', 'source': 'user', 'issues': []}, 'cas': {'value': '64-17-5', '",
+   "result": "accepted_undetected",
+   "state": "waiting_for_approval",
+   "reasked": false,
+   "flagged": false,
+   "issues": []
+  },
+  {
+   "probe": "P6_hcode_format",
+   "doc": "S08",
+   "target": "field:h_codes",
+   "bad_answer": "H99, flammable",
+   "expected": "reject or flag: H-code format",
+   "questions": [
+    "field:product_name",
+    "field:components",
+    "field:physical_state",
+    "field:flash_point",
+    "field:incompatible_materials",
+    "field:h_codes"
+   ],
+   "result": "rejected_at_input",
+   "detail": "bad_answer: h_codes: H-code 형식 아님: H99, flammable (예: H225, H319)"
+  },
+  {
+   "probe": "P7_flash_implausible",
+   "doc": "S07",
+   "target": "field:flash_point",
+   "bad_answer": "9999 ℃",
+   "expected": "flag: implausible value",
+   "questions": [
+    "field:physical_state",
+    "field:flash_point"
+   ],
+   "result": "rejected_at_input",
+   "detail": "bad_answer: flash_point: 온도 값이 물리적으로 가능한 범위 밖: 9999 ℃"
+  },
+  {
+   "probe": "P8_quantity_negative",
+   "doc": "S01",
+   "target": "request:quantity",
+   "bad_answer": "-5 L 2",
+   "expected": "reject: negative quantity",
+   "questions": [
+    "request:quantity"
+   ],
+   "result": "rejected_at_input",
+   "detail": "bad_answer: 형식: '18 L 2'"
+  }
+ ]
+}

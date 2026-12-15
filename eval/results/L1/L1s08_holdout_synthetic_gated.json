@@ -1,0 +1,486 @@
+{
+ "config": {
+  "config_id": "L1",
+  "drift": [],
+  "frozen_at": "2026-12-14"
+ },
+ "set": "holdout_synthetic",
+ "policy": "gated",
+ "traces": "data/eval_traces/L1s08_holdout_synthetic_gated_173125",
+ "started": "2026-12-14T17:31:30",
+ "external_calls": 0,
+ "reviewer": "simulated from key (not human)",
+ "results": [
+  {
+   "doc": "S08",
+   "policy": "gated",
+   "profile": {
+    "pages": 2,
+    "text_chars": 0,
+    "sections_found": [],
+    "sections_missing": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "out_of_order": false,
+    "section_identification": {
+     "num": 0,
+     "den": 0,
+     "uncovered": []
+    }
+   },
+   "outcome": 4,
+   "outcome_detail": {
+    "first_stop": "waiting_for_input",
+    "final_state": "failed",
+    "reached_approval_unaided": false,
+    "reached_approval": false,
+    "completed_with_documents": false,
+    "documents": [],
+    "error": "validating: 다음 행동 없음"
+   },
+   "intervention": {
+    "rounds": 1,
+    "questions": 6,
+    "detail": [
+     {
+      "round": 1,
+      "questions": [
+       {
+        "qid": "field:product_name",
+        "reason": "스캔 문서이고 OCR을 사용할 수 없어 값을 직접 입력해야 함",
+        "answer": "가상 아세톤 시약 SA-100",
+        "label": "needed"
+       },
+       {
+        "qid": "field:components",
+        "reason": "스캔 문서이고 OCR을 사용할 수 없어 값을 직접 입력해야 함",
+        "answer": "아세톤 | 67-64-1 | 99.5 %",
+        "label": "needed"
+       },
+       {
+        "qid": "field:physical_state",
+        "reason": "스캔 문서이고 OCR을 사용할 수 없어 값을 직접 입력해야 함",
+        "answer": "액체",
+        "label": "needed"
+       },
+       {
+        "qid": "field:flash_point",
+        "reason": "스캔 문서이고 OCR을 사용할 수 없어 값을 직접 입력해야 함",
+        "answer": "-18 ℃",
+        "label": "needed"
+       },
+       {
+        "qid": "field:incompatible_materials",
+        "reason": "스캔 문서이고 OCR을 사용할 수 없어 값을 직접 입력해야 함",
+        "answer": "피해야 할 물질: 강산화제, 강산",
+        "label": "needed"
+       },
+       {
+        "qid": "field:h_codes",
+        "reason": "스캔 문서이고 OCR을 사용할 수 없어 값을 직접 입력해야 함",
+        "answer": "H225, H319, H336",
+        "label": "needed"
+       }
+      ],
+      "accepted": true
+     }
+    ],
+    "labels": {
+     "needed": 6
+    },
+    "answerable": true,
+    "fields_corrected": [
+     "field:components",
+     "field:flash_point",
+     "field:h_codes",
+     "field:incompatible_materials",
+     "field:physical_state",
+     "field:product_name"
+    ]
+   },
+   "subdivisions": [],
+   "perf": {
+    "llm_calls": 2,
+    "by_purpose": {
+     "decide": {
+      "calls": 1,
+      "input_tokens": 178,
+      "output_tokens": 40
+     },
+     "extract": {
+      "calls": 1,
+      "input_tokens": 353,
+      "output_tokens": 84
+     }
+    },
+    "input_tokens": 531,
+    "output_tokens": 124,
+    "max_prompt_tokens": 353,
+    "max_context_used": 437,
+    "context_full_calls": 0,
+    "output_cut_calls": 0,
+    "schema_failures": 0,
+    "call_status": {
+     "ok": 2
+    },
+    "gen_tok_per_s_mean": 50.0,
+    "automated_s": 4.7,
+    "llm_latency_s": 4.2,
+    "retries": [
+     "page_retry"
+    ],
+    "resources": {
+     "gpu_mem_mib": {
+      "max": 6084,
+      "mean": 6055.2
+     },
+     "gpu_util_pct": {
+      "max": 67,
+      "mean": 43.6
+     },
+     "ollama_rss_mib": {
+      "max": 9035,
+      "mean": 8993.4
+     },
+     "system_ram_used_mib": {
+      "max": 22960,
+      "mean": 22918.4
+     }
+    }
+   },
+   "llm_decisions": [
+    {
+     "key": "mismatch:stability:v6",
+     "choice": "ask_user",
+     "llm": true,
+     "error": null
+    }
+   ],
+   "score": {
+    "fields": {
+     "rows": [
+      {
+       "field": "product_name",
+       "kind": "value",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": [
+        "가상 아세톤 시약 SA-100"
+       ],
+       "truth_page": null,
+       "outcome": "miss",
+       "counts_in_recall": true
+      },
+      {
+       "field": "supplier",
+       "kind": "value",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": [
+        "가상화학(주) (FICTIONAL)"
+       ],
+       "truth_page": null,
+       "outcome": "miss",
+       "counts_in_recall": true
+      },
+      {
+       "field": "revision_date",
+       "kind": "value",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": [
+        "2026-01-10"
+       ],
+       "truth_page": null,
+       "outcome": "miss",
+       "counts_in_recall": true
+      },
+      {
+       "field": "signal_word",
+       "kind": "value",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": [
+        "위험"
+       ],
+       "truth_page": null,
+       "outcome": "miss",
+       "counts_in_recall": true
+      },
+      {
+       "field": "physical_state",
+       "kind": "value",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": [
+        "액체"
+       ],
+       "truth_page": null,
+       "outcome": "miss",
+       "counts_in_recall": true
+      },
+      {
+       "field": "flash_point",
+       "kind": "value",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": [
+        "-18 ℃"
+       ],
+       "truth_page": null,
+       "outcome": "miss",
+       "counts_in_recall": true
+      },
+      {
+       "field": "boiling_point",
+       "kind": "value",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": [
+        "56 ℃"
+       ],
+       "truth_page": null,
+       "outcome": "miss",
+       "counts_in_recall": true
+      },
+      {
+       "field": "auto_ignition",
+       "kind": "value",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": [
+        "465 ℃"
+       ],
+       "truth_page": null,
+       "outcome": "miss",
+       "counts_in_recall": true
+      },
+      {
+       "field": "specific_gravity",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "density",
+       "kind": "value",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": [
+        "0.79 g/mL"
+       ],
+       "truth_page": null,
+       "outcome": "miss",
+       "counts_in_recall": true
+      },
+      {
+       "field": "ph",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "solubility",
+       "kind": "value",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": [
+        "물과 혼화"
+       ],
+       "truth_page": null,
+       "outcome": "miss",
+       "counts_in_recall": true
+      },
+      {
+       "field": "hazmat_statement",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      }
+     ],
+     "accepted": 0,
+     "tp": 0,
+     "precision": {
+      "num": 0,
+      "den": 0
+     },
+     "recall": {
+      "num": 0,
+      "den": 10
+     },
+     "false_accept": {
+      "num": 0,
+      "den": 0
+     },
+     "unsupported": {
+      "num": 0,
+      "den": 0
+     },
+     "false_reject": {
+      "num": 0,
+      "den": 0
+     },
+     "abstention": {
+      "num": 3,
+      "den": 3
+     },
+     "evidence_on_page": {
+      "num": 0,
+      "den": 0
+     },
+     "evidence_page_matches_key": {
+      "num": 0,
+      "den": 0
+     },
+     "evidence_field_consistent": {
+      "num": 0,
+      "den": 0
+     }
+    },
+    "components": {
+     "rows": [],
+     "truth_entries": 1,
+     "pred_entries": 0,
+     "precision": {
+      "num": 0,
+      "den": 0
+     },
+     "recall": {
+      "num": 0,
+      "den": 1
+     },
+     "cas_correct": {
+      "num": 0,
+      "den": 0
+     },
+     "conc_preserved": {
+      "num": 0,
+      "den": 0
+     },
+     "truth_with_cas": 1,
+     "truth_without_cas_or_confidential": 0,
+     "unmatched_truth": [
+      [
+       "아세톤",
+       "67-64-1"
+      ]
+     ]
+    },
+    "lists": {
+     "h_codes": {
+      "truth": [
+       "H225",
+       "H319",
+       "H336"
+      ],
+      "pred": [],
+      "printed": true,
+      "precision": {
+       "num": 0,
+       "den": 0
+      },
+      "recall": {
+       "num": 0,
+       "den": 3
+      },
+      "unsupported": []
+     },
+     "incompatible": {
+      "recall": {
+       "num": 0,
+       "den": 1
+      },
+      "pred": []
+     },
+     "ppe": {
+      "truth_present": true,
+      "pred_count": 0,
+      "pred_flagged": 0
+     },
+     "storage_statements": 0
+    },
+    "mandatory": {
+     "fields": {
+      "product_name": false,
+      "physical_state": false,
+      "flash_point": false,
+      "components": false,
+      "incompatible_materials": false,
+      "h_codes": false
+     },
+     "num": 0,
+     "den": 6,
+     "not_in_document": []
+    }
+   },
+   "validation": {
+    "missing_required": [
+     "incompatible_materials"
+    ],
+    "ambiguous": [
+     "incompatible_materials[0]"
+    ],
+    "page_corrections": 0,
+    "label_mismatches": 0,
+    "components_unlisted": []
+   },
+   "compat_overall": null,
+   "scopes": [],
+   "classification": null,
+   "quantity": null
+  }
+ ]
+}

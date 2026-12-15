@@ -1,0 +1,258 @@
+{
+ "case_id": "S11",
+ "sha256": "3b4a79ccca7e831c55204c6baccfea4385f878833f65c1884d39c76da072fd6b",
+ "fictional": true,
+ "input": {
+  "per_container": "2.5",
+  "unit": "L",
+  "count": 4,
+  "location_id": "loc-acid"
+ },
+ "annotations": {},
+ "extraction": {
+  "product_name": {
+   "value": "가상 질산 70% 용액",
+   "unit": null,
+   "page": 1,
+   "quote": "제품명: 가상 질산 70% 용액",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "supplier": {
+   "value": "가상화학(주) (FICTIONAL)",
+   "unit": null,
+   "page": 1,
+   "quote": "공급자: 가상화학(주) (FICTIONAL)",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "revision_date": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "signal_word": {
+   "value": "위험",
+   "unit": null,
+   "page": 1,
+   "quote": "신호어: 위험",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "h_codes": [
+   {
+    "value": "H272",
+    "unit": null,
+    "page": 1,
+    "quote": "H272 화재를 강렬하게 함; 산화제",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   },
+   {
+    "value": "H290",
+    "unit": null,
+    "page": 1,
+    "quote": "H290 금속을 부식시킬 수 있음",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   },
+   {
+    "value": "H314",
+    "unit": null,
+    "page": 1,
+    "quote": "H314 피부에 심한 화상과 눈에 손상을 일으킴",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   }
+  ],
+  "components": [
+   {
+    "name": {
+     "value": "질산",
+     "unit": null,
+     "page": 1,
+     "quote": "질산 | 7697-37-2 | 70 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "cas": {
+     "value": "7697-37-2",
+     "unit": null,
+     "page": 1,
+     "quote": "질산 | 7697-37-2 | 70 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "concentration": {
+     "value": "70",
+     "unit": "wt%",
+     "page": 1,
+     "quote": "질산 | 7697-37-2 | 70 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "confidential": false
+   },
+   {
+    "name": {
+     "value": "물",
+     "unit": null,
+     "page": 1,
+     "quote": "물 | 7732-18-5 | 30 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "cas": {
+     "value": "7732-18-5",
+     "unit": null,
+     "page": 1,
+     "quote": "물 | 7732-18-5 | 30 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "concentration": {
+     "value": "30",
+     "unit": "wt%",
+     "page": 1,
+     "quote": "물 | 7732-18-5 | 30 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "confidential": false
+   }
+  ],
+  "storage_conditions": [
+   {
+    "value": "보관: 가연성 물질과 분리하여 보관",
+    "unit": null,
+    "page": 1,
+    "quote": "보관: 가연성 물질과 분리하여 보관",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   }
+  ],
+  "ppe_statements": [
+   {
+    "value": "눈 보호: 보안면 착용",
+    "unit": null,
+    "page": 1,
+    "quote": "눈 보호: 보안면 착용",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   }
+  ],
+  "physical_state": {
+   "value": "액체",
+   "unit": null,
+   "page": 1,
+   "quote": "물리적 상태: 액체",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "flash_point": {
+   "value": null,
+   "unit": null,
+   "page": 1,
+   "quote": "인화점: 해당 없음",
+   "status": "not_applicable",
+   "source": "llm",
+   "issues": []
+  },
+  "boiling_point": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "auto_ignition": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "specific_gravity": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "density": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "ph": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "solubility": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "section10_status": "extracted",
+  "incompatible_materials": [
+   {
+    "text": "피해야 할 물질: 가연성 물질, 유기물, 염기",
+    "section": 10,
+    "page": 1,
+    "status": "extracted",
+    "scope": "chemical_mixing",
+    "scope_quote": "가연성 물질",
+    "issues": []
+   }
+  ],
+  "hazmat_statement": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "llm_notes": [],
+  "suspected_instructions": []
+ }
+}

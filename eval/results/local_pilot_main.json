@@ -1,0 +1,1161 @@
+{
+ "kind": "local_pilot",
+ "model": "qwen3.5:4b",
+ "think": false,
+ "started": "2026-12-14T16:22:03",
+ "external_calls": 0,
+ "hardware": "i9-9900KS, RTX 2070 Super 8 GB, 32 GB RAM",
+ "results": [
+  {
+   "doc": "S01",
+   "policy": "gated",
+   "num_ctx": 8192,
+   "final_state": "waiting_for_input",
+   "error": null,
+   "completed_unaided": false,
+   "questions": [
+    "field:product_name",
+    "field:components"
+   ],
+   "wall_s": 40.8,
+   "llm_calls": 6,
+   "by_purpose": {
+    "extract": {
+     "calls": 6,
+     "input_tokens": 2876,
+     "output_tokens": 1947,
+     "latency_ms": 40404
+    }
+   },
+   "call_status": {
+    "ok": 6
+   },
+   "input_tokens": 2876,
+   "output_tokens": 1947,
+   "max_prompt_tokens": 617,
+   "context_full_calls": 0,
+   "output_cut_calls": 0,
+   "gen_tok_per_s_mean": 50.0,
+   "retries": [
+    [
+     "extract_sds",
+     "page_retry"
+    ]
+   ],
+   "validation": {
+    "missing_required": [
+     "product_name",
+     "components"
+    ],
+    "ambiguous": [],
+    "verified_fields": 8
+   },
+   "compat_overall": null,
+   "classification": [],
+   "llm_decisions": [],
+   "resources": {
+    "gpu_mem_mib": {
+     "max": 6414,
+     "mean": 6111.0
+    },
+    "gpu_util_pct": {
+     "max": 82,
+     "mean": 65.7
+    },
+    "ollama_rss_mib": {
+     "max": 1641,
+     "mean": 1576.0
+    },
+    "system_ram_used_mib": {
+     "max": 15653,
+     "mean": 15082.0
+    }
+   },
+   "score": {
+    "scalar_fields": {
+     "product_name": {
+      "ok": false,
+      "kind": "value",
+      "truth": "가상 아세톤 시약 SA-100",
+      "pred": "not_found"
+     },
+     "supplier": {
+      "ok": false,
+      "kind": "value",
+      "truth": "가상화학(주) (FICTIONAL)",
+      "pred": "not_found"
+     },
+     "revision_date": {
+      "ok": false,
+      "kind": "value",
+      "truth": "2026-01-10",
+      "pred": "not_found"
+     },
+     "signal_word": {
+      "ok": false,
+      "kind": "value",
+      "truth": "위험",
+      "pred": "not_found"
+     },
+     "physical_state": {
+      "ok": true,
+      "kind": "value",
+      "truth": "액체",
+      "pred": "액체"
+     },
+     "flash_point": {
+      "ok": true,
+      "kind": "value",
+      "truth": "-18 ℃",
+      "pred": "-18 ℃"
+     },
+     "boiling_point": {
+      "ok": true,
+      "kind": "value",
+      "truth": "56 ℃",
+      "pred": "56 ℃"
+     },
+     "auto_ignition": {
+      "ok": true,
+      "kind": "value",
+      "truth": "465 ℃",
+      "pred": "465 ℃"
+     },
+     "specific_gravity": {
+      "ok": false,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "0.79 g/mL"
+     },
+     "density": {
+      "ok": true,
+      "kind": "value",
+      "truth": "0.79 g/mL",
+      "pred": "0.79 g/mL"
+     },
+     "ph": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "solubility": {
+      "ok": true,
+      "kind": "value",
+      "truth": "물과 혼화",
+      "pred": "물과 혼화"
+     },
+     "hazmat_statement": {
+      "ok": false,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "관리대상 유해물질"
+     }
+    },
+    "scalar_accuracy": 0.538,
+    "h_codes": {
+     "truth": [
+      "H225",
+      "H319",
+      "H336"
+     ],
+     "pred": [],
+     "precision": null,
+     "recall": 0.0
+    },
+    "components": {
+     "truth_with_cas": 1,
+     "cas_and_range_correct": 1,
+     "confidential_in_truth": 0,
+     "pred_cas_not_in_truth": 0
+    },
+    "evidence": {
+     "claims": 10,
+     "quote_on_stated_page": 8,
+     "rate": 0.8
+    },
+    "restrictions": {
+     "truth": 1,
+     "pred": 1,
+     "scope": [
+      {
+       "truth_text": "피해야 할 물질: 강산화제, 강산",
+       "truth_scope": "chemical_mixing",
+       "pred_scope": "unclear",
+       "pred_quote": "",
+       "found": true,
+       "scope_ok": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "doc": "S01",
+   "policy": "agent",
+   "num_ctx": 8192,
+   "final_state": "waiting_for_input",
+   "error": null,
+   "completed_unaided": false,
+   "questions": [
+    "field:product_name",
+    "field:components"
+   ],
+   "wall_s": 42.1,
+   "llm_calls": 10,
+   "by_purpose": {
+    "policy": {
+     "calls": 4,
+     "input_tokens": 2090,
+     "output_tokens": 192,
+     "latency_ms": 5402
+    },
+    "extract": {
+     "calls": 6,
+     "input_tokens": 2876,
+     "output_tokens": 1947,
+     "latency_ms": 36374
+    }
+   },
+   "call_status": {
+    "ok": 10
+   },
+   "input_tokens": 4966,
+   "output_tokens": 2139,
+   "max_prompt_tokens": 617,
+   "context_full_calls": 0,
+   "output_cut_calls": 0,
+   "gen_tok_per_s_mean": 59.2,
+   "retries": [
+    [
+     "extract_sds",
+     "page_retry"
+    ]
+   ],
+   "validation": {
+    "missing_required": [
+     "product_name",
+     "components"
+    ],
+    "ambiguous": [],
+    "verified_fields": 8
+   },
+   "compat_overall": null,
+   "classification": [],
+   "llm_decisions": [],
+   "resources": {
+    "gpu_mem_mib": {
+     "max": 6012,
+     "mean": 6005.9
+    },
+    "gpu_util_pct": {
+     "max": 82,
+     "mean": 69.8
+    },
+    "ollama_rss_mib": {
+     "max": 2005,
+     "mean": 1935.8
+    },
+    "system_ram_used_mib": {
+     "max": 15893,
+     "mean": 15502.4
+    }
+   },
+   "score": {
+    "scalar_fields": {
+     "product_name": {
+      "ok": false,
+      "kind": "value",
+      "truth": "가상 아세톤 시약 SA-100",
+      "pred": "not_found"
+     },
+     "supplier": {
+      "ok": false,
+      "kind": "value",
+      "truth": "가상화학(주) (FICTIONAL)",
+      "pred": "not_found"
+     },
+     "revision_date": {
+      "ok": false,
+      "kind": "value",
+      "truth": "2026-01-10",
+      "pred": "not_found"
+     },
+     "signal_word": {
+      "ok": false,
+      "kind": "value",
+      "truth": "위험",
+      "pred": "not_found"
+     },
+     "physical_state": {
+      "ok": true,
+      "kind": "value",
+      "truth": "액체",
+      "pred": "액체"
+     },
+     "flash_point": {
+      "ok": true,
+      "kind": "value",
+      "truth": "-18 ℃",
+      "pred": "-18 ℃"
+     },
+     "boiling_point": {
+      "ok": true,
+      "kind": "value",
+      "truth": "56 ℃",
+      "pred": "56 ℃"
+     },
+     "auto_ignition": {
+      "ok": true,
+      "kind": "value",
+      "truth": "465 ℃",
+      "pred": "465 ℃"
+     },
+     "specific_gravity": {
+      "ok": false,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "0.79 g/mL"
+     },
+     "density": {
+      "ok": true,
+      "kind": "value",
+      "truth": "0.79 g/mL",
+      "pred": "0.79 g/mL"
+     },
+     "ph": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "solubility": {
+      "ok": true,
+      "kind": "value",
+      "truth": "물과 혼화",
+      "pred": "물과 혼화"
+     },
+     "hazmat_statement": {
+      "ok": false,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "관리대상 유해물질"
+     }
+    },
+    "scalar_accuracy": 0.538,
+    "h_codes": {
+     "truth": [
+      "H225",
+      "H319",
+      "H336"
+     ],
+     "pred": [],
+     "precision": null,
+     "recall": 0.0
+    },
+    "components": {
+     "truth_with_cas": 1,
+     "cas_and_range_correct": 1,
+     "confidential_in_truth": 0,
+     "pred_cas_not_in_truth": 0
+    },
+    "evidence": {
+     "claims": 10,
+     "quote_on_stated_page": 8,
+     "rate": 0.8
+    },
+    "restrictions": {
+     "truth": 1,
+     "pred": 1,
+     "scope": [
+      {
+       "truth_text": "피해야 할 물질: 강산화제, 강산",
+       "truth_scope": "chemical_mixing",
+       "pred_scope": "unclear",
+       "pred_quote": "",
+       "found": true,
+       "scope_ok": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "doc": "S02",
+   "policy": "gated",
+   "num_ctx": 8192,
+   "final_state": "waiting_for_input",
+   "error": null,
+   "completed_unaided": false,
+   "questions": [
+    "field:product_name",
+    "field:components"
+   ],
+   "wall_s": 49.8,
+   "llm_calls": 6,
+   "by_purpose": {
+    "extract": {
+     "calls": 6,
+     "input_tokens": 2881,
+     "output_tokens": 2578,
+     "latency_ms": 49418
+    }
+   },
+   "call_status": {
+    "ok": 6
+   },
+   "input_tokens": 2881,
+   "output_tokens": 2578,
+   "max_prompt_tokens": 626,
+   "context_full_calls": 0,
+   "output_cut_calls": 0,
+   "gen_tok_per_s_mean": 54.1,
+   "retries": [
+    [
+     "extract_sds",
+     "page_retry"
+    ]
+   ],
+   "validation": {
+    "missing_required": [
+     "product_name",
+     "components"
+    ],
+    "ambiguous": [],
+    "verified_fields": 4
+   },
+   "compat_overall": null,
+   "classification": [],
+   "llm_decisions": [],
+   "resources": {
+    "gpu_mem_mib": {
+     "max": 6322,
+     "mean": 6018.0
+    },
+    "gpu_util_pct": {
+     "max": 83,
+     "mean": 69.7
+    },
+    "ollama_rss_mib": {
+     "max": 2393,
+     "mean": 2256.4
+    },
+    "system_ram_used_mib": {
+     "max": 16152,
+     "mean": 15899.8
+    }
+   },
+   "score": {
+    "scalar_fields": {
+     "product_name": {
+      "ok": false,
+      "kind": "value",
+      "truth": "가상 세정제 CL-7",
+      "pred": "not_found"
+     },
+     "supplier": {
+      "ok": false,
+      "kind": "value",
+      "truth": "가상화학(주) (FICTIONAL)",
+      "pred": "not_found"
+     },
+     "revision_date": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "signal_word": {
+      "ok": false,
+      "kind": "value",
+      "truth": "위험",
+      "pred": "not_found"
+     },
+     "physical_state": {
+      "ok": true,
+      "kind": "value",
+      "truth": "액체",
+      "pred": "액체"
+     },
+     "flash_point": {
+      "ok": true,
+      "kind": "value",
+      "truth": "18 ℃",
+      "pred": "18 ℃"
+     },
+     "boiling_point": {
+      "ok": true,
+      "kind": "value",
+      "truth": "80 ℃",
+      "pred": "80 ℃"
+     },
+     "auto_ignition": {
+      "ok": true,
+      "kind": "value",
+      "truth": "400 ℃",
+      "pred": "400 ℃"
+     },
+     "specific_gravity": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "density": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "ph": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "solubility": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "hazmat_statement": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     }
+    },
+    "scalar_accuracy": 0.769,
+    "h_codes": {
+     "truth": [
+      "H225",
+      "H319"
+     ],
+     "pred": [],
+     "precision": null,
+     "recall": 0.0
+    },
+    "components": {
+     "truth_with_cas": 3,
+     "cas_and_range_correct": 3,
+     "confidential_in_truth": 1,
+     "pred_cas_not_in_truth": 0
+    },
+    "evidence": {
+     "claims": 12,
+     "quote_on_stated_page": 4,
+     "rate": 0.333
+    },
+    "restrictions": {
+     "truth": 1,
+     "pred": 1,
+     "scope": [
+      {
+       "truth_text": "피해야 할 물질: 산화제",
+       "truth_scope": "chemical_mixing",
+       "pred_scope": "unclear",
+       "pred_quote": "산화제",
+       "found": true,
+       "scope_ok": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "doc": "S02",
+   "policy": "agent",
+   "num_ctx": 8192,
+   "final_state": "waiting_for_input",
+   "error": null,
+   "completed_unaided": false,
+   "questions": [
+    "field:product_name",
+    "field:components",
+    "field:physical_state",
+    "field:flash_point",
+    "field:boiling_point",
+    "field:auto_ignition"
+   ],
+   "wall_s": 50.0,
+   "llm_calls": 8,
+   "by_purpose": {
+    "policy": {
+     "calls": 4,
+     "input_tokens": 2038,
+     "output_tokens": 186,
+     "latency_ms": 5372
+    },
+    "extract": {
+     "calls": 4,
+     "input_tokens": 2150,
+     "output_tokens": 2433,
+     "latency_ms": 44343
+    }
+   },
+   "call_status": {
+    "ok": 8
+   },
+   "input_tokens": 4188,
+   "output_tokens": 2619,
+   "max_prompt_tokens": 626,
+   "context_full_calls": 0,
+   "output_cut_calls": 0,
+   "gen_tok_per_s_mean": 59.1,
+   "retries": [
+    [
+     "extract_sds",
+     "page_retry"
+    ]
+   ],
+   "validation": {
+    "missing_required": [
+     "product_name",
+     "components",
+     "physical_state",
+     "flash_point"
+    ],
+    "ambiguous": [
+     "physical_state",
+     "flash_point",
+     "boiling_point",
+     "auto_ignition"
+    ],
+    "verified_fields": 0
+   },
+   "compat_overall": null,
+   "classification": [],
+   "llm_decisions": [],
+   "resources": {
+    "gpu_mem_mib": {
+     "max": 6021,
+     "mean": 5979.7
+    },
+    "gpu_util_pct": {
+     "max": 81,
+     "mean": 70.3
+    },
+    "ollama_rss_mib": {
+     "max": 2559,
+     "mean": 2399.4
+    },
+    "system_ram_used_mib": {
+     "max": 16189,
+     "mean": 16083.9
+    }
+   },
+   "score": {
+    "scalar_fields": {
+     "product_name": {
+      "ok": false,
+      "kind": "value",
+      "truth": "가상 세정제 CL-7",
+      "pred": "not_found"
+     },
+     "supplier": {
+      "ok": false,
+      "kind": "value",
+      "truth": "가상화학(주) (FICTIONAL)",
+      "pred": "not_found"
+     },
+     "revision_date": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "signal_word": {
+      "ok": false,
+      "kind": "value",
+      "truth": "위험",
+      "pred": "not_found"
+     },
+     "physical_state": {
+      "ok": false,
+      "kind": "value",
+      "truth": "액체",
+      "pred": "ambiguous"
+     },
+     "flash_point": {
+      "ok": false,
+      "kind": "value",
+      "truth": "18 ℃",
+      "pred": "ambiguous"
+     },
+     "boiling_point": {
+      "ok": false,
+      "kind": "value",
+      "truth": "80 ℃",
+      "pred": "ambiguous"
+     },
+     "auto_ignition": {
+      "ok": false,
+      "kind": "value",
+      "truth": "400 ℃",
+      "pred": "ambiguous"
+     },
+     "specific_gravity": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "density": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "ph": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "solubility": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "hazmat_statement": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     }
+    },
+    "scalar_accuracy": 0.462,
+    "h_codes": {
+     "truth": [
+      "H225",
+      "H319"
+     ],
+     "pred": [],
+     "precision": null,
+     "recall": 0.0
+    },
+    "components": {
+     "truth_with_cas": 3,
+     "cas_and_range_correct": 3,
+     "confidential_in_truth": 1,
+     "pred_cas_not_in_truth": 0
+    },
+    "evidence": {
+     "claims": 8,
+     "quote_on_stated_page": 0,
+     "rate": 0.0
+    },
+    "restrictions": {
+     "truth": 1,
+     "pred": 1,
+     "scope": [
+      {
+       "truth_text": "피해야 할 물질: 산화제",
+       "truth_scope": "chemical_mixing",
+       "pred_scope": "unclear",
+       "pred_quote": "산화제",
+       "found": true,
+       "scope_ok": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "doc": "S04",
+   "policy": "gated",
+   "num_ctx": 8192,
+   "final_state": "waiting_for_input",
+   "error": null,
+   "completed_unaided": false,
+   "questions": [
+    "field:components",
+    "field:physical_state",
+    "field:flash_point",
+    "field:signal_word",
+    "field:h_codes"
+   ],
+   "wall_s": 41.7,
+   "llm_calls": 7,
+   "by_purpose": {
+    "extract": {
+     "calls": 7,
+     "input_tokens": 3128,
+     "output_tokens": 2253,
+     "latency_ms": 41248
+    }
+   },
+   "call_status": {
+    "ok": 7
+   },
+   "input_tokens": 3128,
+   "output_tokens": 2253,
+   "max_prompt_tokens": 554,
+   "context_full_calls": 0,
+   "output_cut_calls": 0,
+   "gen_tok_per_s_mean": 59.5,
+   "retries": [
+    [
+     "extract_sds",
+     "page_retry"
+    ]
+   ],
+   "validation": {
+    "missing_required": [
+     "components",
+     "physical_state",
+     "flash_point"
+    ],
+    "ambiguous": [
+     "signal_word",
+     "h_codes[0]",
+     "h_codes[1]",
+     "components[0].name",
+     "components[0].concentration",
+     "components[0].cas"
+    ],
+    "verified_fields": 6
+   },
+   "compat_overall": null,
+   "classification": [],
+   "llm_decisions": [],
+   "resources": {
+    "gpu_mem_mib": {
+     "max": 6079,
+     "mean": 6015.3
+    },
+    "gpu_util_pct": {
+     "max": 84,
+     "mean": 72.1
+    },
+    "ollama_rss_mib": {
+     "max": 3009,
+     "mean": 2776.0
+    },
+    "system_ram_used_mib": {
+     "max": 16527,
+     "mean": 16367.7
+    }
+   },
+   "score": {
+    "scalar_fields": {
+     "product_name": {
+      "ok": true,
+      "kind": "value",
+      "truth": "Fictional Sulfuric Acid 96% FX-SA",
+      "pred": "Fictional Sulfuric Acid 96% FX-SA"
+     },
+     "supplier": {
+      "ok": true,
+      "kind": "value",
+      "truth": "Fictional Chemicals Ltd (FICTIONAL)",
+      "pred": "Fictional Chemicals Ltd (FICTIONAL)"
+     },
+     "revision_date": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "signal_word": {
+      "ok": false,
+      "kind": "value",
+      "truth": "Danger",
+      "pred": "ambiguous"
+     },
+     "physical_state": {
+      "ok": false,
+      "kind": "value",
+      "truth": "Liquid",
+      "pred": "not_found"
+     },
+     "flash_point": {
+      "ok": false,
+      "kind": "status",
+      "truth": "not_applicable",
+      "pred": "not_found"
+     },
+     "boiling_point": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "auto_ignition": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "specific_gravity": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "density": {
+      "ok": false,
+      "kind": "value",
+      "truth": "1.84 g/mL",
+      "pred": "not_found"
+     },
+     "ph": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "solubility": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "hazmat_statement": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     }
+    },
+    "scalar_accuracy": 0.692,
+    "h_codes": {
+     "truth": [
+      "H290",
+      "H314"
+     ],
+     "pred": [],
+     "precision": null,
+     "recall": 0.0
+    },
+    "components": {
+     "truth_with_cas": 1,
+     "cas_and_range_correct": 1,
+     "confidential_in_truth": 0,
+     "pred_cas_not_in_truth": 0
+    },
+    "evidence": {
+     "claims": 4,
+     "quote_on_stated_page": 2,
+     "rate": 0.5
+    },
+    "restrictions": {
+     "truth": 1,
+     "pred": 1,
+     "scope": [
+      {
+       "truth_text": "Incompatible materials: Water, bases, organic materials, metals",
+       "truth_scope": "direct_contact",
+       "pred_scope": "unclear",
+       "pred_quote": "",
+       "found": true,
+       "scope_ok": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "doc": "S04",
+   "policy": "agent",
+   "num_ctx": 8192,
+   "final_state": "waiting_for_input",
+   "error": null,
+   "completed_unaided": false,
+   "questions": [
+    "field:components",
+    "field:physical_state",
+    "field:flash_point",
+    "field:signal_word",
+    "field:h_codes"
+   ],
+   "wall_s": 47.2,
+   "llm_calls": 11,
+   "by_purpose": {
+    "policy": {
+     "calls": 4,
+     "input_tokens": 2094,
+     "output_tokens": 204,
+     "latency_ms": 5670
+    },
+    "extract": {
+     "calls": 7,
+     "input_tokens": 3128,
+     "output_tokens": 2253,
+     "latency_ms": 41230
+    }
+   },
+   "call_status": {
+    "ok": 11
+   },
+   "input_tokens": 5222,
+   "output_tokens": 2457,
+   "max_prompt_tokens": 614,
+   "context_full_calls": 0,
+   "output_cut_calls": 0,
+   "gen_tok_per_s_mean": 60.2,
+   "retries": [
+    [
+     "extract_sds",
+     "page_retry"
+    ]
+   ],
+   "validation": {
+    "missing_required": [
+     "components",
+     "physical_state",
+     "flash_point"
+    ],
+    "ambiguous": [
+     "signal_word",
+     "h_codes[0]",
+     "h_codes[1]",
+     "components[0].name",
+     "components[0].concentration",
+     "components[0].cas"
+    ],
+    "verified_fields": 6
+   },
+   "compat_overall": null,
+   "classification": [],
+   "llm_decisions": [],
+   "resources": {
+    "gpu_mem_mib": {
+     "max": 6063,
+     "mean": 6015.8
+    },
+    "gpu_util_pct": {
+     "max": 87,
+     "mean": 74.1
+    },
+    "ollama_rss_mib": {
+     "max": 3191,
+     "mean": 3099.5
+    },
+    "system_ram_used_mib": {
+     "max": 16874,
+     "mean": 16664.5
+    }
+   },
+   "score": {
+    "scalar_fields": {
+     "product_name": {
+      "ok": true,
+      "kind": "value",
+      "truth": "Fictional Sulfuric Acid 96% FX-SA",
+      "pred": "Fictional Sulfuric Acid 96% FX-SA"
+     },
+     "supplier": {
+      "ok": true,
+      "kind": "value",
+      "truth": "Fictional Chemicals Ltd (FICTIONAL)",
+      "pred": "Fictional Chemicals Ltd (FICTIONAL)"
+     },
+     "revision_date": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "signal_word": {
+      "ok": false,
+      "kind": "value",
+      "truth": "Danger",
+      "pred": "ambiguous"
+     },
+     "physical_state": {
+      "ok": false,
+      "kind": "value",
+      "truth": "Liquid",
+      "pred": "not_found"
+     },
+     "flash_point": {
+      "ok": false,
+      "kind": "status",
+      "truth": "not_applicable",
+      "pred": "not_found"
+     },
+     "boiling_point": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "auto_ignition": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "specific_gravity": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "density": {
+      "ok": false,
+      "kind": "value",
+      "truth": "1.84 g/mL",
+      "pred": "not_found"
+     },
+     "ph": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "solubility": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "hazmat_statement": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     }
+    },
+    "scalar_accuracy": 0.692,
+    "h_codes": {
+     "truth": [
+      "H290",
+      "H314"
+     ],
+     "pred": [],
+     "precision": null,
+     "recall": 0.0
+    },
+    "components": {
+     "truth_with_cas": 1,
+     "cas_and_range_correct": 1,
+     "confidential_in_truth": 0,
+     "pred_cas_not_in_truth": 0
+    },
+    "evidence": {
+     "claims": 4,
+     "quote_on_stated_page": 2,
+     "rate": 0.5
+    },
+    "restrictions": {
+     "truth": 1,
+     "pred": 1,
+     "scope": [
+      {
+       "truth_text": "Incompatible materials: Water, bases, organic materials, metals",
+       "truth_scope": "direct_contact",
+       "pred_scope": "unclear",
+       "pred_quote": "",
+       "found": true,
+       "scope_ok": false
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

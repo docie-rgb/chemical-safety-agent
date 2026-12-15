@@ -1,0 +1,537 @@
+{
+ "schema_version": "1.0",
+ "rule_set": "storage_compatibility",
+ "scope": "보관 예정 장소의 기존 제품과 신규 제품 간 혼재보관 검토. 결과는 conflict_detected / conditional_review / no_conflict_detected / insufficient_data 중 하나이며, no_conflict_detected는 '현재 자료·규칙에서 충돌을 찾지 못함'일 뿐 안전한 보관의 증명이 아니다.",
+ "result_states": {
+  "conflict_detected": "명시적 충돌 후보: SDS에 상대 제품(성분·위험군)이 피해야 할 물질로 기재되어 있거나, 적용 대상이 확인된 법정 저장 기준 위반",
+  "conditional_review": "별도 조건·예외 확인 필요: 일반 화학 선별 기준상 비양립 위험군, 적용 여부를 확정할 수 없는 법정 기준, 시설 조건 불일치",
+  "no_conflict_detected": "현재 확보한 자료와 규칙에서 충돌 미발견 (안전 증명 아님)",
+  "insufficient_data": "판단에 필요한 자료 부족 (예: 어느 한쪽 SDS 제10항 또는 제2항 자료 없음)"
+ },
+ "statutory_rules": [
+  {
+   "rule_id": "STO-HAZMAT-01",
+   "law": "위험물안전관리법 시행규칙 별표 18 Ⅲ 제2호 (중요기준)",
+   "source_id": "L7",
+   "effective_date": "2026-07-01",
+   "source_url": "https://www.law.go.kr/법령/위험물안전관리법시행규칙",
+   "op_text": "영 별표 1의 유별을 달리하는 위험물은 동일한 저장소(내화구조의 격벽으로 완전히 구획된 실이 2 이상 있는 저장소에 있어서는 동일한 실)에 저장하지 아니하여야 한다",
+   "applicability": {
+    "facility_types": [
+     "hazmat_indoor_storage",
+     "hazmat_outdoor_storage",
+     "hazmat_tank_or_other_storage"
+    ],
+    "requires": "위험물안전관리법상 제조소등(저장소)로 확인된 시설"
+   },
+   "preconditions": [
+    {
+     "field": "both_hazmat_class_confirmed",
+     "op": "eq",
+     "value": true
+    },
+    {
+     "field": "hazmat_class_new",
+     "op": "ne_field",
+     "value": "hazmat_class_existing"
+    }
+   ],
+   "exceptions": [
+    {
+     "exception_id": "STO-HAZMAT-01-EX",
+     "facility_types": [
+      "hazmat_indoor_storage",
+      "hazmat_outdoor_storage"
+     ],
+     "op_text": "옥내저장소 또는 옥외저장소에서 위험물을 유별로 정리하여 저장하는 한편, 서로 1m 이상의 간격을 두는 경우",
+     "requires_user_confirmation": [
+      "유별 정리 저장",
+      "상호 1 m 이상 간격"
+     ],
+     "pairs": [
+      {
+       "id": "가",
+       "a": {
+        "class": 1,
+        "excluding": "알칼리금속의 과산화물 또는 이를 함유한 것"
+       },
+       "b": {
+        "class": 5
+       }
+      },
+      {
+       "id": "나",
+       "a": {
+        "class": 1
+       },
+       "b": {
+        "class": 6
+       }
+      },
+      {
+       "id": "다",
+       "a": {
+        "class": 1
+       },
+       "b": {
+        "class": 3,
+        "limited_to": "자연발화성물질(황린 또는 이를 함유한 것에 한한다)"
+       }
+      },
+      {
+       "id": "라",
+       "a": {
+        "class": 2,
+        "limited_to": "인화성고체"
+       },
+       "b": {
+        "class": 4
+       }
+      },
+      {
+       "id": "마",
+       "a": {
+        "class": 3,
+        "limited_to": "알킬알루미늄등"
+       },
+       "b": {
+        "class": 4,
+        "limited_to": "알킬알루미늄 또는 알킬리튬을 함유한 것"
+       }
+      },
+      {
+       "id": "바",
+       "a": {
+        "class": 4,
+        "limited_to": "유기과산화물 또는 이를 함유하는 것"
+       },
+       "b": {
+        "class": 5,
+        "limited_to": "유기과산화물 또는 이를 함유한 것"
+       }
+      }
+     ]
+    }
+   ],
+   "output_when_violated": "conflict_detected",
+   "output_when_exception_may_apply": "conditional_review",
+   "output_when_facility_not_licensed": "reference_only_note",
+   "verification": "verified",
+   "executable": true
+  },
+  {
+   "rule_id": "STO-HAZMAT-02",
+   "law": "위험물안전관리법 시행규칙 별표 18 Ⅲ 제3호 (중요기준)",
+   "source_id": "L7",
+   "effective_date": "2026-07-01",
+   "op_text": "제3류 위험물 중 황린 그 밖에 물속에 저장하는 물품과 금수성물질은 동일한 저장소에서 저장하지 아니하여야 한다",
+   "applicability": {
+    "facility_types": [
+     "hazmat_indoor_storage",
+     "hazmat_outdoor_storage",
+     "hazmat_tank_or_other_storage"
+    ]
+   },
+   "output_when_violated": "conflict_detected",
+   "output_when_facility_not_licensed": "reference_only_note",
+   "verification": "verified",
+   "executable": true,
+   "notes": "물속 저장 물품·금수성 여부는 SDS 제7항·제2항(H260/H261) 근거가 있을 때만 판단"
+  }
+ ],
+ "screening_rules": {
+  "source_id": "CHEM",
+  "verification": "reference_only",
+  "max_result": "conditional_review",
+  "note": "공식 원문 없이 일반적으로 알려진 위험군 간 비양립성 선별. 법정 판정 아님. 이 규칙만으로는 conflict_detected를 낼 수 없다.",
+  "pairs": [
+   {
+    "rule_id": "SCR-01",
+    "a": "oxidizer",
+    "b": "flammable",
+    "reason": "산화성 물질은 가연물의 연소를 촉진"
+   },
+   {
+    "rule_id": "SCR-02",
+    "a": "oxidizer",
+    "b": "organic_peroxide_self_reactive",
+    "reason": "산화성 물질과 자기반응성·유기과산화물의 분리 검토"
+   },
+   {
+    "rule_id": "SCR-03",
+    "a": "acid",
+    "b": "base",
+    "reason": "산·염기 접촉 시 발열 반응"
+   },
+   {
+    "rule_id": "SCR-04",
+    "a": "water_reactive",
+    "b": "aqueous",
+    "reason": "물반응성 물질과 수용액 제품"
+   },
+   {
+    "rule_id": "SCR-05",
+    "a": "pyrophoric",
+    "b": "flammable",
+    "reason": "자연발화성 물질과 가연물"
+   },
+   {
+    "rule_id": "SCR-06",
+    "a": "explosive",
+    "b": "*",
+    "reason": "폭발성 물질은 별도 보관 검토"
+   },
+   {
+    "rule_id": "SCR-07",
+    "a": "oxidizer",
+    "b": "acid_organic",
+    "reason": "산화성 물질과 유기산(예: 아세트산)"
+   }
+  ]
+ },
+ "hazard_groups": {
+  "basis": "IMPL",
+  "note": "GHS 유해·위험문구(H-code) → 혼재 검토용 위험군 매핑은 구현 가정. H-code는 MSDS 제2항 추출값(원문 근거 필수)만 사용",
+  "from_h_codes": {
+   "explosive": [
+    "H200",
+    "H201",
+    "H202",
+    "H203",
+    "H204",
+    "H205"
+   ],
+   "flammable": [
+    "H220",
+    "H221",
+    "H222",
+    "H223",
+    "H224",
+    "H225",
+    "H226",
+    "H228"
+   ],
+   "oxidizer": [
+    "H270",
+    "H271",
+    "H272"
+   ],
+   "organic_peroxide_self_reactive": [
+    "H240",
+    "H241",
+    "H242"
+   ],
+   "pyrophoric": [
+    "H250"
+   ],
+   "self_heating": [
+    "H251",
+    "H252"
+   ],
+   "water_reactive": [
+    "H260",
+    "H261"
+   ],
+   "compressed_gas": [
+    "H280",
+    "H281"
+   ],
+   "corrosive": [
+    "H314",
+    "H290"
+   ],
+   "acute_toxic": [
+    "H300",
+    "H301",
+    "H310",
+    "H311",
+    "H330",
+    "H331"
+   ]
+  },
+  "acid_base": {
+   "basis": "IMPL",
+   "acid_if": [
+    {
+     "field": "component_cas_in",
+     "value": [
+      "7647-01-0",
+      "7664-93-9",
+      "7697-37-2",
+      "7664-38-2",
+      "7664-39-3"
+     ]
+    }
+   ],
+   "acid_organic_if": [
+    {
+     "field": "component_cas_in",
+     "value": [
+      "64-19-7",
+      "64-18-6",
+      "79-09-4"
+     ]
+    }
+   ],
+   "base_if": [
+    {
+     "field": "component_cas_in",
+     "value": [
+      "1310-73-2",
+      "1310-58-3",
+      "1336-21-6"
+     ]
+    }
+   ],
+   "note": "산·염기 위험군은 물질 식별(CAS, 구현 가정) 또는 SDS에 명시된 성질로만 부여한다. pH는 산·염기 분류 경계가 아니므로 이 위험군을 만들지 않는다(2026-12-14 사용자 정정)."
+  },
+  "aqueous_if": [
+   {
+    "field": "component_cas_in",
+    "value": [
+     "7732-18-5"
+    ]
+   }
+  ],
+  "extreme_ph_screening": {
+   "basis": "IMPL",
+   "low": {
+    "op": "lte",
+    "value": 2
+   },
+   "high": {
+    "op": "gte",
+    "value": 11.5
+   },
+   "effect": "screening_flag_only",
+   "note": "pH 원값과 측정조건(농도·온도)은 그대로 보존. 극단 pH는 '확인 필요' 선별 표시만 만들며, 산·염기 위험군·법정 부식성 분류·혼재 그룹을 pH만으로 정하지 않는다. 경계값 2/11.5는 구현 가정(법령 기준 아님)."
+  }
+ },
+ "sds_incompatibility_terms": {
+  "basis": "IMPL",
+  "note": "MSDS 제10항 '피해야 할 물질' 문구 → 위험군 매칭 사전. 매칭되면 해당 SDS 원문을 근거로 conflict_detected. 매칭 문구는 사람이 확인하도록 결과에 원문을 그대로 제시",
+  "groups": {
+   "oxidizer": [
+    "산화제",
+    "산화성 물질",
+    "산화성물질",
+    "강산화제",
+    "과산화물",
+    "oxidizing",
+    "oxidizer",
+    "oxidising",
+    "oxidants",
+    "peroxides"
+   ],
+   "acid": [
+    "강산",
+    "산류",
+    "무기산",
+    "산성 물질",
+    "acids",
+    "acid",
+    "strong acids",
+    "mineral acids"
+   ],
+   "base": [
+    "염기",
+    "강염기",
+    "알칼리",
+    "bases",
+    "base",
+    "strong bases",
+    "alkalis",
+    "alkali",
+    "caustic"
+   ],
+   "flammable": [
+    "가연성 물질",
+    "가연성물질",
+    "가연물",
+    "인화성 물질",
+    "유기물",
+    "combustible",
+    "flammable",
+    "organic materials",
+    "organic substances"
+   ],
+   "aqueous": [
+    "물",
+    "수분",
+    "습기",
+    "water",
+    "moisture"
+   ],
+   "reducing_agent": [
+    "환원제",
+    "reducing agents",
+    "reducing agent"
+   ],
+   "metals": [
+    "금속",
+    "금속분",
+    "metals",
+    "powdered metals",
+    "metal powders"
+   ]
+  },
+  "term_exclusions": {
+   "acid": [
+    "산화제",
+    "산화성",
+    "과산화"
+   ],
+   "aqueous": [
+    "물질",
+    "물품",
+    "생물",
+    "화합물",
+    "혼합물",
+    "수분해",
+    "유기물",
+    "무기물",
+    "폐기물",
+    "오염물",
+    "잔류물"
+   ]
+  }
+ },
+ "facility_rules": {
+  "basis": "IMPL",
+  "note": "가상 사업장 보관시설 유형별 의도 용도. 불일치 시 conditional_review(시설 조건 확인 요청)",
+  "intended_groups": {
+   "general_reagent_cabinet": {
+    "discouraged": [
+     "flammable",
+     "oxidizer",
+     "acid",
+     "base",
+     "water_reactive",
+     "pyrophoric",
+     "explosive",
+     "compressed_gas",
+     "organic_peroxide_self_reactive"
+    ]
+   },
+   "flammable_cabinet": {
+    "discouraged": [
+     "oxidizer",
+     "acid",
+     "base",
+     "water_reactive",
+     "compressed_gas",
+     "organic_peroxide_self_reactive"
+    ]
+   },
+   "acid_cabinet": {
+    "discouraged": [
+     "base",
+     "flammable",
+     "oxidizer",
+     "water_reactive",
+     "compressed_gas"
+    ]
+   },
+   "base_cabinet": {
+    "discouraged": [
+     "acid",
+     "acid_organic",
+     "flammable",
+     "oxidizer",
+     "water_reactive",
+     "compressed_gas"
+    ]
+   },
+   "oxidizer_cabinet": {
+    "discouraged": [
+     "flammable",
+     "acid_organic",
+     "organic_peroxide_self_reactive",
+     "water_reactive",
+     "compressed_gas"
+    ]
+   },
+   "special_substance_area": {
+    "discouraged": [
+     "compressed_gas"
+    ]
+   },
+   "gas_cylinder_area": {
+    "discouraged": [
+     "flammable",
+     "oxidizer",
+     "acid",
+     "base",
+     "water_reactive",
+     "pyrophoric",
+     "explosive",
+     "corrosive"
+    ],
+    "only": [
+     "compressed_gas"
+    ]
+   }
+  }
+ },
+ "sds_restriction_scope": {
+  "basis": "IMPL",
+  "values": {
+   "storage_incompatibility": "SDS가 보관 시 분리·동일 장소 보관 금지를 명시",
+   "chemical_mixing": "혼합·반응 시 위험(피해야 할 물질 목록의 일반적 의미)",
+   "direct_contact": "직접 접촉 금지(예: 물을 가하지 말 것)",
+   "spill_interaction": "누출 시 접촉 위험",
+   "handling": "취급 중 주의",
+   "environmental": "환경 배출 제한",
+   "unclear": "범위 판단 불가"
+  },
+  "strategies": {
+   "A_keyword": "Phase 2 기준선: 키워드 일치 → conflict_detected (범위 미고려)",
+   "B_llm_scope": "LLM이 판단한 범위를 그대로 사용: storage_incompatibility·chemical_mixing → conflict_detected, 그 외 → conditional_review",
+   "C_llm_scope_validated": "LLM 범위 + 결정론적 검증: 범위 근거 인용이 SDS 원문에 실제로 있어야 하고, conflict_detected는 storage_incompatibility이거나, chemical_mixing·direct_contact·spill_interaction이 독립 선별 규칙(screening_rules)과 함께 성립할 때만. 그 외 conditional_review, 근거 인용 불일치는 unclear로 처리"
+  },
+  "default_strategy": "C_llm_scope_validated",
+  "no_scope_available": "범위 주석이 없으면(LLM 미사용) 키워드 일치는 conditional_review + '범위 미확인'으로 표시하고, 선별 규칙과 함께 성립하면 conflict_detected(C 규칙과 동일)",
+  "never": [
+   "범위 해석 결과로 '안전'을 결론내지 않는다",
+   "특정 제품 예외 목록(whitelist)을 두지 않는다"
+  ],
+  "scope_cue_terms": {
+   "note": "F4 (post-L2): a scope quote must contain wording that states the scope. A bare material name or list is not evidence of a storage restriction; the scope stays unclear and goes to review.",
+   "storage_incompatibility": [
+    "보관",
+    "저장",
+    "분리",
+    "격리",
+    "store",
+    "storage",
+    "stored",
+    "separate",
+    "segregate",
+    "away from"
+   ],
+   "chemical_mixing": [
+    "혼합",
+    "혼촉",
+    "반응",
+    "mix",
+    "react",
+    "reaction"
+   ],
+   "direct_contact": [
+    "접촉",
+    "가하지",
+    "닿지",
+    "contact",
+    "do not add",
+    "never add"
+   ],
+   "spill_interaction": [
+    "누출",
+    "유출",
+    "spill",
+    "leak",
+    "release"
+   ]
+  }
+ }
+}

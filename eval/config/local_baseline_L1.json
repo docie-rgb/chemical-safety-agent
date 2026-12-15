@@ -1,0 +1,58 @@
+{
+ "config_id": "L1",
+ "model": {
+  "name": "qwen3.5:4b",
+  "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+  "size_bytes": 3324173934,
+  "quantization": "Q4_K_M",
+  "parameter_size": "4.2B"
+ },
+ "runtime": {
+  "provider": "ollama",
+  "ollama_version": "0.40.17"
+ },
+ "inference": {
+  "num_ctx": 8192,
+  "think": false,
+  "temperature": 0,
+  "num_predict_extract": 3072,
+  "keep_alive": "10m",
+  "policy": "gated",
+  "mode": "local"
+ },
+ "prompt_version": "e89aa7deb6c9402e6358f3c257d0bde8c92834846e7660644961d5818373614a",
+ "llm_schema_version": "fb9821822b190dab8723030188117f8d52bcd3368b16287f0469e3e0097d57f5",
+ "extraction_schema_fields": [
+  "auto_ignition",
+  "boiling_point",
+  "components",
+  "density",
+  "flash_point",
+  "h_codes",
+  "hazmat_statement",
+  "incompatible_materials",
+  "llm_notes",
+  "ph",
+  "physical_state",
+  "ppe_statements",
+  "product_name",
+  "revision_date",
+  "section10_status",
+  "signal_word",
+  "solubility",
+  "specific_gravity",
+  "storage_conditions",
+  "supplier",
+  "suspected_instructions"
+ ],
+ "code": {
+  "prompts_and_extraction": "eb5476b4fed804c52a1e2626b7a864e4bb4e203f1e52a8a373aa25405e8d6156",
+  "extraction_schema": "ff8214554f0387ba1c2fd48b526245bce043ec01725f81d166528aa5e2ab74ea",
+  "validation": "5cf7a6f8bb7546e53e02d67495e92a17ee8846c5904dc05c6db2568fc62e8d19",
+  "rules_engine_code": "661b9c720315c9c5a129c4a82d5c4390d3c7a16873a000c86cd206cb2d038559",
+  "agent_harness": "d29a7944663835da7ac60c9169d2f0c6ff072241c47b2b09a92648913b873040",
+  "rules_data": "252a8052cfee0f0ff97796cac4b6f827658a6e955a8c0ca55781e136445106fd"
+ },
+ "frozen_at": "2026-12-14",
+ "note": "Frozen before the independent evaluation. Pre-freeze changes after the pilot: context-budget subdivision (no truncation), all evidence fixes from the pilot."
+}

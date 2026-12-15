@@ -1,0 +1,260 @@
+{
+ "case_id": "S05",
+ "sha256": "d37c6e4c6de304a1c39378d80a4b011b997193a32224bf27c954e0069b705eae",
+ "fictional": true,
+ "input": {
+  "per_container": "1",
+  "unit": "L",
+  "count": 4,
+  "location_id": "loc-acid"
+ },
+ "annotations": {
+  "scope_note": "제7항 '산류와 분리하여 보관' — 보관 분리 명시"
+ },
+ "extraction": {
+  "product_name": {
+   "value": "가상 수산화나트륨 25% 용액",
+   "unit": null,
+   "page": 1,
+   "quote": "제품명: 가상 수산화나트륨 25% 용액",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "supplier": {
+   "value": "가상화학(주) (FICTIONAL)",
+   "unit": null,
+   "page": 1,
+   "quote": "공급자: 가상화학(주) (FICTIONAL)",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "revision_date": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "signal_word": {
+   "value": "위험",
+   "unit": null,
+   "page": 1,
+   "quote": "신호어: 위험",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "h_codes": [
+   {
+    "value": "H290",
+    "unit": null,
+    "page": 1,
+    "quote": "H290 금속을 부식시킬 수 있음",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   },
+   {
+    "value": "H314",
+    "unit": null,
+    "page": 1,
+    "quote": "H314 피부에 심한 화상과 눈에 손상을 일으킴",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   }
+  ],
+  "components": [
+   {
+    "name": {
+     "value": "수산화나트륨",
+     "unit": null,
+     "page": 1,
+     "quote": "수산화나트륨 | 1310-73-2 | 25 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "cas": {
+     "value": "1310-73-2",
+     "unit": null,
+     "page": 1,
+     "quote": "수산화나트륨 | 1310-73-2 | 25 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "concentration": {
+     "value": "25",
+     "unit": "wt%",
+     "page": 1,
+     "quote": "수산화나트륨 | 1310-73-2 | 25 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "confidential": false
+   },
+   {
+    "name": {
+     "value": "물",
+     "unit": null,
+     "page": 1,
+     "quote": "물 | 7732-18-5 | 75 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "cas": {
+     "value": "7732-18-5",
+     "unit": null,
+     "page": 1,
+     "quote": "물 | 7732-18-5 | 75 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "concentration": {
+     "value": "75",
+     "unit": "wt%",
+     "page": 1,
+     "quote": "물 | 7732-18-5 | 75 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "confidential": false
+   }
+  ],
+  "storage_conditions": [
+   {
+    "value": "보관: 산류와 분리하여 보관할 것",
+    "unit": null,
+    "page": 1,
+    "quote": "보관: 산류와 분리하여 보관할 것",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   }
+  ],
+  "ppe_statements": [
+   {
+    "value": "눈 보호: 보안면 착용",
+    "unit": null,
+    "page": 1,
+    "quote": "눈 보호: 보안면 착용",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   },
+   {
+    "value": "손 보호: 내화학장갑 착용",
+    "unit": null,
+    "page": 1,
+    "quote": "손 보호: 내화학장갑 착용",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   }
+  ],
+  "physical_state": {
+   "value": "액체",
+   "unit": null,
+   "page": 1,
+   "quote": "물리적 상태: 액체",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "flash_point": {
+   "value": null,
+   "unit": null,
+   "page": 1,
+   "quote": "인화점: 해당 없음",
+   "status": "not_applicable",
+   "source": "llm",
+   "issues": []
+  },
+  "boiling_point": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "auto_ignition": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "specific_gravity": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "density": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "ph": {
+   "value": "14",
+   "unit": null,
+   "page": 1,
+   "quote": "pH: 14",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "solubility": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "section10_status": "extracted",
+  "incompatible_materials": [
+   {
+    "text": "피해야 할 물질: 산류, 금속",
+    "section": 10,
+    "page": 1,
+    "status": "extracted",
+    "scope": "storage_incompatibility",
+    "scope_quote": "산류",
+    "issues": []
+   }
+  ],
+  "hazmat_statement": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "llm_notes": [],
+  "suspected_instructions": []
+ }
+}

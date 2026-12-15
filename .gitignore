@@ -1,0 +1,68 @@
+# --- secrets ---
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+
+# --- private / provided source materials (never public) ---
+sources/
+private/
+
+# --- runtime data: DB, uploads, generated outputs, logs ---
+data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+logs/
+*.log
+uploads/
+outputs/
+
+# --- unverified or license-unresolved assets ---
+assets/private/
+assets/**/_unverified/
+
+# --- real manufacturer SDS (local evaluation only; see eval/datasets/real/MANIFEST.md) ---
+eval/datasets/real/*
+!eval/datasets/real/MANIFEST.md
+eval/results/**/raw_private/
+
+# --- model files ---
+*.gguf
+*.safetensors
+models/
+
+# --- python / tooling ---
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+tmp/
+*.tmp
+
+# --- os / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- real-SDS draft answer keys quote non-redistributable documents (keep README only) ---
+eval/ground_truth/real/*
+!eval/ground_truth/real/README.md
+# generated runtime outputs
+data/
+
+# --- restricted evaluation materials derived from real SDS (excerpts; redistribution not permitted) ---
+eval/ground_truth/real/*
+!eval/ground_truth/real/README.md
+eval/results/real/
+
+# --- local tool config ---
+.claude/

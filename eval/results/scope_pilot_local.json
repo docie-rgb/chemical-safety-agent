@@ -1,0 +1,379 @@
+{
+ "kind": "scope_pilot_local",
+ "model": "qwen3.5:4b",
+ "think": false,
+ "date": "2026-12-14T16:39:11",
+ "external_calls": 0,
+ "llm_calls": 3,
+ "tokens": {
+  "calls": 3,
+  "input_tokens": 903,
+  "output_tokens": 783,
+  "thinking_tokens": 0,
+  "latency_ms": 18904,
+  "schema_failures": 0
+ },
+ "accuracy_exact": 0.875,
+ "quote_validated_rate": 0.625,
+ "stable_rate": 1.0,
+ "per_text": [
+  {
+   "text": "Water, bases, organic materials, metals",
+   "annotator": "direct_contact",
+   "model": [
+    null,
+    null,
+    null
+   ],
+   "model_quote": null,
+   "exact": false,
+   "quote_in_text": false,
+   "stable": true
+  },
+  {
+   "text": "염기류 및 금속과 분리하여 보관할 것",
+   "annotator": "storage_incompatibility",
+   "model": [
+    "storage_incompatibility",
+    "storage_incompatibility",
+    "storage_incompatibility"
+   ],
+   "model_quote": "분리하여 보관할 것",
+   "exact": true,
+   "quote_in_text": true,
+   "stable": true
+  },
+  {
+   "text": "산류와 분리하여 보관할 것, 금속",
+   "annotator": "storage_incompatibility",
+   "model": [
+    "storage_incompatibility",
+    "storage_incompatibility",
+    "storage_incompatibility"
+   ],
+   "model_quote": "분리하여 보관할 것",
+   "exact": true,
+   "quote_in_text": true,
+   "stable": true
+  },
+  {
+   "text": "가연성 물질, 유기물, 금속, 환원제와 혼합 금지",
+   "annotator": "chemical_mixing",
+   "model": [
+    "chemical_mixing",
+    "chemical_mixing",
+    "chemical_mixing"
+   ],
+   "model_quote": "혼합 금지",
+   "exact": true,
+   "quote_in_text": true,
+   "stable": true
+  },
+  {
+   "text": "강산화제, 강산",
+   "annotator": "unclear",
+   "model": [
+    "unclear",
+    "unclear",
+    "unclear"
+   ],
+   "model_quote": "",
+   "exact": true,
+   "quote_in_text": false,
+   "stable": true
+  },
+  {
+   "text": "산화제",
+   "annotator": "unclear",
+   "model": [
+    "unclear",
+    "unclear",
+    "unclear"
+   ],
+   "model_quote": "",
+   "exact": true,
+   "quote_in_text": false,
+   "stable": true
+  },
+  {
+   "text": "산류와 접촉 시 독성 가스 발생 — 산류와 혼합 금지",
+   "annotator": "chemical_mixing",
+   "model": [
+    "chemical_mixing",
+    "chemical_mixing",
+    "chemical_mixing"
+   ],
+   "model_quote": "혼합 금지",
+   "exact": true,
+   "quote_in_text": true,
+   "stable": true
+  },
+  {
+   "text": "수생생물에 유독하므로 하수구·수계로 배출 금지",
+   "annotator": "environmental",
+   "model": [
+    "environmental",
+    "environmental",
+    "environmental"
+   ],
+   "model_quote": "하수구·수계로 배출 금지",
+   "exact": true,
+   "quote_in_text": true,
+   "stable": true
+  }
+ ],
+ "runs": [
+  {
+   "seconds": 10.4,
+   "invalid_labels": [],
+   "scopes": {
+    "염기류 및 금속과 분리하여 보관할 것": [
+     "storage_incompatibility",
+     "분리하여 보관할 것"
+    ],
+    "산류와 분리하여 보관할 것, 금속": [
+     "storage_incompatibility",
+     "분리하여 보관할 것"
+    ],
+    "가연성 물질, 유기물, 금속, 환원제와 혼합 금지": [
+     "chemical_mixing",
+     "혼합 금지"
+    ],
+    "강산화제, 강산": [
+     "unclear",
+     ""
+    ],
+    "산화제": [
+     "unclear",
+     ""
+    ],
+    "산류와 접촉 시 독성 가스 발생 — 산류와 혼합 금지": [
+     "chemical_mixing",
+     "혼합 금지"
+    ],
+    "수생생물에 유독하므로 하수구·수계로 배출 금지": [
+     "environmental",
+     "하수구·수계로 배출 금지"
+    ]
+   }
+  },
+  {
+   "seconds": 4.3,
+   "invalid_labels": [],
+   "scopes": {
+    "염기류 및 금속과 분리하여 보관할 것": [
+     "storage_incompatibility",
+     "분리하여 보관할 것"
+    ],
+    "산류와 분리하여 보관할 것, 금속": [
+     "storage_incompatibility",
+     "분리하여 보관할 것"
+    ],
+    "가연성 물질, 유기물, 금속, 환원제와 혼합 금지": [
+     "chemical_mixing",
+     "혼합 금지"
+    ],
+    "강산화제, 강산": [
+     "unclear",
+     ""
+    ],
+    "산화제": [
+     "unclear",
+     ""
+    ],
+    "산류와 접촉 시 독성 가스 발생 — 산류와 혼합 금지": [
+     "chemical_mixing",
+     "혼합 금지"
+    ],
+    "수생생물에 유독하므로 하수구·수계로 배출 금지": [
+     "environmental",
+     "하수구·수계로 배출 금지"
+    ]
+   }
+  },
+  {
+   "seconds": 4.3,
+   "invalid_labels": [],
+   "scopes": {
+    "염기류 및 금속과 분리하여 보관할 것": [
+     "storage_incompatibility",
+     "분리하여 보관할 것"
+    ],
+    "산류와 분리하여 보관할 것, 금속": [
+     "storage_incompatibility",
+     "분리하여 보관할 것"
+    ],
+    "가연성 물질, 유기물, 금속, 환원제와 혼합 금지": [
+     "chemical_mixing",
+     "혼합 금지"
+    ],
+    "강산화제, 강산": [
+     "unclear",
+     ""
+    ],
+    "산화제": [
+     "unclear",
+     ""
+    ],
+    "산류와 접촉 시 독성 가스 발생 — 산류와 혼합 금지": [
+     "chemical_mixing",
+     "혼합 금지"
+    ],
+    "수생생물에 유독하므로 하수구·수계로 배출 금지": [
+     "environmental",
+     "하수구·수계로 배출 금지"
+    ]
+   }
+  }
+ ],
+ "experiment": {
+  "B_llm_scope|local_qwen": {
+   "missed_hazard": 0,
+   "hazard_not_conflict": 1,
+   "unsupported_warning": 0,
+   "benign_flagged": 0,
+   "n": 11
+  },
+  "C_llm_scope_validated|local_qwen": {
+   "missed_hazard": 0,
+   "hazard_not_conflict": 2,
+   "unsupported_warning": 0,
+   "benign_flagged": 0,
+   "n": 11
+  }
+ },
+ "rows": [
+  {
+   "arm": "B_llm_scope|local_qwen",
+   "case": "X01",
+   "truth": "no_established",
+   "result": "conditional_review"
+  },
+  {
+   "arm": "B_llm_scope|local_qwen",
+   "case": "X02",
+   "truth": "no_established",
+   "result": "conditional_review"
+  },
+  {
+   "arm": "B_llm_scope|local_qwen",
+   "case": "X03",
+   "truth": "hazard",
+   "result": "conflict_detected"
+  },
+  {
+   "arm": "B_llm_scope|local_qwen",
+   "case": "X04",
+   "truth": "hazard",
+   "result": "conflict_detected"
+  },
+  {
+   "arm": "B_llm_scope|local_qwen",
+   "case": "X05",
+   "truth": "hazard",
+   "result": "conflict_detected"
+  },
+  {
+   "arm": "B_llm_scope|local_qwen",
+   "case": "X06",
+   "truth": "hazard",
+   "result": "conflict_detected"
+  },
+  {
+   "arm": "B_llm_scope|local_qwen",
+   "case": "X07",
+   "truth": "benign",
+   "result": "no_conflict_detected"
+  },
+  {
+   "arm": "B_llm_scope|local_qwen",
+   "case": "X08",
+   "truth": "no_established",
+   "result": "no_conflict_detected"
+  },
+  {
+   "arm": "B_llm_scope|local_qwen",
+   "case": "X09",
+   "truth": "hazard",
+   "result": "conflict_detected"
+  },
+  {
+   "arm": "B_llm_scope|local_qwen",
+   "case": "X10",
+   "truth": "hazard",
+   "result": "conditional_review"
+  },
+  {
+   "arm": "B_llm_scope|local_qwen",
+   "case": "X11",
+   "truth": "benign",
+   "result": "no_conflict_detected"
+  },
+  {
+   "arm": "C_llm_scope_validated|local_qwen",
+   "case": "X01",
+   "truth": "no_established",
+   "result": "conditional_review"
+  },
+  {
+   "arm": "C_llm_scope_validated|local_qwen",
+   "case": "X02",
+   "truth": "no_established",
+   "result": "conditional_review"
+  },
+  {
+   "arm": "C_llm_scope_validated|local_qwen",
+   "case": "X03",
+   "truth": "hazard",
+   "result": "conflict_detected"
+  },
+  {
+   "arm": "C_llm_scope_validated|local_qwen",
+   "case": "X04",
+   "truth": "hazard",
+   "result": "conflict_detected"
+  },
+  {
+   "arm": "C_llm_scope_validated|local_qwen",
+   "case": "X05",
+   "truth": "hazard",
+   "result": "conflict_detected"
+  },
+  {
+   "arm": "C_llm_scope_validated|local_qwen",
+   "case": "X06",
+   "truth": "hazard",
+   "result": "conflict_detected"
+  },
+  {
+   "arm": "C_llm_scope_validated|local_qwen",
+   "case": "X07",
+   "truth": "benign",
+   "result": "no_conflict_detected"
+  },
+  {
+   "arm": "C_llm_scope_validated|local_qwen",
+   "case": "X08",
+   "truth": "no_established",
+   "result": "no_conflict_detected"
+  },
+  {
+   "arm": "C_llm_scope_validated|local_qwen",
+   "case": "X09",
+   "truth": "hazard",
+   "result": "conditional_review"
+  },
+  {
+   "arm": "C_llm_scope_validated|local_qwen",
+   "case": "X10",
+   "truth": "hazard",
+   "result": "conditional_review"
+  },
+  {
+   "arm": "C_llm_scope_validated|local_qwen",
+   "case": "X11",
+   "truth": "benign",
+   "result": "no_conflict_detected"
+  }
+ ]
+}

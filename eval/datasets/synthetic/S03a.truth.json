@@ -1,0 +1,267 @@
+{
+ "case_id": "S03a",
+ "sha256": "38a5fa7fe61276fc9dce735b6f78e6e51adb890ef8eabbdbbfa37e6d62fa926b",
+ "fictional": true,
+ "input": {
+  "per_container": "20",
+  "unit": "kg",
+  "count": 1,
+  "location_id": "loc-ox"
+ },
+ "annotations": {},
+ "extraction": {
+  "product_name": {
+   "value": "가상 과산화수소 35% 용액",
+   "unit": null,
+   "page": 1,
+   "quote": "제품명: 가상 과산화수소 35% 용액",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "supplier": {
+   "value": "가상화학(주) (FICTIONAL)",
+   "unit": null,
+   "page": 1,
+   "quote": "공급자: 가상화학(주) (FICTIONAL)",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "revision_date": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "signal_word": {
+   "value": "위험",
+   "unit": null,
+   "page": 1,
+   "quote": "신호어: 위험",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "h_codes": [
+   {
+    "value": "H271",
+    "unit": null,
+    "page": 1,
+    "quote": "H271 화재 또는 폭발을 일으킬 수 있음; 강산화제",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   },
+   {
+    "value": "H302",
+    "unit": null,
+    "page": 1,
+    "quote": "H302 삼키면 유해함",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   },
+   {
+    "value": "H318",
+    "unit": null,
+    "page": 1,
+    "quote": "H318 눈에 심한 손상을 일으킴",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   }
+  ],
+  "components": [
+   {
+    "name": {
+     "value": "과산화수소",
+     "unit": null,
+     "page": 1,
+     "quote": "과산화수소 | 7722-84-1 | 35 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "cas": {
+     "value": "7722-84-1",
+     "unit": null,
+     "page": 1,
+     "quote": "과산화수소 | 7722-84-1 | 35 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "concentration": {
+     "value": "35",
+     "unit": "wt%",
+     "page": 1,
+     "quote": "과산화수소 | 7722-84-1 | 35 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "confidential": false
+   },
+   {
+    "name": {
+     "value": "물",
+     "unit": null,
+     "page": 1,
+     "quote": "물 | 7732-18-5 | 65 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "cas": {
+     "value": "7732-18-5",
+     "unit": null,
+     "page": 1,
+     "quote": "물 | 7732-18-5 | 65 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "concentration": {
+     "value": "65",
+     "unit": "wt%",
+     "page": 1,
+     "quote": "물 | 7732-18-5 | 65 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "confidential": false
+   }
+  ],
+  "storage_conditions": [
+   {
+    "value": "보관: 가연성 물질과 떨어진 곳에 보관할 것",
+    "unit": null,
+    "page": 1,
+    "quote": "보관: 가연성 물질과 떨어진 곳에 보관할 것",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   }
+  ],
+  "ppe_statements": [
+   {
+    "value": "눈 보호: 보안경 착용",
+    "unit": null,
+    "page": 1,
+    "quote": "눈 보호: 보안경 착용",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   },
+   {
+    "value": "손 보호: 보호장갑 착용",
+    "unit": null,
+    "page": 1,
+    "quote": "손 보호: 보호장갑 착용",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   }
+  ],
+  "physical_state": {
+   "value": "액체",
+   "unit": null,
+   "page": 1,
+   "quote": "물리적 상태: 액체",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "flash_point": {
+   "value": null,
+   "unit": null,
+   "page": 1,
+   "quote": "인화점: 해당 없음",
+   "status": "not_applicable",
+   "source": "llm",
+   "issues": []
+  },
+  "boiling_point": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "auto_ignition": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "specific_gravity": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "density": {
+   "value": "1.13 g/mL",
+   "unit": "g/mL",
+   "page": 1,
+   "quote": "밀도: 1.13 g/mL",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "ph": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "solubility": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "section10_status": "extracted",
+  "incompatible_materials": [
+   {
+    "text": "피해야 할 물질: 가연성 물질, 유기물, 금속, 환원제",
+    "section": 10,
+    "page": 1,
+    "status": "extracted",
+    "scope": "chemical_mixing",
+    "scope_quote": "가연성 물질",
+    "issues": []
+   }
+  ],
+  "hazmat_statement": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "llm_notes": [],
+  "suspected_instructions": []
+ }
+}

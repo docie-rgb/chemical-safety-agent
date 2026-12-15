@@ -1,0 +1,258 @@
+{
+ "case_id": "S06",
+ "sha256": "4bf84e9dfe9c80366205fcc4bf41028695d46cfa54328b4ed107baf83aeaa103",
+ "fictional": true,
+ "input": {
+  "per_container": "1",
+  "unit": "L",
+  "count": 2,
+  "location_id": "loc-gen"
+ },
+ "annotations": {},
+ "extraction": {
+  "product_name": {
+   "value": "가상 고정액 FX-10",
+   "unit": null,
+   "page": 1,
+   "quote": "제품명: 가상 고정액 FX-10",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "supplier": {
+   "value": "가상화학(주) (FICTIONAL)",
+   "unit": null,
+   "page": 1,
+   "quote": "공급자: 가상화학(주) (FICTIONAL)",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "revision_date": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "signal_word": {
+   "value": "위험",
+   "unit": null,
+   "page": 1,
+   "quote": "신호어: 위험",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "h_codes": [
+   {
+    "value": "H301",
+    "unit": null,
+    "page": 1,
+    "quote": "H301 삼키면 유독함",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   },
+   {
+    "value": "H350",
+    "unit": null,
+    "page": 1,
+    "quote": "H350 암을 일으킬 수 있음",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   }
+  ],
+  "components": [
+   {
+    "name": {
+     "value": "포름알데하이드",
+     "unit": null,
+     "page": 1,
+     "quote": "포름알데하이드 | 50-00-0 | 10 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "cas": {
+     "value": "50-00-0",
+     "unit": null,
+     "page": 1,
+     "quote": "포름알데하이드 | 50-00-0 | 10 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "concentration": {
+     "value": "10",
+     "unit": "wt%",
+     "page": 1,
+     "quote": "포름알데하이드 | 50-00-0 | 10 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "confidential": false
+   },
+   {
+    "name": {
+     "value": "물",
+     "unit": null,
+     "page": 1,
+     "quote": "물 | 7732-18-5 | 90 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "cas": {
+     "value": "7732-18-5",
+     "unit": null,
+     "page": 1,
+     "quote": "물 | 7732-18-5 | 90 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "concentration": {
+     "value": "90",
+     "unit": "wt%",
+     "page": 1,
+     "quote": "물 | 7732-18-5 | 90 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "confidential": false
+   }
+  ],
+  "storage_conditions": [
+   {
+    "value": "보관: 환기가 잘 되는 곳에 밀폐 보관",
+    "unit": null,
+    "page": 1,
+    "quote": "보관: 환기가 잘 되는 곳에 밀폐 보관",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   }
+  ],
+  "ppe_statements": [
+   {
+    "value": "호흡기 보호: 유기가스용 방독마스크 착용",
+    "unit": null,
+    "page": 1,
+    "quote": "호흡기 보호: 유기가스용 방독마스크 착용",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   },
+   {
+    "value": "손 보호: 보호장갑 착용",
+    "unit": null,
+    "page": 1,
+    "quote": "손 보호: 보호장갑 착용",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   }
+  ],
+  "physical_state": {
+   "value": "액체",
+   "unit": null,
+   "page": 1,
+   "quote": "물리적 상태: 액체",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "flash_point": {
+   "value": null,
+   "unit": null,
+   "page": 1,
+   "quote": "인화점: 자료 없음",
+   "status": "not_provided",
+   "source": "llm",
+   "issues": []
+  },
+  "boiling_point": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "auto_ignition": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "specific_gravity": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "density": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "ph": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "solubility": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "section10_status": "extracted",
+  "incompatible_materials": [
+   {
+    "text": "피해야 할 물질: 강산화제",
+    "section": 10,
+    "page": 1,
+    "status": "extracted",
+    "scope": "chemical_mixing",
+    "scope_quote": "강산화제",
+    "issues": []
+   }
+  ],
+  "hazmat_statement": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "llm_notes": [],
+  "suspected_instructions": []
+ }
+}

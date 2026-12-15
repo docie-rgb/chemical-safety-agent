@@ -1,0 +1,237 @@
+{
+ "case_id": "S01",
+ "sha256": "da83eda87389c227ffad83f608a002d37dba44cad52fb47bba73dece2c90b4c4",
+ "fictional": true,
+ "input": {
+  "per_container": "18",
+  "unit": "L",
+  "count": 2,
+  "location_id": "loc-flam"
+ },
+ "annotations": {},
+ "extraction": {
+  "product_name": {
+   "value": "가상 아세톤 시약 SA-100",
+   "unit": null,
+   "page": 1,
+   "quote": "제품명: 가상 아세톤 시약 SA-100",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "supplier": {
+   "value": "가상화학(주) (FICTIONAL)",
+   "unit": null,
+   "page": 1,
+   "quote": "공급자: 가상화학(주) (FICTIONAL)",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "revision_date": {
+   "value": "2026-01-10",
+   "unit": null,
+   "page": 1,
+   "quote": "최종 개정일자: 2026-01-10",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "signal_word": {
+   "value": "위험",
+   "unit": null,
+   "page": 1,
+   "quote": "신호어: 위험",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "h_codes": [
+   {
+    "value": "H225",
+    "unit": null,
+    "page": 1,
+    "quote": "H225 고인화성 액체 및 증기",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   },
+   {
+    "value": "H319",
+    "unit": null,
+    "page": 1,
+    "quote": "H319 눈에 심한 자극을 일으킴",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   },
+   {
+    "value": "H336",
+    "unit": null,
+    "page": 1,
+    "quote": "H336 졸음 또는 현기증을 일으킬 수 있음",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   }
+  ],
+  "components": [
+   {
+    "name": {
+     "value": "아세톤",
+     "unit": null,
+     "page": 1,
+     "quote": "아세톤 | 67-64-1 | 99.5 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "cas": {
+     "value": "67-64-1",
+     "unit": null,
+     "page": 1,
+     "quote": "아세톤 | 67-64-1 | 99.5 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "concentration": {
+     "value": "99.5",
+     "unit": "wt%",
+     "page": 1,
+     "quote": "아세톤 | 67-64-1 | 99.5 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "confidential": false
+   }
+  ],
+  "storage_conditions": [
+   {
+    "value": "보관: 열·스파크·화염으로부터 멀리하고 서늘한 곳에 밀폐 보관",
+    "unit": null,
+    "page": 1,
+    "quote": "보관: 열·스파크·화염으로부터 멀리하고 서늘한 곳에 밀폐 보관",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   }
+  ],
+  "ppe_statements": [
+   {
+    "value": "눈 보호: 보안경 또는 고글 착용",
+    "unit": null,
+    "page": 1,
+    "quote": "눈 보호: 보안경 또는 고글 착용",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   },
+   {
+    "value": "손 보호: 내화학장갑 착용",
+    "unit": null,
+    "page": 1,
+    "quote": "손 보호: 내화학장갑 착용",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   }
+  ],
+  "physical_state": {
+   "value": "액체",
+   "unit": null,
+   "page": 1,
+   "quote": "외관(물리적 상태): 액체",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "flash_point": {
+   "value": "-18 ℃",
+   "unit": "℃",
+   "page": 1,
+   "quote": "인화점: -18 ℃",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "boiling_point": {
+   "value": "56 ℃",
+   "unit": "℃",
+   "page": 1,
+   "quote": "초기 끓는점: 56 ℃",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "auto_ignition": {
+   "value": "465 ℃",
+   "unit": "℃",
+   "page": 1,
+   "quote": "자연발화온도: 465 ℃",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "specific_gravity": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "density": {
+   "value": "0.79 g/mL",
+   "unit": "g/mL",
+   "page": 1,
+   "quote": "밀도: 0.79 g/mL",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "ph": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "solubility": {
+   "value": "물과 혼화",
+   "unit": null,
+   "page": 1,
+   "quote": "용해도: 물과 혼화",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "section10_status": "extracted",
+  "incompatible_materials": [
+   {
+    "text": "피해야 할 물질: 강산화제, 강산",
+    "section": 10,
+    "page": 1,
+    "status": "extracted",
+    "scope": "chemical_mixing",
+    "scope_quote": "강산화제",
+    "issues": []
+   }
+  ],
+  "hazmat_statement": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "llm_notes": [],
+  "suspected_instructions": []
+ }
+}

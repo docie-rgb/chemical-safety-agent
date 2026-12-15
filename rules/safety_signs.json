@@ -1,0 +1,834 @@
+{
+ "schema_version": "1.0",
+ "rule_set": "safety_signs",
+ "sign_system_definitions": {
+  "osh_safety_sign": "산업안전보건법 시행규칙 별표 6의 안전보건표지 (표지 후보 선정·PDF 출력 대상)",
+  "ghs_label_pictogram": "화학물질 경고표지(용기·포장) 그림문자 — 고시 별표 2. 산안법 안전보건표지가 아님. 추출 결과 표시에만 사용",
+  "hazmat_or_gas_marking": "위험물 게시판·운반용기 주의사항, 고압가스 표시, 사내 관리 표지 — hazmat_markings.json"
+ },
+ "sources": {
+  "annex6": {
+   "source_id": "L2",
+   "effective_date": "2026-12-08",
+   "url": "https://www.law.go.kr/법령/산업안전보건법시행규칙"
+  },
+  "annex7": {
+   "source_id": "L2",
+   "effective_date": "2026-12-08",
+   "visual_check": "2026-12-14 원본 PDF 4쪽 육안 대조"
+  }
+ },
+ "general_requirements": [
+  {
+   "req_id": "SIGN-GEN-01",
+   "article": "시행규칙 제38조제2항",
+   "op_text": "필요한 경우 표지 주위에 표시사항을 글자로 덧붙여 적을 수 있다. 이 경우 글자는 흰색 바탕에 검은색 한글고딕체",
+   "verification": "verified"
+  },
+  {
+   "req_id": "SIGN-GEN-02",
+   "article": "시행규칙 제40조제3항",
+   "op_text": "안전보건표지 속의 그림 또는 부호의 크기는 안전보건표지의 크기와 비례해야 하며, 안전보건표지 전체 규격의 30퍼센트 이상이 되어야 한다",
+   "verification": "verified",
+   "implementation_note": "'규격의 30%'가 면적 기준인지 길이 기준인지 원문에 없음 → sign_dimensions에서 두 기준을 모두 계산해 표시하고 판정은 review_required"
+  },
+  {
+   "req_id": "SIGN-GEN-03",
+   "article": "시행규칙 제40조제5항",
+   "op_text": "야간에 필요한 안전보건표지는 야광물질을 사용하는 등 쉽게 알아볼 수 있도록 제작",
+   "verification": "verified"
+  }
+ ],
+ "signs": [
+  {
+   "sign_no": 101,
+   "sign_system": "osh_safety_sign",
+   "official_name": "출입금지",
+   "category": "prohibition",
+   "basic_model_annex7": 1,
+   "shape": "circle_prohibition",
+   "color_text": "바탕은 흰색, 기본모형은 빨간색, 관련 부호 및 그림은 검은색",
+   "purpose_and_place": "출입을 통제해야할 장소",
+   "place_example": "조립·해체 작업장 입구",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": null,
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 102,
+   "sign_system": "osh_safety_sign",
+   "official_name": "보행금지",
+   "category": "prohibition",
+   "basic_model_annex7": 1,
+   "shape": "circle_prohibition",
+   "color_text": "바탕은 흰색, 기본모형은 빨간색, 관련 부호 및 그림은 검은색",
+   "purpose_and_place": "사람이 걸어 다녀서는 안 될 장소",
+   "place_example": "중장비 운전 작업장",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": "P004",
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 103,
+   "sign_system": "osh_safety_sign",
+   "official_name": "차량통행금지",
+   "category": "prohibition",
+   "basic_model_annex7": 1,
+   "shape": "circle_prohibition",
+   "color_text": "바탕은 흰색, 기본모형은 빨간색, 관련 부호 및 그림은 검은색",
+   "purpose_and_place": "제반 운반기기 및 차량의 통행을 금지시켜야 할 장소",
+   "place_example": "집단보행 장소",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": "P006",
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 104,
+   "sign_system": "osh_safety_sign",
+   "official_name": "사용금지",
+   "category": "prohibition",
+   "basic_model_annex7": 1,
+   "shape": "circle_prohibition",
+   "color_text": "바탕은 흰색, 기본모형은 빨간색, 관련 부호 및 그림은 검은색",
+   "purpose_and_place": "수리 또는 고장 등으로 만지거나 작동시키는 것을 금지해야 할 기계·기구 및 설비",
+   "place_example": "고장난 기계",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": null,
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 105,
+   "sign_system": "osh_safety_sign",
+   "official_name": "탑승금지",
+   "category": "prohibition",
+   "basic_model_annex7": 1,
+   "shape": "circle_prohibition",
+   "color_text": "바탕은 흰색, 기본모형은 빨간색, 관련 부호 및 그림은 검은색",
+   "purpose_and_place": "엘리베이터 등에 타는 것이나 어떤 장소에 올라가는 것을 금지",
+   "place_example": "고장난 엘리베이터",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": null,
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 106,
+   "sign_system": "osh_safety_sign",
+   "official_name": "금연",
+   "category": "prohibition",
+   "basic_model_annex7": 1,
+   "shape": "circle_prohibition",
+   "color_text": "바탕은 흰색, 기본모형은 빨간색, 관련 부호 및 그림은 검은색",
+   "purpose_and_place": "담배를 피워서는 안 될 장소",
+   "place_example": null,
+   "place_example_status": "blank_in_source",
+   "ks_s_iso_7010_alternative": "P002",
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified",
+   "place_example_note": "별표 7 원문에서 해당 칸이 비어 있음(육안 확인 2026-12-14)"
+  },
+  {
+   "sign_no": 107,
+   "sign_system": "osh_safety_sign",
+   "official_name": "화기금지",
+   "category": "prohibition",
+   "basic_model_annex7": 1,
+   "shape": "circle_prohibition",
+   "color_text": "바탕은 흰색, 기본모형은 빨간색, 관련 부호 및 그림은 검은색",
+   "purpose_and_place": "화재가 발생할 염려가 있는 장소로서 화기 취급을 금지하는 장소",
+   "place_example": "화학물질취급 장소",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": "P003",
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 108,
+   "sign_system": "osh_safety_sign",
+   "official_name": "물체이동금지",
+   "category": "prohibition",
+   "basic_model_annex7": 1,
+   "shape": "circle_prohibition",
+   "color_text": "바탕은 흰색, 기본모형은 빨간색, 관련 부호 및 그림은 검은색",
+   "purpose_and_place": "정리 정돈 상태의 물체나 움직여서는 안 될 물체를 보존하기 위하여 필요한 장소",
+   "place_example": "절전스위치 옆",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": null,
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 201,
+   "sign_system": "osh_safety_sign",
+   "official_name": "인화성물질 경고",
+   "category": "warning",
+   "basic_model_annex7": 2,
+   "shape": "diamond",
+   "color_text": "바탕은 무색, 기본모형은 빨간색(검은색도 가능) — 별표 7 경고표지 색채 '다만' 단서",
+   "purpose_and_place": "휘발유 등 화기의 취급을 극히 주의해야 하는 물질이 있는 장소",
+   "place_example": "휘발유 저장탱크",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": null,
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 202,
+   "sign_system": "osh_safety_sign",
+   "official_name": "산화성물질 경고",
+   "category": "warning",
+   "basic_model_annex7": 2,
+   "shape": "diamond",
+   "color_text": "바탕은 무색, 기본모형은 빨간색(검은색도 가능) — 별표 7 경고표지 색채 '다만' 단서",
+   "purpose_and_place": "가열·압축하거나 강산·알칼리 등을 첨가하면 강한 산화성을 띠는 물질이 있는 장소",
+   "place_example": "질산 저장탱크",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": null,
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 203,
+   "sign_system": "osh_safety_sign",
+   "official_name": "폭발성물질 경고",
+   "category": "warning",
+   "basic_model_annex7": 2,
+   "shape": "diamond",
+   "color_text": "바탕은 무색, 기본모형은 빨간색(검은색도 가능) — 별표 7 경고표지 색채 '다만' 단서",
+   "purpose_and_place": "폭발성 물질이 있는 장소",
+   "place_example": "폭발물 저장실",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": null,
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 204,
+   "sign_system": "osh_safety_sign",
+   "official_name": "급성독성물질 경고",
+   "category": "warning",
+   "basic_model_annex7": 2,
+   "shape": "diamond",
+   "color_text": "바탕은 무색, 기본모형은 빨간색(검은색도 가능) — 별표 7 경고표지 색채 '다만' 단서",
+   "purpose_and_place": "급성독성 물질이 있는 장소",
+   "place_example": "농약 제조·보관소",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": null,
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 205,
+   "sign_system": "osh_safety_sign",
+   "official_name": "부식성물질 경고",
+   "category": "warning",
+   "basic_model_annex7": 2,
+   "shape": "diamond",
+   "color_text": "바탕은 무색, 기본모형은 빨간색(검은색도 가능) — 별표 7 경고표지 색채 '다만' 단서",
+   "purpose_and_place": "신체나 물체를 부식시키는 물질이 있는 장소",
+   "place_example": "황산 저장소",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": null,
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 206,
+   "sign_system": "osh_safety_sign",
+   "official_name": "방사성물질 경고",
+   "category": "warning",
+   "basic_model_annex7": 2,
+   "shape": "triangle",
+   "color_text": "바탕은 노란색, 기본모형, 관련 부호 및 그림은 검은색",
+   "purpose_and_place": "방사능물질이 있는 장소",
+   "place_example": "방사성 동위원소 사용실",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": "W003, W005, W027",
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 207,
+   "sign_system": "osh_safety_sign",
+   "official_name": "고압전기 경고",
+   "category": "warning",
+   "basic_model_annex7": 2,
+   "shape": "triangle",
+   "color_text": "바탕은 노란색, 기본모형, 관련 부호 및 그림은 검은색",
+   "purpose_and_place": "발전소나 고전압이 흐르는 장소",
+   "place_example": "감전우려지역 입구",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": "W012",
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 208,
+   "sign_system": "osh_safety_sign",
+   "official_name": "매달린 물체 경고",
+   "category": "warning",
+   "basic_model_annex7": 2,
+   "shape": "triangle",
+   "color_text": "바탕은 노란색, 기본모형, 관련 부호 및 그림은 검은색",
+   "purpose_and_place": "머리 위에 크레인 등과 같이 매달린 물체가 있는 장소",
+   "place_example": "크레인이 있는 작업장 입구",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": "W015",
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 209,
+   "sign_system": "osh_safety_sign",
+   "official_name": "낙하물 경고",
+   "category": "warning",
+   "basic_model_annex7": 2,
+   "shape": "triangle",
+   "color_text": "바탕은 노란색, 기본모형, 관련 부호 및 그림은 검은색",
+   "purpose_and_place": "돌 및 블록 등 떨어질 우려가 있는 물체가 있는 장소",
+   "place_example": "비계 설치 장소 입구",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": "W035",
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified",
+   "name_in_annex7": "낙하물체 경고"
+  },
+  {
+   "sign_no": 210,
+   "sign_system": "osh_safety_sign",
+   "official_name": "고온 경고",
+   "category": "warning",
+   "basic_model_annex7": 2,
+   "shape": "triangle",
+   "color_text": "바탕은 노란색, 기본모형, 관련 부호 및 그림은 검은색",
+   "purpose_and_place": "고도의 열을 발하는 물체 또는 온도가 아주 높은 장소",
+   "place_example": "주물작업장 입구",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": "W017",
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 211,
+   "sign_system": "osh_safety_sign",
+   "official_name": "저온 경고",
+   "category": "warning",
+   "basic_model_annex7": 2,
+   "shape": "triangle",
+   "color_text": "바탕은 노란색, 기본모형, 관련 부호 및 그림은 검은색",
+   "purpose_and_place": "아주 차가운 물체 또는 온도가 아주 낮은 장소",
+   "place_example": "냉동작업장 입구",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": "W010",
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 212,
+   "sign_system": "osh_safety_sign",
+   "official_name": "몸균형 상실 경고",
+   "category": "warning",
+   "basic_model_annex7": 2,
+   "shape": "triangle",
+   "color_text": "바탕은 노란색, 기본모형, 관련 부호 및 그림은 검은색",
+   "purpose_and_place": "미끄러운 장소 등 넘어지기 쉬운 장소",
+   "place_example": "경사진 통로 입구",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": "W011",
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 213,
+   "sign_system": "osh_safety_sign",
+   "official_name": "레이저광선 경고",
+   "category": "warning",
+   "basic_model_annex7": 2,
+   "shape": "triangle",
+   "color_text": "바탕은 노란색, 기본모형, 관련 부호 및 그림은 검은색",
+   "purpose_and_place": "레이저광선에 노출될 우려가 있는 장소",
+   "place_example": "레이저실험실 입구",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": "W004",
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 214,
+   "sign_system": "osh_safety_sign",
+   "official_name": "발암성·변이원성·생식독성·전신독성·호흡기과민성 물질 경고",
+   "category": "warning",
+   "basic_model_annex7": 2,
+   "shape": "diamond",
+   "color_text": "바탕은 무색, 기본모형은 빨간색(검은색도 가능) — 별표 7 경고표지 색채 '다만' 단서",
+   "purpose_and_place": "발암성·변이원성·생식독성·전신독성·호흡기과민성 물질이 있는 장소",
+   "place_example": "납 분진 발생장소",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": null,
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 215,
+   "sign_system": "osh_safety_sign",
+   "official_name": "위험장소 경고",
+   "category": "warning",
+   "basic_model_annex7": 2,
+   "shape": "triangle",
+   "color_text": "바탕은 노란색, 기본모형, 관련 부호 및 그림은 검은색",
+   "purpose_and_place": "그 밖에 위험한 물체 또는 그 물체가 있는 장소",
+   "place_example": "맨홀 앞 고열 금속찌꺼기 폐기장소",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": "W001",
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified",
+   "place_example_note": "원문 한 칸에 '맨홀 앞 고열 금속찌꺼기 폐기장소'로 기재 — 한 예시인지 두 예시인지 원문에서 구분되지 않아 원문 그대로 보존"
+  },
+  {
+   "sign_no": 301,
+   "sign_system": "osh_safety_sign",
+   "official_name": "보안경 착용",
+   "category": "mandatory",
+   "basic_model_annex7": 3,
+   "shape": "circle_mandatory",
+   "color_text": "바탕은 파란색, 관련 그림은 흰색",
+   "purpose_and_place": "보안경을 착용해야만 작업 또는 출입을 할 수 있는 장소",
+   "place_example": "그라인더작업장 입구",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": "M004",
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 302,
+   "sign_system": "osh_safety_sign",
+   "official_name": "방독마스크 착용",
+   "category": "mandatory",
+   "basic_model_annex7": 3,
+   "shape": "circle_mandatory",
+   "color_text": "바탕은 파란색, 관련 그림은 흰색",
+   "purpose_and_place": "방독마스크를 착용해야만 작업 또는 출입을 할 수 있는 장소",
+   "place_example": "유해물질작업장 입구",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": "M017",
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 303,
+   "sign_system": "osh_safety_sign",
+   "official_name": "방진마스크 착용",
+   "category": "mandatory",
+   "basic_model_annex7": 3,
+   "shape": "circle_mandatory",
+   "color_text": "바탕은 파란색, 관련 그림은 흰색",
+   "purpose_and_place": "방진마스크를 착용해야만 작업 또는 출입을 할 수 있는 장소",
+   "place_example": "분진이 많은 곳",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": "M016",
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 304,
+   "sign_system": "osh_safety_sign",
+   "official_name": "보안면 착용",
+   "category": "mandatory",
+   "basic_model_annex7": 3,
+   "shape": "circle_mandatory",
+   "color_text": "바탕은 파란색, 관련 그림은 흰색",
+   "purpose_and_place": "보안면을 착용해야만 작업 또는 출입을 할 수 있는 장소",
+   "place_example": "용접실 입구",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": "M019",
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 305,
+   "sign_system": "osh_safety_sign",
+   "official_name": "안전모 착용",
+   "category": "mandatory",
+   "basic_model_annex7": 3,
+   "shape": "circle_mandatory",
+   "color_text": "바탕은 파란색, 관련 그림은 흰색",
+   "purpose_and_place": "헬멧 등 안전모를 착용해야만 작업 또는 출입을 할 수 있는 장소",
+   "place_example": "갱도의 입구",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": "M014",
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 306,
+   "sign_system": "osh_safety_sign",
+   "official_name": "귀마개 착용",
+   "category": "mandatory",
+   "basic_model_annex7": 3,
+   "shape": "circle_mandatory",
+   "color_text": "바탕은 파란색, 관련 그림은 흰색",
+   "purpose_and_place": "소음장소 등 귀마개를 착용해야만 작업 또는 출입을 할 수 있는 장소",
+   "place_example": "판금작업장 입구",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": "M003",
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 307,
+   "sign_system": "osh_safety_sign",
+   "official_name": "안전화 착용",
+   "category": "mandatory",
+   "basic_model_annex7": 3,
+   "shape": "circle_mandatory",
+   "color_text": "바탕은 파란색, 관련 그림은 흰색",
+   "purpose_and_place": "안전화를 착용해야만 작업 또는 출입을 할 수 있는 장소",
+   "place_example": "채탄작업장 입구",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": "M008",
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 308,
+   "sign_system": "osh_safety_sign",
+   "official_name": "안전장갑 착용",
+   "category": "mandatory",
+   "basic_model_annex7": 3,
+   "shape": "circle_mandatory",
+   "color_text": "바탕은 파란색, 관련 그림은 흰색",
+   "purpose_and_place": "안전장갑을 착용해야 작업 또는 출입을 할 수 있는 장소",
+   "place_example": "고온 및 저온물 취급작업장 입구",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": "M009",
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 309,
+   "sign_system": "osh_safety_sign",
+   "official_name": "안전복 착용",
+   "category": "mandatory",
+   "basic_model_annex7": 3,
+   "shape": "circle_mandatory",
+   "color_text": "바탕은 파란색, 관련 그림은 흰색",
+   "purpose_and_place": "방열복 및 방한복 등의 안전복을 착용해야만 작업 또는 출입을 할 수 있는 장소",
+   "place_example": "단조작업장 입구",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": "M010",
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 401,
+   "sign_system": "osh_safety_sign",
+   "official_name": "녹십자표지",
+   "category": "guidance",
+   "basic_model_annex7": 1,
+   "shape": "circle_guidance_no_bar",
+   "color_text": "바탕은 흰색, 기본모형 및 관련 부호는 녹색, 바탕은 녹색, 관련 부호 및 그림은 흰색",
+   "purpose_and_place": "안전의식을 북돋우기 위하여 필요한 장소",
+   "place_example": "공사장 및 사람들이 많이 볼 수 있는 장소",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": null,
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified",
+   "basic_model_note": "별표 7: 기본모형 1 (사선 제외)"
+  },
+  {
+   "sign_no": 402,
+   "sign_system": "osh_safety_sign",
+   "official_name": "응급구호표지",
+   "category": "guidance",
+   "basic_model_annex7": 4,
+   "shape": "square",
+   "color_text": "바탕은 흰색, 기본모형 및 관련 부호는 녹색, 바탕은 녹색, 관련 부호 및 그림은 흰색",
+   "purpose_and_place": "응급구호설비가 있는 장소",
+   "place_example": "위생구호실 앞",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": "E003",
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified"
+  },
+  {
+   "sign_no": 403,
+   "sign_system": "osh_safety_sign",
+   "official_name": "들것",
+   "category": "guidance",
+   "basic_model_annex7": 4,
+   "shape": "square",
+   "color_text": "바탕은 흰색, 기본모형 및 관련 부호는 녹색, 바탕은 녹색, 관련 부호 및 그림은 흰색",
+   "purpose_and_place": "구호를 위한 들것이 있는 장소",
+   "place_example": null,
+   "place_example_status": "unverified",
+   "ks_s_iso_7010_alternative": "E013",
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified",
+   "place_example_note": "별표 7 403~408 '설치·부착 장소 예시' 칸이 행과 수직 정렬되지 않아 행-값 대응 확인 불가(육안 확인 2026-12-14). 인접 행에서 추정하지 않음"
+  },
+  {
+   "sign_no": 404,
+   "sign_system": "osh_safety_sign",
+   "official_name": "세안장치",
+   "category": "guidance",
+   "basic_model_annex7": 4,
+   "shape": "square",
+   "color_text": "바탕은 흰색, 기본모형 및 관련 부호는 녹색, 바탕은 녹색, 관련 부호 및 그림은 흰색",
+   "purpose_and_place": "세안장치가 있는 장소",
+   "place_example": null,
+   "place_example_status": "unverified",
+   "ks_s_iso_7010_alternative": "E011",
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified",
+   "place_example_note": "별표 7 403~408 '설치·부착 장소 예시' 칸이 행과 수직 정렬되지 않아 행-값 대응 확인 불가(육안 확인 2026-12-14). 인접 행에서 추정하지 않음"
+  },
+  {
+   "sign_no": 405,
+   "sign_system": "osh_safety_sign",
+   "official_name": "비상용기구",
+   "category": "guidance",
+   "basic_model_annex7": 4,
+   "shape": "square",
+   "color_text": "바탕은 흰색, 기본모형 및 관련 부호는 녹색, 바탕은 녹색, 관련 부호 및 그림은 흰색",
+   "purpose_and_place": "비상용기구가 있는 장소",
+   "place_example": null,
+   "place_example_status": "unverified",
+   "ks_s_iso_7010_alternative": null,
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified",
+   "place_example_note": "별표 7 403~408 '설치·부착 장소 예시' 칸이 행과 수직 정렬되지 않아 행-값 대응 확인 불가(육안 확인 2026-12-14). 인접 행에서 추정하지 않음"
+  },
+  {
+   "sign_no": 406,
+   "sign_system": "osh_safety_sign",
+   "official_name": "비상구",
+   "category": "guidance",
+   "basic_model_annex7": 4,
+   "shape": "square",
+   "color_text": "바탕은 흰색, 기본모형 및 관련 부호는 녹색, 바탕은 녹색, 관련 부호 및 그림은 흰색",
+   "purpose_and_place": "비상출입구",
+   "place_example": null,
+   "place_example_status": "unverified",
+   "ks_s_iso_7010_alternative": "E001, E002",
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified",
+   "place_example_note": "별표 7 403~408 '설치·부착 장소 예시' 칸이 행과 수직 정렬되지 않아 행-값 대응 확인 불가(육안 확인 2026-12-14). 인접 행에서 추정하지 않음"
+  },
+  {
+   "sign_no": 407,
+   "sign_system": "osh_safety_sign",
+   "official_name": "좌측비상구",
+   "category": "guidance",
+   "basic_model_annex7": 4,
+   "shape": "square",
+   "color_text": "바탕은 흰색, 기본모형 및 관련 부호는 녹색, 바탕은 녹색, 관련 부호 및 그림은 흰색",
+   "purpose_and_place": "비상구가 좌측에 있음을 알려야 하는 장소",
+   "place_example": null,
+   "place_example_status": "unverified",
+   "ks_s_iso_7010_alternative": "E001",
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified",
+   "place_example_note": "별표 7 403~408 '설치·부착 장소 예시' 칸이 행과 수직 정렬되지 않아 행-값 대응 확인 불가(육안 확인 2026-12-14). 인접 행에서 추정하지 않음"
+  },
+  {
+   "sign_no": 408,
+   "sign_system": "osh_safety_sign",
+   "official_name": "우측비상구",
+   "category": "guidance",
+   "basic_model_annex7": 4,
+   "shape": "square",
+   "color_text": "바탕은 흰색, 기본모형 및 관련 부호는 녹색, 바탕은 녹색, 관련 부호 및 그림은 흰색",
+   "purpose_and_place": "비상구가 우측에 있음을 알려야 하는 장소",
+   "place_example": null,
+   "place_example_status": "unverified",
+   "ks_s_iso_7010_alternative": "E002",
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified",
+   "place_example_note": "별표 7 403~408 '설치·부착 장소 예시' 칸이 행과 수직 정렬되지 않아 행-값 대응 확인 불가(육안 확인 2026-12-14). 인접 행에서 추정하지 않음"
+  },
+  {
+   "sign_no": 501,
+   "sign_system": "osh_safety_sign",
+   "official_name": "허가대상물질 작업장",
+   "category": "restricted_entry",
+   "basic_model_annex7": 5,
+   "shape": "rectangle_text",
+   "color_text": "글자는 흰색 바탕에 흑색. 다음 글자는 적색 - ○○○제조/사용/보관 중, - 석면취급/해체 중, - 발암물질 취급 중",
+   "purpose_and_place": "허가대상유해물질 제조, 사용 작업장",
+   "place_example": "출입구 (단, 실외 또는 출입구가 없을 시 근로자가 보기 쉬운 장소)",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": null,
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified",
+   "name_in_annex7": "허가대상유해물질 취급",
+   "basic_model_note": "별표 7은 기본모형 5로 표기, 별표 9는 모형 6·7을 '관계자외 출입금지'로 표기 — 적용 관계 미해결(review_required)"
+  },
+  {
+   "sign_no": 502,
+   "sign_system": "osh_safety_sign",
+   "official_name": "석면취급/해체 작업장",
+   "category": "restricted_entry",
+   "basic_model_annex7": 5,
+   "shape": "rectangle_text",
+   "color_text": "글자는 흰색 바탕에 흑색. 다음 글자는 적색 - ○○○제조/사용/보관 중, - 석면취급/해체 중, - 발암물질 취급 중",
+   "purpose_and_place": "석면 제조, 사용, 해체·제거 작업장",
+   "place_example": "출입구 (단, 실외 또는 출입구가 없을 시 근로자가 보기 쉬운 장소)",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": null,
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified",
+   "name_in_annex7": "석면취급 및 해체·제거",
+   "basic_model_note": "별표 7은 기본모형 5로 표기, 별표 9는 모형 6·7을 '관계자외 출입금지'로 표기 — 적용 관계 미해결(review_required)"
+  },
+  {
+   "sign_no": 503,
+   "sign_system": "osh_safety_sign",
+   "official_name": "금지대상물질의 취급 실험실 등",
+   "category": "restricted_entry",
+   "basic_model_annex7": 5,
+   "shape": "rectangle_text",
+   "color_text": "글자는 흰색 바탕에 흑색. 다음 글자는 적색 - ○○○제조/사용/보관 중, - 석면취급/해체 중, - 발암물질 취급 중",
+   "purpose_and_place": "금지유해물질 제조·사용설비가 설치된 장소",
+   "place_example": "출입구 (단, 실외 또는 출입구가 없을 시 근로자가 보기 쉬운 장소)",
+   "place_example_status": "verified",
+   "ks_s_iso_7010_alternative": null,
+   "source": {
+    "annex6": "L2 별표 6",
+    "annex7": "L2 별표 7"
+   },
+   "verification": "verified",
+   "name_in_annex7": "금지유해물질 취급",
+   "basic_model_note": "별표 7은 기본모형 5로 표기, 별표 9는 모형 6·7을 '관계자외 출입금지'로 표기 — 적용 관계 미해결(review_required)"
+  }
+ ]
+}

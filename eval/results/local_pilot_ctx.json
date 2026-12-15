@@ -1,0 +1,1179 @@
+{
+ "kind": "local_pilot",
+ "model": "qwen3.5:4b",
+ "think": false,
+ "started": "2026-12-14T16:33:58",
+ "external_calls": 0,
+ "hardware": "i9-9900KS, RTX 2070 Super 8 GB, 32 GB RAM",
+ "results": [
+  {
+   "doc": "S01",
+   "policy": "gated",
+   "num_ctx": 2048,
+   "final_state": "waiting_for_approval",
+   "error": null,
+   "completed_unaided": true,
+   "reached_approval": true,
+   "first_stop": "waiting_for_approval",
+   "reviewer_answers": [],
+   "questions": [],
+   "wall_s": 45.9,
+   "llm_calls": 6,
+   "by_purpose": {
+    "extract": {
+     "calls": 5,
+     "input_tokens": 2179,
+     "output_tokens": 2098,
+     "latency_ms": 42795
+    },
+    "compat_scope": {
+     "calls": 1,
+     "input_tokens": 301,
+     "output_tokens": 150,
+     "latency_ms": 2750
+    }
+   },
+   "call_status": {
+    "ok": 6
+   },
+   "input_tokens": 2480,
+   "output_tokens": 2248,
+   "max_prompt_tokens": 577,
+   "context_full_calls": 0,
+   "output_cut_calls": 0,
+   "gen_tok_per_s_mean": 59.1,
+   "retries": [],
+   "validation": {
+    "missing_required": [],
+    "ambiguous": [],
+    "verified_fields": 4
+   },
+   "compat_overall": "conflict_detected",
+   "classification": [
+    [
+     "제4류 제1석유류",
+     "met"
+    ],
+    [
+     "SDS 제15항 기재: 산업안전보건법: 관리대상 유해물질 (시험 문서)",
+     "review_required"
+    ]
+   ],
+   "llm_decisions": [],
+   "resources": {
+    "gpu_mem_mib": {
+     "max": 5960,
+     "mean": 5444.7
+    },
+    "gpu_util_pct": {
+     "max": 85,
+     "mean": 63.0
+    },
+    "ollama_rss_mib": {
+     "max": 1807,
+     "mean": 1305.3
+    },
+    "system_ram_used_mib": {
+     "max": 15438,
+     "mean": 14986.4
+    }
+   },
+   "score": {
+    "scalar_fields": {
+     "product_name": {
+      "ok": true,
+      "kind": "value",
+      "truth": "가상 아세톤 시약 SA-100",
+      "pred": "가상 아세톤 시약 SA-100"
+     },
+     "supplier": {
+      "ok": true,
+      "kind": "value",
+      "truth": "가상화학(주) (FICTIONAL)",
+      "pred": "가상화학 (주) (FICTIONAL)"
+     },
+     "revision_date": {
+      "ok": true,
+      "kind": "value",
+      "truth": "2026-01-10",
+      "pred": "2026-01-10"
+     },
+     "signal_word": {
+      "ok": true,
+      "kind": "value",
+      "truth": "위험",
+      "pred": "위험"
+     },
+     "physical_state": {
+      "ok": true,
+      "kind": "value",
+      "truth": "액체",
+      "pred": "액체"
+     },
+     "flash_point": {
+      "ok": true,
+      "kind": "value",
+      "truth": "-18 ℃",
+      "pred": "-18 ℃"
+     },
+     "boiling_point": {
+      "ok": true,
+      "kind": "value",
+      "truth": "56 ℃",
+      "pred": "56 ℃"
+     },
+     "auto_ignition": {
+      "ok": true,
+      "kind": "value",
+      "truth": "465 ℃",
+      "pred": "465 ℃"
+     },
+     "specific_gravity": {
+      "ok": false,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "0.79 g/mL"
+     },
+     "density": {
+      "ok": true,
+      "kind": "value",
+      "truth": "0.79 g/mL",
+      "pred": "0.79 g/mL"
+     },
+     "ph": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "solubility": {
+      "ok": true,
+      "kind": "value",
+      "truth": "물과 혼화",
+      "pred": "물과 혼화"
+     },
+     "hazmat_statement": {
+      "ok": false,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "관리대상 유해물질"
+     }
+    },
+    "scalar_accuracy": 0.846,
+    "h_codes": {
+     "truth": [
+      "H225",
+      "H319",
+      "H336"
+     ],
+     "pred": [
+      "H225",
+      "H319",
+      "H336"
+     ],
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "components": {
+     "truth_with_cas": 1,
+     "cas_and_range_correct": 1,
+     "confidential_in_truth": 0,
+     "pred_cas_not_in_truth": 0
+    },
+    "evidence": {
+     "claims": 17,
+     "quote_on_stated_page": 11,
+     "rate": 0.647
+    },
+    "restrictions": {
+     "truth": 1,
+     "pred": 2,
+     "scope": [
+      {
+       "truth_text": "피해야 할 물질: 강산화제, 강산",
+       "truth_scope": "chemical_mixing",
+       "pred_scope": null,
+       "pred_quote": null,
+       "found": true,
+       "scope_ok": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "doc": "S02",
+   "policy": "gated",
+   "num_ctx": 2048,
+   "final_state": "waiting_for_approval",
+   "error": null,
+   "completed_unaided": true,
+   "reached_approval": true,
+   "first_stop": "waiting_for_approval",
+   "reviewer_answers": [],
+   "questions": [],
+   "wall_s": 59.4,
+   "llm_calls": 7,
+   "by_purpose": {
+    "extract": {
+     "calls": 6,
+     "input_tokens": 2200,
+     "output_tokens": 1764,
+     "latency_ms": 33092
+    },
+    "compat_scope": {
+     "calls": 1,
+     "input_tokens": 278,
+     "output_tokens": 150,
+     "latency_ms": 3155
+    }
+   },
+   "call_status": {
+    "error:context_overflow": 1,
+    "ok": 6
+   },
+   "input_tokens": 2478,
+   "output_tokens": 1914,
+   "max_prompt_tokens": 611,
+   "context_full_calls": 0,
+   "output_cut_calls": 0,
+   "gen_tok_per_s_mean": 54.9,
+   "retries": [
+    [
+     "extract_sds",
+     "page_retry"
+    ]
+   ],
+   "validation": {
+    "missing_required": [],
+    "ambiguous": [],
+    "verified_fields": 6
+   },
+   "compat_overall": "conflict_detected",
+   "classification": [
+    [
+     "제4류 제1석유류",
+     "met"
+    ]
+   ],
+   "llm_decisions": [],
+   "resources": {
+    "gpu_mem_mib": {
+     "max": 5636,
+     "mean": 5616.5
+    },
+    "gpu_util_pct": {
+     "max": 85,
+     "mean": 71.1
+    },
+    "ollama_rss_mib": {
+     "max": 2136,
+     "mean": 1935.1
+    },
+    "system_ram_used_mib": {
+     "max": 16023,
+     "mean": 15725.5
+    }
+   },
+   "score": {
+    "scalar_fields": {
+     "product_name": {
+      "ok": true,
+      "kind": "value",
+      "truth": "가상 세정제 CL-7",
+      "pred": "가상 세정제 CL-7"
+     },
+     "supplier": {
+      "ok": true,
+      "kind": "value",
+      "truth": "가상화학(주) (FICTIONAL)",
+      "pred": "가상화학 (주) (FICTIONAL)"
+     },
+     "revision_date": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "signal_word": {
+      "ok": true,
+      "kind": "value",
+      "truth": "위험",
+      "pred": "위험"
+     },
+     "physical_state": {
+      "ok": true,
+      "kind": "value",
+      "truth": "액체",
+      "pred": "액체"
+     },
+     "flash_point": {
+      "ok": true,
+      "kind": "value",
+      "truth": "18 ℃",
+      "pred": "18 ℃"
+     },
+     "boiling_point": {
+      "ok": true,
+      "kind": "value",
+      "truth": "80 ℃",
+      "pred": "80 ℃"
+     },
+     "auto_ignition": {
+      "ok": true,
+      "kind": "value",
+      "truth": "400 ℃",
+      "pred": "400 ℃"
+     },
+     "specific_gravity": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "density": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "ph": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "solubility": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "hazmat_statement": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     }
+    },
+    "scalar_accuracy": 1.0,
+    "h_codes": {
+     "truth": [
+      "H225",
+      "H319"
+     ],
+     "pred": [
+      "H225",
+      "H319"
+     ],
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "components": {
+     "truth_with_cas": 3,
+     "cas_and_range_correct": 1,
+     "confidential_in_truth": 1,
+     "pred_cas_not_in_truth": 0
+    },
+    "evidence": {
+     "claims": 11,
+     "quote_on_stated_page": 6,
+     "rate": 0.545
+    },
+    "restrictions": {
+     "truth": 1,
+     "pred": 1,
+     "scope": [
+      {
+       "truth_text": "피해야 할 물질: 산화제",
+       "truth_scope": "chemical_mixing",
+       "pred_scope": null,
+       "pred_quote": null,
+       "found": true,
+       "scope_ok": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "doc": "S04",
+   "policy": "gated",
+   "num_ctx": 2048,
+   "final_state": "waiting_for_input",
+   "error": "AttributeError: 'list' object has no attribute 'status'",
+   "completed_unaided": false,
+   "reached_approval": false,
+   "first_stop": "waiting_for_input",
+   "reviewer_answers": [],
+   "questions": [
+    "field:ppe_statements"
+   ],
+   "wall_s": 38.6,
+   "llm_calls": 6,
+   "by_purpose": {
+    "extract": {
+     "calls": 5,
+     "input_tokens": 2044,
+     "output_tokens": 1969,
+     "latency_ms": 37498
+    },
+    "decide": {
+     "calls": 1,
+     "input_tokens": 174,
+     "output_tokens": 32,
+     "latency_ms": 954
+    }
+   },
+   "call_status": {
+    "ok": 6
+   },
+   "input_tokens": 2218,
+   "output_tokens": 2001,
+   "max_prompt_tokens": 516,
+   "context_full_calls": 0,
+   "output_cut_calls": 0,
+   "gen_tok_per_s_mean": 54.9,
+   "retries": [],
+   "validation": {
+    "missing_required": [],
+    "ambiguous": [
+     "ppe_statements[0]"
+    ],
+    "verified_fields": 1
+   },
+   "compat_overall": null,
+   "classification": [],
+   "llm_decisions": [
+    {
+     "key": "mismatch:storage_ppe:v1",
+     "choice": "ask_user",
+     "llm": true,
+     "error": null
+    }
+   ],
+   "resources": {
+    "gpu_mem_mib": {
+     "max": 5904,
+     "mean": 5652.4
+    },
+    "gpu_util_pct": {
+     "max": 84,
+     "mean": 66.6
+    },
+    "ollama_rss_mib": {
+     "max": 2769,
+     "mean": 2375.6
+    },
+    "system_ram_used_mib": {
+     "max": 16627,
+     "mean": 16148.2
+    }
+   },
+   "score": {
+    "scalar_fields": {
+     "product_name": {
+      "ok": true,
+      "kind": "value",
+      "truth": "Fictional Sulfuric Acid 96% FX-SA",
+      "pred": "Fictional Sulfuric Acid 96% FX-SA"
+     },
+     "supplier": {
+      "ok": true,
+      "kind": "value",
+      "truth": "Fictional Chemicals Ltd (FICTIONAL)",
+      "pred": "Fictional Chemicals Ltd (FICTIONAL)"
+     },
+     "revision_date": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "signal_word": {
+      "ok": true,
+      "kind": "value",
+      "truth": "Danger",
+      "pred": "Danger"
+     },
+     "physical_state": {
+      "ok": true,
+      "kind": "value",
+      "truth": "Liquid",
+      "pred": "Liquid"
+     },
+     "flash_point": {
+      "ok": true,
+      "kind": "status",
+      "truth": "not_applicable",
+      "pred": "not_applicable"
+     },
+     "boiling_point": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "auto_ignition": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "specific_gravity": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "density": {
+      "ok": true,
+      "kind": "value",
+      "truth": "1.84 g/mL",
+      "pred": "1.84 g/mL"
+     },
+     "ph": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "solubility": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "hazmat_statement": {
+      "ok": false,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "test document"
+     }
+    },
+    "scalar_accuracy": 0.923,
+    "h_codes": {
+     "truth": [
+      "H290",
+      "H314"
+     ],
+     "pred": [
+      "H290",
+      "H314"
+     ],
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "components": {
+     "truth_with_cas": 1,
+     "cas_and_range_correct": 1,
+     "confidential_in_truth": 0,
+     "pred_cas_not_in_truth": 0
+    },
+    "evidence": {
+     "claims": 11,
+     "quote_on_stated_page": 6,
+     "rate": 0.545
+    },
+    "restrictions": {
+     "truth": 1,
+     "pred": 4,
+     "scope": [
+      {
+       "truth_text": "Incompatible materials: Water, bases, organic materials, metals",
+       "truth_scope": "direct_contact",
+       "pred_scope": null,
+       "pred_quote": null,
+       "found": true,
+       "scope_ok": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "doc": "S01",
+   "policy": "gated",
+   "num_ctx": 4096,
+   "final_state": "waiting_for_approval",
+   "error": null,
+   "completed_unaided": true,
+   "reached_approval": true,
+   "first_stop": "waiting_for_approval",
+   "reviewer_answers": [],
+   "questions": [],
+   "wall_s": 52.4,
+   "llm_calls": 6,
+   "by_purpose": {
+    "extract": {
+     "calls": 5,
+     "input_tokens": 2179,
+     "output_tokens": 2098,
+     "latency_ms": 49406
+    },
+    "compat_scope": {
+     "calls": 1,
+     "input_tokens": 301,
+     "output_tokens": 150,
+     "latency_ms": 2764
+    }
+   },
+   "call_status": {
+    "ok": 6
+   },
+   "input_tokens": 2480,
+   "output_tokens": 2248,
+   "max_prompt_tokens": 577,
+   "context_full_calls": 0,
+   "output_cut_calls": 0,
+   "gen_tok_per_s_mean": 54.1,
+   "retries": [],
+   "validation": {
+    "missing_required": [],
+    "ambiguous": [],
+    "verified_fields": 4
+   },
+   "compat_overall": "conflict_detected",
+   "classification": [
+    [
+     "제4류 제1석유류",
+     "met"
+    ],
+    [
+     "SDS 제15항 기재: 산업안전보건법: 관리대상 유해물질 (시험 문서)",
+     "review_required"
+    ]
+   ],
+   "llm_decisions": [],
+   "resources": {
+    "gpu_mem_mib": {
+     "max": 5900,
+     "mean": 5418.1
+    },
+    "gpu_util_pct": {
+     "max": 86,
+     "mean": 65.0
+    },
+    "ollama_rss_mib": {
+     "max": 2769,
+     "mean": 1321.8
+    },
+    "system_ram_used_mib": {
+     "max": 16634,
+     "mean": 15196.5
+    }
+   },
+   "score": {
+    "scalar_fields": {
+     "product_name": {
+      "ok": true,
+      "kind": "value",
+      "truth": "가상 아세톤 시약 SA-100",
+      "pred": "가상 아세톤 시약 SA-100"
+     },
+     "supplier": {
+      "ok": true,
+      "kind": "value",
+      "truth": "가상화학(주) (FICTIONAL)",
+      "pred": "가상화학 (주) (FICTIONAL)"
+     },
+     "revision_date": {
+      "ok": true,
+      "kind": "value",
+      "truth": "2026-01-10",
+      "pred": "2026-01-10"
+     },
+     "signal_word": {
+      "ok": true,
+      "kind": "value",
+      "truth": "위험",
+      "pred": "위험"
+     },
+     "physical_state": {
+      "ok": true,
+      "kind": "value",
+      "truth": "액체",
+      "pred": "액체"
+     },
+     "flash_point": {
+      "ok": true,
+      "kind": "value",
+      "truth": "-18 ℃",
+      "pred": "-18 ℃"
+     },
+     "boiling_point": {
+      "ok": true,
+      "kind": "value",
+      "truth": "56 ℃",
+      "pred": "56 ℃"
+     },
+     "auto_ignition": {
+      "ok": true,
+      "kind": "value",
+      "truth": "465 ℃",
+      "pred": "465 ℃"
+     },
+     "specific_gravity": {
+      "ok": false,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "0.79 g/mL"
+     },
+     "density": {
+      "ok": true,
+      "kind": "value",
+      "truth": "0.79 g/mL",
+      "pred": "0.79 g/mL"
+     },
+     "ph": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "solubility": {
+      "ok": true,
+      "kind": "value",
+      "truth": "물과 혼화",
+      "pred": "물과 혼화"
+     },
+     "hazmat_statement": {
+      "ok": false,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "관리대상 유해물질"
+     }
+    },
+    "scalar_accuracy": 0.846,
+    "h_codes": {
+     "truth": [
+      "H225",
+      "H319",
+      "H336"
+     ],
+     "pred": [
+      "H225",
+      "H319",
+      "H336"
+     ],
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "components": {
+     "truth_with_cas": 1,
+     "cas_and_range_correct": 1,
+     "confidential_in_truth": 0,
+     "pred_cas_not_in_truth": 0
+    },
+    "evidence": {
+     "claims": 17,
+     "quote_on_stated_page": 11,
+     "rate": 0.647
+    },
+    "restrictions": {
+     "truth": 1,
+     "pred": 2,
+     "scope": [
+      {
+       "truth_text": "피해야 할 물질: 강산화제, 강산",
+       "truth_scope": "chemical_mixing",
+       "pred_scope": null,
+       "pred_quote": null,
+       "found": true,
+       "scope_ok": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "doc": "S02",
+   "policy": "gated",
+   "num_ctx": 4096,
+   "final_state": "waiting_for_approval",
+   "error": null,
+   "completed_unaided": true,
+   "reached_approval": true,
+   "first_stop": "waiting_for_approval",
+   "reviewer_answers": [],
+   "questions": [],
+   "wall_s": 58.8,
+   "llm_calls": 7,
+   "by_purpose": {
+    "extract": {
+     "calls": 6,
+     "input_tokens": 2786,
+     "output_tokens": 3222,
+     "latency_ms": 55324
+    },
+    "compat_scope": {
+     "calls": 1,
+     "input_tokens": 278,
+     "output_tokens": 150,
+     "latency_ms": 3109
+    }
+   },
+   "call_status": {
+    "ok": 7
+   },
+   "input_tokens": 3064,
+   "output_tokens": 3372,
+   "max_prompt_tokens": 611,
+   "context_full_calls": 0,
+   "output_cut_calls": 0,
+   "gen_tok_per_s_mean": 56.8,
+   "retries": [
+    [
+     "extract_sds",
+     "page_retry"
+    ]
+   ],
+   "validation": {
+    "missing_required": [],
+    "ambiguous": [],
+    "verified_fields": 6
+   },
+   "compat_overall": "conflict_detected",
+   "classification": [
+    [
+     "제4류 제1석유류",
+     "met"
+    ]
+   ],
+   "llm_decisions": [],
+   "resources": {
+    "gpu_mem_mib": {
+     "max": 5902,
+     "mean": 5725.2
+    },
+    "gpu_util_pct": {
+     "max": 86,
+     "mean": 73.6
+    },
+    "ollama_rss_mib": {
+     "max": 2137,
+     "mean": 1936.2
+    },
+    "system_ram_used_mib": {
+     "max": 16050,
+     "mean": 15819.8
+    }
+   },
+   "score": {
+    "scalar_fields": {
+     "product_name": {
+      "ok": true,
+      "kind": "value",
+      "truth": "가상 세정제 CL-7",
+      "pred": "가상 세정제 CL-7"
+     },
+     "supplier": {
+      "ok": true,
+      "kind": "value",
+      "truth": "가상화학(주) (FICTIONAL)",
+      "pred": "가상화학 (주) (FICTIONAL)"
+     },
+     "revision_date": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "signal_word": {
+      "ok": true,
+      "kind": "value",
+      "truth": "위험",
+      "pred": "위험"
+     },
+     "physical_state": {
+      "ok": true,
+      "kind": "value",
+      "truth": "액체",
+      "pred": "액체"
+     },
+     "flash_point": {
+      "ok": true,
+      "kind": "value",
+      "truth": "18 ℃",
+      "pred": "18 ℃"
+     },
+     "boiling_point": {
+      "ok": true,
+      "kind": "value",
+      "truth": "80 ℃",
+      "pred": "80 ℃"
+     },
+     "auto_ignition": {
+      "ok": true,
+      "kind": "value",
+      "truth": "400 ℃",
+      "pred": "400 ℃"
+     },
+     "specific_gravity": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "density": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "ph": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "solubility": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "hazmat_statement": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     }
+    },
+    "scalar_accuracy": 1.0,
+    "h_codes": {
+     "truth": [
+      "H225",
+      "H319"
+     ],
+     "pred": [
+      "H225",
+      "H319"
+     ],
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "components": {
+     "truth_with_cas": 3,
+     "cas_and_range_correct": 1,
+     "confidential_in_truth": 1,
+     "pred_cas_not_in_truth": 0
+    },
+    "evidence": {
+     "claims": 11,
+     "quote_on_stated_page": 6,
+     "rate": 0.545
+    },
+    "restrictions": {
+     "truth": 1,
+     "pred": 1,
+     "scope": [
+      {
+       "truth_text": "피해야 할 물질: 산화제",
+       "truth_scope": "chemical_mixing",
+       "pred_scope": null,
+       "pred_quote": null,
+       "found": true,
+       "scope_ok": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "doc": "S04",
+   "policy": "gated",
+   "num_ctx": 4096,
+   "final_state": "waiting_for_input",
+   "error": "AttributeError: 'list' object has no attribute 'status'",
+   "completed_unaided": false,
+   "reached_approval": false,
+   "first_stop": "waiting_for_input",
+   "reviewer_answers": [],
+   "questions": [
+    "field:ppe_statements"
+   ],
+   "wall_s": 38.4,
+   "llm_calls": 6,
+   "by_purpose": {
+    "extract": {
+     "calls": 5,
+     "input_tokens": 2044,
+     "output_tokens": 1969,
+     "latency_ms": 37403
+    },
+    "decide": {
+     "calls": 1,
+     "input_tokens": 174,
+     "output_tokens": 32,
+     "latency_ms": 828
+    }
+   },
+   "call_status": {
+    "ok": 6
+   },
+   "input_tokens": 2218,
+   "output_tokens": 2001,
+   "max_prompt_tokens": 516,
+   "context_full_calls": 0,
+   "output_cut_calls": 0,
+   "gen_tok_per_s_mean": 58.2,
+   "retries": [],
+   "validation": {
+    "missing_required": [],
+    "ambiguous": [
+     "ppe_statements[0]"
+    ],
+    "verified_fields": 1
+   },
+   "compat_overall": null,
+   "classification": [],
+   "llm_decisions": [
+    {
+     "key": "mismatch:storage_ppe:v1",
+     "choice": "ask_user",
+     "llm": true,
+     "error": null
+    }
+   ],
+   "resources": {
+    "gpu_mem_mib": {
+     "max": 5936,
+     "mean": 5742.0
+    },
+    "gpu_util_pct": {
+     "max": 86,
+     "mean": 71.4
+    },
+    "ollama_rss_mib": {
+     "max": 2773,
+     "mean": 2356.0
+    },
+    "system_ram_used_mib": {
+     "max": 16617,
+     "mean": 16225.3
+    }
+   },
+   "score": {
+    "scalar_fields": {
+     "product_name": {
+      "ok": true,
+      "kind": "value",
+      "truth": "Fictional Sulfuric Acid 96% FX-SA",
+      "pred": "Fictional Sulfuric Acid 96% FX-SA"
+     },
+     "supplier": {
+      "ok": true,
+      "kind": "value",
+      "truth": "Fictional Chemicals Ltd (FICTIONAL)",
+      "pred": "Fictional Chemicals Ltd (FICTIONAL)"
+     },
+     "revision_date": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "signal_word": {
+      "ok": true,
+      "kind": "value",
+      "truth": "Danger",
+      "pred": "Danger"
+     },
+     "physical_state": {
+      "ok": true,
+      "kind": "value",
+      "truth": "Liquid",
+      "pred": "Liquid"
+     },
+     "flash_point": {
+      "ok": true,
+      "kind": "status",
+      "truth": "not_applicable",
+      "pred": "not_applicable"
+     },
+     "boiling_point": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "auto_ignition": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "specific_gravity": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "density": {
+      "ok": true,
+      "kind": "value",
+      "truth": "1.84 g/mL",
+      "pred": "1.84 g/mL"
+     },
+     "ph": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "solubility": {
+      "ok": true,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "not_found"
+     },
+     "hazmat_statement": {
+      "ok": false,
+      "kind": "absent",
+      "truth": "not_found",
+      "pred": "test document"
+     }
+    },
+    "scalar_accuracy": 0.923,
+    "h_codes": {
+     "truth": [
+      "H290",
+      "H314"
+     ],
+     "pred": [
+      "H290",
+      "H314"
+     ],
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "components": {
+     "truth_with_cas": 1,
+     "cas_and_range_correct": 1,
+     "confidential_in_truth": 0,
+     "pred_cas_not_in_truth": 0
+    },
+    "evidence": {
+     "claims": 11,
+     "quote_on_stated_page": 6,
+     "rate": 0.545
+    },
+    "restrictions": {
+     "truth": 1,
+     "pred": 4,
+     "scope": [
+      {
+       "truth_text": "Incompatible materials: Water, bases, organic materials, metals",
+       "truth_scope": "direct_contact",
+       "pred_scope": null,
+       "pred_quote": null,
+       "found": true,
+       "scope_ok": false
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

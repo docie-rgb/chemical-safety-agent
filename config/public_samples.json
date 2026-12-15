@@ -1,0 +1,9 @@
+{
+ "_comment": "Bundled FICTIONAL SDS samples. In public mode (CSA_PUBLIC=1) these are the only accepted inputs; uploads are disabled.",
+ "samples": [
+  {"id": "S01", "title": "가상 아세톤 시약 (국문, 단일 성분, 인화성 액체)", "path": "eval/datasets/synthetic/S01.pdf"},
+  {"id": "S04", "title": "Fictional Sulfuric Acid (English, corrosive, 'Water' restriction)", "path": "eval/datasets/synthetic/S04.pdf"},
+  {"id": "S03a", "title": "가상 과산화수소 35% 용액 (국문, 산화성)", "path": "eval/datasets/synthetic/S03a.pdf"},
+  {"id": "S05", "title": "가상 수산화나트륨 25% 용액 (국문, 산 보관장 충돌 사례)", "path": "eval/datasets/synthetic/S05.pdf"}
+ ]
+}

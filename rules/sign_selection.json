@@ -1,0 +1,223 @@
+{
+ "schema_version": "1.0",
+ "rule_set": "sign_selection",
+ "basis": "IMPL",
+ "scope": "산안법 안전보건표지(별표 6) 후보 선정. 표지의 존재·명칭·용도(별표 6·7)는 verified이고, 'SDS 근거 → 표지' 매핑은 별표 7의 용도 문구를 근거로 한 구현 가정이다. 결과는 후보이며 관리자가 최종 선택한다.",
+ "inputs": [
+  "GHS H-code(MSDS 제2항 추출, 원문 근거 필수)",
+  "안전보건규칙 별표 1 분류 후보",
+  "위험물 유별 후보",
+  "보호구 검토 결과(ppe_review)"
+ ],
+ "rules": [
+  {
+   "rule_id": "SEL-201",
+   "sign_no": 201,
+   "when_any": {
+    "h_codes": [
+     "H220",
+     "H221",
+     "H222",
+     "H223",
+     "H224",
+     "H225",
+     "H226",
+     "H228"
+    ],
+    "osh_categories": [
+     "OSH-4",
+     "OSH-5"
+    ],
+    "hazmat_classes": [
+     4
+    ]
+   },
+   "annex7_purpose": "휘발유 등 화기의 취급을 극히 주의해야 하는 물질이 있는 장소",
+   "verification": "implementation_assumption"
+  },
+  {
+   "rule_id": "SEL-202",
+   "sign_no": 202,
+   "when_any": {
+    "h_codes": [
+     "H270",
+     "H271",
+     "H272"
+    ],
+    "osh_categories": [
+     "OSH-3"
+    ],
+    "hazmat_classes": [
+     1,
+     6
+    ]
+   },
+   "annex7_purpose": "가열·압축하거나 강산·알칼리 등을 첨가하면 강한 산화성을 띠는 물질이 있는 장소",
+   "verification": "implementation_assumption"
+  },
+  {
+   "rule_id": "SEL-203",
+   "sign_no": 203,
+   "when_any": {
+    "h_codes": [
+     "H200",
+     "H201",
+     "H202",
+     "H203",
+     "H204",
+     "H205",
+     "H240",
+     "H241"
+    ],
+    "osh_categories": [
+     "OSH-1"
+    ],
+    "hazmat_classes": [
+     5
+    ]
+   },
+   "annex7_purpose": "폭발성 물질이 있는 장소",
+   "verification": "implementation_assumption"
+  },
+  {
+   "rule_id": "SEL-204",
+   "sign_no": 204,
+   "when_any": {
+    "h_codes": [
+     "H300",
+     "H301",
+     "H310",
+     "H311",
+     "H330",
+     "H331"
+    ],
+    "osh_categories": [
+     "OSH-7"
+    ]
+   },
+   "annex7_purpose": "급성독성 물질이 있는 장소",
+   "verification": "implementation_assumption"
+  },
+  {
+   "rule_id": "SEL-205",
+   "sign_no": 205,
+   "when_any": {
+    "h_codes": [
+     "H314",
+     "H290"
+    ],
+    "osh_categories": [
+     "OSH-6"
+    ]
+   },
+   "annex7_purpose": "신체나 물체를 부식시키는 물질이 있는 장소",
+   "verification": "implementation_assumption"
+  },
+  {
+   "rule_id": "SEL-214",
+   "sign_no": 214,
+   "when_any": {
+    "h_codes": [
+     "H334",
+     "H340",
+     "H341",
+     "H350",
+     "H351",
+     "H360",
+     "H361",
+     "H362",
+     "H370",
+     "H371",
+     "H372",
+     "H373"
+    ]
+   },
+   "annex7_purpose": "발암성·변이원성·생식독성·전신독성·호흡기과민성 물질이 있는 장소",
+   "verification": "implementation_assumption"
+  },
+  {
+   "rule_id": "SEL-215-GAS",
+   "sign_no": 215,
+   "when_any": {
+    "h_codes": [
+     "H280",
+     "H281"
+    ]
+   },
+   "annex7_purpose": "그 밖에 위험한 물체 또는 그 물체가 있는 장소",
+   "note": "별표 6에 고압가스 전용 법정 표지는 없다. 215(위험장소 경고)는 일반 위험장소 경고이며 고압가스 전용 표지로 설명하지 않는다. 가압가스라는 사실만으로 배정하지 않고, 아래 장소 조건이 확인될 때만 설치 후보로 확정한다.",
+   "verification": "implementation_assumption",
+   "review_required": true,
+   "candidate_type": "conditional_candidate",
+   "requires_conditions": [
+    "실제 보관·사용 장소에 일반 위험(용기 전도·충격·누출 등)이 있는지",
+    "산소결핍 위험(밀폐·환기 불량 장소)이 있는지 — 별도 산소결핍 관리 대상",
+    "가스별 법정 표시(고압가스 안전관리법 등, hazmat_or_gas_marking 체계)는 별도 확인",
+    "사내 보조 경고문은 법정 표지와 구분"
+   ],
+   "related_but_distinct": {
+    "GHS04": "GHS 라벨 그림문자(가압가스) — 별표 6 표지 아님",
+    "oxygen_deficiency": "질식성 가스의 산소결핍 위험 — 작업환경 조건",
+    "cylinder_hazard": "용기 전도·충격·밸브 손상",
+    "gas_specific_signage": "가스 관련 법령의 표시",
+    "internal_notice": "사내 보조 경고문"
+   }
+  },
+  {
+   "rule_id": "SEL-107",
+   "sign_no": 107,
+   "when_any": {
+    "h_codes": [
+     "H220",
+     "H221",
+     "H222",
+     "H223",
+     "H224",
+     "H225",
+     "H226",
+     "H228",
+     "H250",
+     "H270",
+     "H271",
+     "H272"
+    ],
+    "osh_categories": [
+     "OSH-4",
+     "OSH-5"
+    ]
+   },
+   "annex7_purpose": "화재가 발생할 염려가 있는 장소로서 화기 취급을 금지하는 장소",
+   "verification": "implementation_assumption"
+  },
+  {
+   "rule_id": "SEL-106",
+   "sign_no": 106,
+   "when_any": {
+    "h_codes": [
+     "H220",
+     "H221",
+     "H222",
+     "H223",
+     "H224",
+     "H225",
+     "H226",
+     "H228"
+    ],
+    "osh_categories": [
+     "OSH-4",
+     "OSH-5"
+    ]
+   },
+   "annex7_purpose": "담배를 피워서는 안 될 장소",
+   "verification": "implementation_assumption"
+  }
+ ],
+ "ppe_sign_links": {
+  "source": "ppe_review.json",
+  "note": "보호구 검토에서 MSDS 제8항에 명시된 보호구가 있으면 해당 지시표지를 후보로 연결"
+ },
+ "never": [
+  "GHS 그림문자 코드(GHS01~GHS09)를 별표 6 표지 번호로 바꿔 표시하지 않는다",
+  "위험물 게시판(화기엄금 등)이나 운반용기 주의사항을 산안법 안전보건표지로 표시하지 않는다"
+ ]
+}

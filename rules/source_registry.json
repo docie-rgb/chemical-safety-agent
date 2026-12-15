@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "collected_on": "2026-12-14",
+  "note": "Only 현행 (in-force) versions are used for executable rules. Scheduled versions are listed for awareness only. Snapshot download links (flSeq) change on amendment; source_url is the stable current-version address.",
+  "sources": [
+    {
+      "source_id": "L1",
+      "title": "산업안전보건법",
+      "type": "법률",
+      "scope_used": "제37조(안전보건표지), 제110~115조(MSDS·경고표시)",
+      "effective_date": "2026-12-08",
+      "promulgation": "법률 제21534호",
+      "scheduled_versions": ["2027-01-01", "2027-01-08", "2027-01-28", "2027-04-28", "2027-10-28"],
+      "source_url": "https://www.law.go.kr/법령/산업안전보건법",
+      "accessed_on": "2026-12-14",
+      "verification": "verified"
+    },
+    {
+      "source_id": "L2",
+      "title": "산업안전보건법 시행규칙",
+      "type": "고용노동부령",
+      "scope_used": "제38조, 제39조, 제40조(③ 그림·부호 30% 이상), 별표 6·7·8·9",
+      "effective_date": "2026-12-08",
+      "promulgation": "고용노동부령 제490호",
+      "scheduled_versions": [],
+      "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙",
+      "annex_snapshots": {
+        "별표6": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=172344541&bylClsCd=110201",
+        "별표7": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=172344549&bylClsCd=110201",
+        "별표8": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=172344561&bylClsCd=110201",
+        "별표9": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=172344567&bylClsCd=110201"
+      },
+      "accessed_on": "2026-12-14",
+      "verification": "verified",
+      "open_issues": [
+        "별표 6~9 머리에 개정 표시가 없어 최종 개정일 미확인(2019.12.26 전부개정 이후 미개정으로 추정)",
+        "별표 7 403~408 설치·부착 장소 예시 칸 행 정렬 불명확(육안 확인 2026-12-14) → unverified",
+        "별표 7은 출입금지표지(501~503)를 기본모형 5로, 별표 9는 모형 6·7을 '관계자외 출입금지'로 표기 → 적용 관계 미해결"
+      ]
+    },
+    {
+      "source_id": "L3",
+      "title": "산업안전보건기준에 관한 규칙",
+      "type": "고용노동부령",
+      "scope_used": "제16조, 제17조, 제225조, 제226조, 제236조, 별표 1(위험물질의 종류), 별표 9(위험물질의 기준량, 제273조 특수화학설비 관련)",
+      "effective_date": "2026-03-02",
+      "promulgation": "고용노동부령 제450호",
+      "scheduled_versions": [],
+      "source_url": "https://www.law.go.kr/법령/산업안전보건기준에관한규칙",
+      "accessed_on": "2026-12-14",
+      "verification": "verified",
+      "open_issues": ["별표 9 값-항목 짝은 추출 순서 기반(partially_verified) — 이 프로젝트는 참고 표시만 함"]
+    },
+    {
+      "source_id": "L4",
+      "title": "화학물질의 분류·표시 및 물질안전보건자료에 관한 기준",
+      "type": "고용노동부고시",
+      "scope_used": "제10조①(MSDS 16항목), 별표 2(그림문자·신호어·유해위험문구), 제11조⑦('자료 없음'/'해당 없음')",
+      "effective_date": "2026-04-24",
+      "promulgation": "고용노동부고시 제2026-26호",
+      "scheduled_versions": "unverified",
+      "source_url": "https://www.law.go.kr/행정규칙/화학물질의분류ㆍ표시및물질안전보건자료에관한기준",
+      "accessed_on": "2026-12-14",
+      "verification": "verified"
+    },
+    {
+      "source_id": "L5",
+      "title": "위험물안전관리법",
+      "type": "법률",
+      "scope_used": "제5조①②(지정수량 이상 저장 제한), 제5조⑤(지정수량 배수 합산)",
+      "effective_date": "2025-08-07",
+      "promulgation": "법률 제20231호",
+      "scheduled_versions": [],
+      "source_url": "https://www.law.go.kr/법령/위험물안전관리법",
+      "accessed_on": "2026-12-14",
+      "verification": "verified",
+      "open_issues": ["제3조(적용 제외), 제4조(지정수량 미만 — 시·도 조례) 원문 미확인"]
+    },
+    {
+      "source_id": "L6",
+      "title": "위험물안전관리법 시행령 별표 1 (위험물 및 지정수량)",
+      "type": "대통령령",
+      "scope_used": "유별·품명·지정수량, 비고 1~26",
+      "effective_date": "2026-07-01",
+      "promulgation": "대통령령 제36432호 (별표 1 <개정 2024.4.30>)",
+      "scheduled_versions": [],
+      "source_url": "https://www.law.go.kr/법령/위험물안전관리법시행령",
+      "annex_snapshots": {"별표1": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=166025439&bylClsCd=110201"},
+      "accessed_on": "2026-12-14",
+      "verification": "verified"
+    },
+    {
+      "source_id": "L7",
+      "title": "위험물안전관리법 시행규칙",
+      "type": "행정안전부령",
+      "scope_used": "제3조(품명 지정), 별표 4 Ⅲ(표지·게시판), 별표 18 Ⅲ(저장 기준), 별표 19 Ⅱ.8(운반용기 표시)·부표 2(운반 혼재)",
+      "effective_date": "2026-07-01",
+      "promulgation": "행정안전부령 제628호",
+      "scheduled_versions": [],
+      "source_url": "https://www.law.go.kr/법령/위험물안전관리법시행규칙",
+      "annex_snapshots": {
+        "별표4": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=172230071&bylClsCd=110201",
+        "별표18": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=172230389&bylClsCd=110201",
+        "별표19": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=172230425&bylClsCd=110201"
+      },
+      "accessed_on": "2026-12-14",
+      "verification": "verified"
+    },
+    {
+      "source_id": "L8",
+      "title": "위험물안전관리에 관한 세부기준",
+      "type": "소방청고시",
+      "scope_used": "제13조②(수용성 판정 시험)",
+      "effective_date": "2026-09-18",
+      "promulgation": "소방청고시 제2026-30호",
+      "scheduled_versions": "unverified",
+      "source_url": "https://www.law.go.kr/행정규칙/위험물안전관리에관한세부기준",
+      "accessed_on": "2026-12-14",
+      "verification": "verified"
+    },
+    {
+      "source_id": "L9",
+      "title": "고압가스 안전관리법 및 시행규칙",
+      "type": "법률/산업통상부령",
+      "scope_used": "고압가스 관할 법령 확인만 (용기 도색 규칙은 미구현)",
+      "effective_date": "2026-03-10 (법) / 2026-06-11 (시행규칙)",
+      "promulgation": "법률 제21438호 / 산업통상부령 제15호",
+      "scheduled_versions": ["시행규칙 2027-07-01"],
+      "source_url": "https://www.law.go.kr/법령/고압가스안전관리법",
+      "accessed_on": "2026-12-14",
+      "verification": "partially_verified",
+      "open_issues": ["시행규칙 별표 24 가스별 도색 대응 미확인 → 용기 색상 판정 기능을 구현하지 않음"]
+    },
+    {
+      "source_id": "L10",
+      "title": "저작권법",
+      "type": "법률",
+      "scope_used": "제7조(보호받지 못하는 저작물), 제24조의2(공공저작물 자유이용)",
+      "effective_date": "2026-10-29",
+      "promulgation": "법률 제21595호",
+      "source_url": "https://www.law.go.kr/법령/저작권법",
+      "accessed_on": "2026-12-14",
+      "verification": "verified"
+    },
+    {
+      "source_id": "P1",
+      "title": "위험물 법령 청사진 (사용자 학습자료, 비공개)",
+      "type": "private_reference",
+      "scope_used": "초기 구조 참고. 실행 규칙의 근거로 사용하지 않음 — 모든 값은 L5~L7·L3 원문으로 재확인",
+      "self_declared_basis": "시행령 별표 1(시행 2026.7.1), 안전보건규칙 별표 1·9(시행 2026.3.2), 확인일 2026-12-11",
+      "verification": "reference_only",
+      "public": false
+    },
+    {
+      "source_id": "IMPL",
+      "title": "구현 가정 (Implementation assumption)",
+      "type": "implementation_assumption",
+      "scope_used": "법령이 직접 정하지 않은 매핑(예: GHS 구분 → 표지 후보, SDS 키워드 → 혼재 위험군, CAS → 품명 식별). 후보 제시에만 사용하며 법정 판정 근거가 아님",
+      "verification": "implementation_assumption"
+    },
+    {
+      "source_id": "CHEM",
+      "title": "일반 화학 혼재 선별 기준 (general chemical-segregation screening)",
+      "type": "technical_reference",
+      "scope_used": "위험군 간 일반적 비양립성 선별. 공식 원문 미확보 → 결과는 conditional_review(검토 요청)까지만 낼 수 있음",
+      "verification": "reference_only"
+    }
+  ]
+}

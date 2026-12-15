@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "rule_set": "hazmat_markings",
+  "sign_system": "hazmat_or_gas_marking",
+  "scope": "위험물안전관리법 시행규칙상 게시판 주의사항과 운반용기 외부 주의사항. 산업안전보건법 안전보건표지와 별개 체계이며 서로 대체하지 않는다. 제조소등(지정수량 이상 허가시설)의 게시판·운반 시 용기 표시에 해당하며, 일반 시약장에는 참고 정보로만 제시한다.",
+  "storage_boards": {
+    "law": "위험물안전관리법 시행규칙 별표 4 Ⅲ 제2호 라목·마목",
+    "source_id": "L7", "effective_date": "2026-07-01",
+    "rules": [
+      {"rule_id": "HZM-BOARD-01", "when": [{"class": 1, "limited_to": "알칼리금속의 과산화물과 이를 함유한 것"}, {"class": 3, "limited_to": "금수성물질"}], "text": "물기엄금", "colors": "청색바탕에 백색문자"},
+      {"rule_id": "HZM-BOARD-02", "when": [{"class": 2, "excluding": "인화성고체"}], "text": "화기주의", "colors": "적색바탕에 백색문자"},
+      {"rule_id": "HZM-BOARD-03", "when": [{"class": 2, "limited_to": "인화성고체"}, {"class": 3, "limited_to": "자연발화성물질"}, {"class": 4}, {"class": 5}], "text": "화기엄금", "colors": "적색바탕에 백색문자"}
+    ],
+    "note": "제1류(알칼리금속 과산화물 외)·제6류는 별표 4 Ⅲ.2.라 목록에 주의사항 게시판이 없음",
+    "verification": "verified", "executable": true
+  },
+  "transport_container_labels": {
+    "law": "위험물안전관리법 시행규칙 별표 19 Ⅱ 제8호 다목",
+    "source_id": "L7", "effective_date": "2026-07-01",
+    "rules": [
+      {"rule_id": "HZM-LBL-1A", "class": 1, "limited_to": "알칼리금속의 과산화물 또는 이를 함유한 것", "text": ["화기·충격주의", "물기엄금", "가연물접촉주의"]},
+      {"rule_id": "HZM-LBL-1B", "class": 1, "excluding": "알칼리금속의 과산화물 또는 이를 함유한 것", "text": ["화기·충격주의", "가연물접촉주의"]},
+      {"rule_id": "HZM-LBL-2A", "class": 2, "limited_to": "철분·금속분·마그네슘 또는 이들 중 어느 하나 이상을 함유한 것", "text": ["화기주의", "물기엄금"]},
+      {"rule_id": "HZM-LBL-2B", "class": 2, "limited_to": "인화성고체", "text": ["화기엄금"]},
+      {"rule_id": "HZM-LBL-2C", "class": 2, "excluding": "철분·금속분·마그네슘 함유물 및 인화성고체", "text": ["화기주의"]},
+      {"rule_id": "HZM-LBL-3A", "class": 3, "limited_to": "자연발화성물질", "text": ["화기엄금", "공기접촉엄금"]},
+      {"rule_id": "HZM-LBL-3B", "class": 3, "limited_to": "금수성물질", "text": ["물기엄금"]},
+      {"rule_id": "HZM-LBL-4", "class": 4, "text": ["화기엄금"]},
+      {"rule_id": "HZM-LBL-5", "class": 5, "text": ["화기엄금", "충격주의"]},
+      {"rule_id": "HZM-LBL-6", "class": 6, "text": ["가연물접촉주의"]}
+    ],
+    "exceptions": ["UN 위험물 운송 권고 또는 소방청 고시 기준에 따른 표시 용기", "Ⅱ.9~12 소형 용기 완화 규정"],
+    "verification": "verified", "executable": true
+  },
+  "high_pressure_gas": {
+    "law": "고압가스 안전관리법 시행규칙 제41조, 별표 24",
+    "source_id": "L9",
+    "verification": "partially_verified",
+    "executable": false,
+    "reason": "가스별 용기 도색 대응 미확인. 용기 색으로 내용물을 추정하거나 도색 적합성을 판정하지 않는다."
+  }
+}

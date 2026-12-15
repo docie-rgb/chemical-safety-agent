@@ -1,0 +1,11 @@
+{
+ "case_id": "S01-VERIFIED",
+ "fictional": true,
+ "note": "FICTIONAL verification record for evaluation only — not a real test report",
+ "product": "가상 아세톤 시약 SA-100",
+ "claim": "수용성액체 (위험물안전관리법 시행령 별표1 비고 기준 수용성 판정)",
+ "evidence_type": "가상 시험성적서",
+ "issuer": "가상시험연구원 (FICTIONAL)",
+ "report_no": "FICT-2026-0001",
+ "date": "2026-12-01"
+}

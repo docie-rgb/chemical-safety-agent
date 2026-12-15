@@ -1,0 +1,309 @@
+{
+ "case_id": "S02",
+ "sha256": "445eae217ce8768640c2c7c2a8d148debdf3826749fb35614790e4ca560fb401",
+ "fictional": true,
+ "input": {
+  "per_container": "4",
+  "unit": "L",
+  "count": 4,
+  "location_id": "loc-flam"
+ },
+ "annotations": {},
+ "extraction": {
+  "product_name": {
+   "value": "가상 세정제 CL-7",
+   "unit": null,
+   "page": 1,
+   "quote": "제품명: 가상 세정제 CL-7",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "supplier": {
+   "value": "가상화학(주) (FICTIONAL)",
+   "unit": null,
+   "page": 1,
+   "quote": "공급자: 가상화학(주) (FICTIONAL)",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "revision_date": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "signal_word": {
+   "value": "위험",
+   "unit": null,
+   "page": 1,
+   "quote": "신호어: 위험",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "h_codes": [
+   {
+    "value": "H225",
+    "unit": null,
+    "page": 1,
+    "quote": "H225 고인화성 액체 및 증기",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   },
+   {
+    "value": "H319",
+    "unit": null,
+    "page": 1,
+    "quote": "H319 눈에 심한 자극을 일으킴",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   }
+  ],
+  "components": [
+   {
+    "name": {
+     "value": "에탄올",
+     "unit": null,
+     "page": 1,
+     "quote": "에탄올 | 64-17-5 | 30~40 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "cas": {
+     "value": "64-17-5",
+     "unit": null,
+     "page": 1,
+     "quote": "에탄올 | 64-17-5 | 30~40 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "concentration": {
+     "value": "30~40",
+     "unit": "wt%",
+     "page": 1,
+     "quote": "에탄올 | 64-17-5 | 30~40 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "confidential": false
+   },
+   {
+    "name": {
+     "value": "2-프로판올",
+     "unit": null,
+     "page": 1,
+     "quote": "2-프로판올 | 67-63-0 | 10~20 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "cas": {
+     "value": "67-63-0",
+     "unit": null,
+     "page": 1,
+     "quote": "2-프로판올 | 67-63-0 | 10~20 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "concentration": {
+     "value": "10~20",
+     "unit": "wt%",
+     "page": 1,
+     "quote": "2-프로판올 | 67-63-0 | 10~20 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "confidential": false
+   },
+   {
+    "name": {
+     "value": null,
+     "unit": null,
+     "page": 1,
+     "quote": "영업비밀 성분 | 영업비밀 | 1~5 wt%",
+     "status": "confidential",
+     "source": "llm",
+     "issues": []
+    },
+    "cas": {
+     "value": null,
+     "unit": null,
+     "page": 1,
+     "quote": "영업비밀 성분 | 영업비밀 | 1~5 wt%",
+     "status": "confidential",
+     "source": "llm",
+     "issues": []
+    },
+    "concentration": {
+     "value": "1~5",
+     "unit": "wt%",
+     "page": 1,
+     "quote": "영업비밀 성분 | 영업비밀 | 1~5 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "confidential": true
+   },
+   {
+    "name": {
+     "value": "물",
+     "unit": null,
+     "page": 1,
+     "quote": "물 | 7732-18-5 | 35~59 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "cas": {
+     "value": "7732-18-5",
+     "unit": null,
+     "page": 1,
+     "quote": "물 | 7732-18-5 | 35~59 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "concentration": {
+     "value": "35~59",
+     "unit": "wt%",
+     "page": 1,
+     "quote": "물 | 7732-18-5 | 35~59 wt%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "confidential": false
+   }
+  ],
+  "storage_conditions": [
+   {
+    "value": "보관: 화기로부터 멀리하여 보관",
+    "unit": null,
+    "page": 1,
+    "quote": "보관: 화기로부터 멀리하여 보관",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   }
+  ],
+  "ppe_statements": [
+   {
+    "value": "손 보호: 보호장갑 착용",
+    "unit": null,
+    "page": 1,
+    "quote": "손 보호: 보호장갑 착용",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   }
+  ],
+  "physical_state": {
+   "value": "액체",
+   "unit": null,
+   "page": 1,
+   "quote": "물리적 상태: 액체",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "flash_point": {
+   "value": "18 ℃",
+   "unit": "℃",
+   "page": 1,
+   "quote": "인화점: 18 ℃",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "boiling_point": {
+   "value": "80 ℃",
+   "unit": "℃",
+   "page": 1,
+   "quote": "초기 끓는점: 80 ℃",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "auto_ignition": {
+   "value": "400 ℃",
+   "unit": "℃",
+   "page": 1,
+   "quote": "자연발화온도: 400 ℃",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "specific_gravity": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "density": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "ph": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "solubility": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "section10_status": "extracted",
+  "incompatible_materials": [
+   {
+    "text": "피해야 할 물질: 산화제",
+    "section": 10,
+    "page": 1,
+    "status": "extracted",
+    "scope": "chemical_mixing",
+    "scope_quote": "산화제",
+    "issues": []
+   }
+  ],
+  "hazmat_statement": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "llm_notes": [],
+  "suspected_instructions": []
+ }
+}

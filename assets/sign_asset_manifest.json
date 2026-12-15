@@ -1,0 +1,865 @@
+{
+ "schema_version": "1.0",
+ "generated": "2026-12-14",
+ "public_repo_policy": "이 매니페스트는 공개 가능. 이미지 파일은 assets/private/ (git-ignored)에만 둔다. usage_status가 'permitted'로 바뀌기 전에는 공개 저장소에 포함하지 않는다.",
+ "ghs_pictograms": {
+  "status": "not_included",
+  "reason": "UNECE 이용조건 확인 불가(403) — 코드·명칭 텍스트로만 표시"
+ },
+ "ks_s_iso_7010": {
+  "status": "not_included",
+  "reason": "표준 저작물 — 재배포 근거 없음"
+ },
+ "import_procedure": [
+  "별표 6 PDF를 law.go.kr에서 내려받는다",
+  "python scripts/import_annex6_assets.py <PDF 경로>",
+  "assets/private/annex6/index.json의 sha256을 이 매니페스트와 대조",
+  "사용자가 이용조건을 확인하면 usage_status를 갱신"
+ ],
+ "assets": [
+  {
+   "asset_id": "OSH-A6-101",
+   "sign_no": 101,
+   "official_name": "출입금지",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o00.png",
+   "sha256": "739ca66bdd15bf688eab91f2121a942b2d7849a8a923f48bd7fbe87518405b39",
+   "pixel_size": [
+    80,
+    76
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-102",
+   "sign_no": 102,
+   "official_name": "보행금지",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o01.png",
+   "sha256": "d6628411e73771461edb05ec8bdcedc6268096147ffd5d29a49a16478f4268f7",
+   "pixel_size": [
+    80,
+    79
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-103",
+   "sign_no": 103,
+   "official_name": "차량통행금지",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o02.png",
+   "sha256": "6bea6a80e5b45e5f8ea05ea2f1c09e586234cb5739cfb35e356712dcd939ba12",
+   "pixel_size": [
+    80,
+    77
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-104",
+   "sign_no": 104,
+   "official_name": "사용금지",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o03.png",
+   "sha256": "8aa2f081c83cc0bacc6fb7c0733ab1818e91164dd32243db85a010aa1f48f219",
+   "pixel_size": [
+    80,
+    80
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-105",
+   "sign_no": 105,
+   "official_name": "탑승금지",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o04.png",
+   "sha256": "e98d24efe12277f81cfdc3a32e2d41d83929b0d0b36996eb2d6d537f3386f660",
+   "pixel_size": [
+    80,
+    77
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-106",
+   "sign_no": 106,
+   "official_name": "금연",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o05.png",
+   "sha256": "b4c613754f4fb20b1494e1794c1ad084dd8e46d6eb704d7cad84115a481c7c70",
+   "pixel_size": [
+    80,
+    78
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-107",
+   "sign_no": 107,
+   "official_name": "화기금지",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o06.png",
+   "sha256": "7391a1b41a988db3909f9268cde69f9460897515fa24ca787afc4ef4c163f9a6",
+   "pixel_size": [
+    80,
+    78
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-108",
+   "sign_no": 108,
+   "official_name": "물체이동금지",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o07.png",
+   "sha256": "62d0488676d8e02daf99d859c1f5f0bcb3e482ef61b4bd4fe5f1f621c2e6f322",
+   "pixel_size": [
+    80,
+    78
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-201",
+   "sign_no": 201,
+   "official_name": "인화성물질 경고",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o08.png",
+   "sha256": "eed009ae18547cf41b363ee815486faccb1d8b47995a5c80819f0fbbfe4ec9d7",
+   "pixel_size": [
+    103,
+    102
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-202",
+   "sign_no": 202,
+   "official_name": "산화성물질 경고",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o09.png",
+   "sha256": "f65358e2d5f56233621f161e91bfa41440a0e6b72812d8a7ba4e4fe6c29ac10b",
+   "pixel_size": [
+    104,
+    104
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-203",
+   "sign_no": 203,
+   "official_name": "폭발성물질 경고",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o10.png",
+   "sha256": "5a9ec3a3fc971c1335afa9b68a5475810175af7daa6748fcaeabc74154b1c17a",
+   "pixel_size": [
+    104,
+    103
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-204",
+   "sign_no": 204,
+   "official_name": "급성독성물질 경고",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o11.png",
+   "sha256": "476aab11e118660f39652cb0a6aaa2f0d36c2d7947bf2ad19e4e7724e167c3fe",
+   "pixel_size": [
+    103,
+    104
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-205",
+   "sign_no": 205,
+   "official_name": "부식성물질 경고",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o12.png",
+   "sha256": "327c52ebaae4c8fdfb96028553662c0d02d15492af1b514f12e469bf73c7360d",
+   "pixel_size": [
+    104,
+    108
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-206",
+   "sign_no": 206,
+   "official_name": "방사성물질 경고",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o13.png",
+   "sha256": "85e4d62417d223930854467f30e38abe170bc6c0fc482fd7b04ea6a84b44fd2a",
+   "pixel_size": [
+    80,
+    68
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-207",
+   "sign_no": 207,
+   "official_name": "고압전기 경고",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o14.png",
+   "sha256": "c888ef9f70ecd1aafba01d73e7c0fffcdef5924bed0648825f10844f2927e0a8",
+   "pixel_size": [
+    188,
+    144
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-208",
+   "sign_no": 208,
+   "official_name": "매달린 물체 경고",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o15.png",
+   "sha256": "c285a9a04c37aa89192869cc9858c5464102f5877ebe6bb50f6094c354aee22b",
+   "pixel_size": [
+    80,
+    71
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-209",
+   "sign_no": 209,
+   "official_name": "낙하물 경고",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o16.png",
+   "sha256": "413bdc32b4228c467bc348b67cfa58856bd211749002bc34cdb11412e985d1eb",
+   "pixel_size": [
+    80,
+    72
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-210",
+   "sign_no": 210,
+   "official_name": "고온 경고",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o17.png",
+   "sha256": "33d92c6ce831cfa496a81ffefa65034f15580eea67ce22abba17fb073fa19248",
+   "pixel_size": [
+    80,
+    72
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-211",
+   "sign_no": 211,
+   "official_name": "저온 경고",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o18.png",
+   "sha256": "484643e2108627c3a25a501e3e1422f7afae5e4faf0abbc07c9fe88958b592fa",
+   "pixel_size": [
+    80,
+    73
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-212",
+   "sign_no": 212,
+   "official_name": "몸균형 상실 경고",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o19.png",
+   "sha256": "1cfbf86f11cb4e4cfc711159cbfcd6483734d318fd430b5a73e92d58976a41d2",
+   "pixel_size": [
+    80,
+    69
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-213",
+   "sign_no": 213,
+   "official_name": "레이저광선 경고",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o20.png",
+   "sha256": "1ad9dd3413c1f58beb3e7f476947ee02553ae8abcbe21b787ff4c445e1875951",
+   "pixel_size": [
+    80,
+    68
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-214",
+   "sign_no": 214,
+   "official_name": "발암성·변이원성·생식독성·전신독성·호흡기과민성 물질 경고",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o21.png",
+   "sha256": "661c8ba0142db65ab20116b9e92889a88c023de248c3c71da70785bec63832e7",
+   "pixel_size": [
+    100,
+    102
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-215",
+   "sign_no": 215,
+   "official_name": "위험장소 경고",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o22.png",
+   "sha256": "fc0b6f0f38d94c469a9c1e278503555f64952d2f26e6ba6071613ce1c3acf28e",
+   "pixel_size": [
+    80,
+    69
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-301",
+   "sign_no": 301,
+   "official_name": "보안경 착용",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o23.png",
+   "sha256": "d8fcd48640d18fd83857439010af71aa40b8f2f9200369390c7816fb70720a2b",
+   "pixel_size": [
+    90,
+    89
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-302",
+   "sign_no": 302,
+   "official_name": "방독마스크 착용",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o24.png",
+   "sha256": "9148ea2d387505323f088a9049040cd3fb581c7056b325b0c69ece819931ca39",
+   "pixel_size": [
+    90,
+    88
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-303",
+   "sign_no": 303,
+   "official_name": "방진마스크 착용",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o25.png",
+   "sha256": "a3ff6d64b454bae61621ff22891b408b4f25a0629d205b98a624890a738dce3d",
+   "pixel_size": [
+    90,
+    85
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-304",
+   "sign_no": 304,
+   "official_name": "보안면 착용",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o26.png",
+   "sha256": "37754916a578b92e805d9f4350ac48e8f4d9479d52a38ea7f7345dba4630115d",
+   "pixel_size": [
+    90,
+    88
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-305",
+   "sign_no": 305,
+   "official_name": "안전모 착용",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o27.png",
+   "sha256": "d5932590f28702d46bd54ec1006f873111cfa36167a687cddbf33cafff8b35a4",
+   "pixel_size": [
+    90,
+    91
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-306",
+   "sign_no": 306,
+   "official_name": "귀마개 착용",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o28.png",
+   "sha256": "908e85da2c5d286527d3326a444f7e5d22e6903fedc2a081f797d59a60d830c1",
+   "pixel_size": [
+    90,
+    88
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-307",
+   "sign_no": 307,
+   "official_name": "안전화 착용",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o29.png",
+   "sha256": "b960d31e5e261fb1992090f6ad30cd2ebbbcd8e95e02519d342711c3d004d7d0",
+   "pixel_size": [
+    90,
+    86
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-308",
+   "sign_no": 308,
+   "official_name": "안전장갑 착용",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o30.png",
+   "sha256": "14bd7bb2c740704982c95f17e891c6a94b13663904d948d4452ece845e2a1e58",
+   "pixel_size": [
+    90,
+    86
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-309",
+   "sign_no": 309,
+   "official_name": "안전복 착용",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p1_o31.png",
+   "sha256": "45f12f5ba028548784300838ce828115bf2da15848cc234317651481dd571944",
+   "pixel_size": [
+    90,
+    91
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-401",
+   "sign_no": 401,
+   "official_name": "녹십자표지",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p2_o01.png",
+   "sha256": "57f10589737ca4fd84856f29fb43b643335ffcc717af46d38c2940c3c4e7e917",
+   "pixel_size": [
+    80,
+    79
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-402",
+   "sign_no": 402,
+   "official_name": "응급구호표지",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p2_o02.png",
+   "sha256": "4b15625392558e4fb85b168cc6910b8d3fd4e3d0944f0c494d05e7e2826c2eca",
+   "pixel_size": [
+    80,
+    80
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-403",
+   "sign_no": 403,
+   "official_name": "들것",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p2_o03.png",
+   "sha256": "161586f1c3bed666705da18704184bad12a21447b9e8ad7062849e9243d3ef14",
+   "pixel_size": [
+    80,
+    74
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-404",
+   "sign_no": 404,
+   "official_name": "세안장치",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p2_o04.png",
+   "sha256": "de0f6bf86c2fdc3fbfc7ba46ccb3fe320d4a1adbe42bf541557d02485c2e7185",
+   "pixel_size": [
+    80,
+    76
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-405",
+   "sign_no": 405,
+   "official_name": "비상용기구",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p2_o05.png",
+   "sha256": "7b573e365cb7e0e2def7d7fcca64a06fc0d484c71ca0019550fad2656eb65a4a",
+   "pixel_size": [
+    280,
+    280
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-406",
+   "sign_no": 406,
+   "official_name": "비상구",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p2_o06.png",
+   "sha256": "487e49c108e791a35ebecb014baafac36b91160de36719ad929c5bc043cbb6dc",
+   "pixel_size": [
+    80,
+    80
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-407",
+   "sign_no": 407,
+   "official_name": "좌측비상구",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p2_o07.png",
+   "sha256": "84fd0b35ecf84a5c35eb50009bd50ccec856731cd3ea0a25a78123566d778e1f",
+   "pixel_size": [
+    100,
+    63
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  },
+  {
+   "asset_id": "OSH-A6-408",
+   "sign_no": 408,
+   "official_name": "우측비상구",
+   "sign_system": "osh_safety_sign",
+   "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙 (별표 6)",
+   "source_document": "산업안전보건법 시행규칙 [별표 6] 안전보건표지의 종류와 형태 (PDF, law.go.kr 배포본의 사용자 제공 사본)",
+   "source_date": "2026-12-08 시행본; 공식 재다운로드본과 해시 일치 확인(2026-12-14)",
+   "private_file": "assets/private/annex6/p2_o08.png",
+   "sha256": "e00de9f62413f428d4bce08b60bf68fb4cf88c4323e7d1e615ff2ae4dd458803",
+   "pixel_size": [
+    100,
+    63
+   ],
+   "mapping": "page/grid position, visually checked 2026-12-14",
+   "usage_status": "approved_in_principle_pending_print_quality",
+   "usage_basis": "저작권법 제7조제1호(법령 비보호 저작물) + 국가법령정보센터 이용안내(출처 표시 조건 자유 이용). 별표 그림에 대한 개별 판단 근거 없음 → 사용자 확인 전 공개 저장소 미포함",
+   "verification_status": "mapped_visually",
+   "quality_note": "저해상도 래스터(약 80~280 px) — 인쇄용 표지 품질 부족 가능. 벡터 재작성 시 생성형 AI 사용 금지"
+  }
+ ],
+ "text_only_signs": [
+  {
+   "sign_no": 501,
+   "official_name": "허가대상물질 작업장",
+   "rendering": "text_only",
+   "note": "별표 6에 그림 없이 글자로 규정된 표지 — 앱이 규정 문구로 직접 조판(이미지 자산 불필요). 기본모형 5 vs 별표 9 모형 6·7 미해결"
+  },
+  {
+   "sign_no": 502,
+   "official_name": "석면취급/해체 작업장",
+   "rendering": "text_only",
+   "note": "별표 6에 그림 없이 글자로 규정된 표지 — 앱이 규정 문구로 직접 조판(이미지 자산 불필요). 기본모형 5 vs 별표 9 모형 6·7 미해결"
+  },
+  {
+   "sign_no": 503,
+   "official_name": "금지대상물질의 취급 실험실 등",
+   "rendering": "text_only",
+   "note": "별표 6에 그림 없이 글자로 규정된 표지 — 앱이 규정 문구로 직접 조판(이미지 자산 불필요). 기본모형 5 vs 별표 9 모형 6·7 미해결"
+  }
+ ],
+ "non_sign_images": [
+  {
+   "file": "p2_o00.png",
+   "note": "'4.' 구분 셀 내 좁은 이미지 조각(표지 아님)"
+  },
+  {
+   "file": "p2_o09.png",
+   "note": "6. 문자 추가 시 예시문 그림(표지 아님)"
+  }
+ ],
+ "provenance": {
+  "official_download": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=172344541&bylClsCd=110201",
+  "downloaded": "2026-12-14",
+  "official_file": "sources/official/osh_rule_annex6.pdf",
+  "official_sha256": "216ae0cb…0f48 (docs/_research/annex6_provenance.md 전체값)",
+  "provided_vs_official": "byte-identical (SHA-256 동일) — 내용 비교 불필요",
+  "effective": "시행 2026.12.8, 고용노동부령 제490호",
+  "vector_available": false,
+  "raster_max_px": 280,
+  "copyright_basis": "저작권법 제7조제1호: 법령(별표 포함)은 보호받지 않는 저작물. 사용자 원칙 승인 2026-12-14. GHS·ISO 7010 자산은 이 승인 범위 밖.",
+  "third_party_images": "별표 6 PDF 안 이미지 외 포함하지 않음",
+  "print_quality": "저해상도 래스터 — 인쇄 품질 검토 전에는 표지 PDF를 '미리보기(검토 필요)'로만 표시",
+  "publication": "공개 저장소 미게시(사용자 지시: 아직 공개 금지)"
+ }
+}

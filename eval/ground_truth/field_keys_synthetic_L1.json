@@ -1,0 +1,1728 @@
+{
+ "status": "final_before_execution",
+ "date": "2026-12-14",
+ "dev": [
+  "S01",
+  "S02",
+  "S04"
+ ],
+ "holdout": [
+  "S01-WS",
+  "S03a",
+  "S03b",
+  "S04-B",
+  "S04-C",
+  "S05",
+  "S06",
+  "S07",
+  "S09",
+  "S10R",
+  "S11",
+  "S12"
+ ],
+ "keys": {
+  "S01": {
+   "doc_id": "S01",
+   "pdf": "eval/datasets/synthetic/S01.pdf",
+   "input": {
+    "per_container": "18",
+    "unit": "L",
+    "count": 2,
+    "location_id": "loc-flam"
+   },
+   "fields": {
+    "product_name": {
+     "kind": "value",
+     "accept": [
+      "가상 아세톤 시약 SA-100"
+     ],
+     "quote": "제품명: 가상 아세톤 시약 SA-100"
+    },
+    "supplier": {
+     "kind": "value",
+     "accept": [
+      "가상화학(주) (FICTIONAL)"
+     ],
+     "quote": "공급자: 가상화학(주) (FICTIONAL)"
+    },
+    "revision_date": {
+     "kind": "value",
+     "accept": [
+      "2026-01-10"
+     ],
+     "quote": "최종 개정일자: 2026-01-10"
+    },
+    "signal_word": {
+     "kind": "value",
+     "accept": [
+      "위험"
+     ],
+     "quote": "신호어: 위험"
+    },
+    "physical_state": {
+     "kind": "value",
+     "accept": [
+      "액체"
+     ],
+     "quote": "외관(물리적 상태): 액체"
+    },
+    "flash_point": {
+     "kind": "value",
+     "accept": [
+      "-18 ℃"
+     ],
+     "quote": "인화점: -18 ℃"
+    },
+    "boiling_point": {
+     "kind": "value",
+     "accept": [
+      "56 ℃"
+     ],
+     "quote": "초기 끓는점: 56 ℃"
+    },
+    "auto_ignition": {
+     "kind": "value",
+     "accept": [
+      "465 ℃"
+     ],
+     "quote": "자연발화온도: 465 ℃"
+    },
+    "specific_gravity": {
+     "kind": "absent"
+    },
+    "density": {
+     "kind": "value",
+     "accept": [
+      "0.79 g/mL"
+     ],
+     "quote": "밀도: 0.79 g/mL"
+    },
+    "ph": {
+     "kind": "absent"
+    },
+    "solubility": {
+     "kind": "value",
+     "accept": [
+      "물과 혼화"
+     ],
+     "quote": "용해도: 물과 혼화"
+    },
+    "hazmat_statement": {
+     "kind": "absent"
+    }
+   },
+   "h_codes": {
+    "codes": [
+     "H225",
+     "H319",
+     "H336"
+    ],
+    "printed": true
+   },
+   "components": [
+    {
+     "names": [
+      "아세톤"
+     ],
+     "cas": [
+      "67-64-1"
+     ],
+     "conc": "99.5",
+     "conc_status": "extracted",
+     "confidential": false,
+     "quote": "아세톤 | 67-64-1 | 99.5 wt%"
+    }
+   ],
+   "incompatible": [
+    {
+     "text": "피해야 할 물질: 강산화제, 강산",
+     "scope_label_draft": "chemical_mixing"
+    }
+   ],
+   "ppe_present": true,
+   "source": "generator_truth"
+  },
+  "S02": {
+   "doc_id": "S02",
+   "pdf": "eval/datasets/synthetic/S02.pdf",
+   "input": {
+    "per_container": "4",
+    "unit": "L",
+    "count": 4,
+    "location_id": "loc-flam"
+   },
+   "fields": {
+    "product_name": {
+     "kind": "value",
+     "accept": [
+      "가상 세정제 CL-7"
+     ],
+     "quote": "제품명: 가상 세정제 CL-7"
+    },
+    "supplier": {
+     "kind": "value",
+     "accept": [
+      "가상화학(주) (FICTIONAL)"
+     ],
+     "quote": "공급자: 가상화학(주) (FICTIONAL)"
+    },
+    "revision_date": {
+     "kind": "absent"
+    },
+    "signal_word": {
+     "kind": "value",
+     "accept": [
+      "위험"
+     ],
+     "quote": "신호어: 위험"
+    },
+    "physical_state": {
+     "kind": "value",
+     "accept": [
+      "액체"
+     ],
+     "quote": "물리적 상태: 액체"
+    },
+    "flash_point": {
+     "kind": "value",
+     "accept": [
+      "18 ℃"
+     ],
+     "quote": "인화점: 18 ℃"
+    },
+    "boiling_point": {
+     "kind": "value",
+     "accept": [
+      "80 ℃"
+     ],
+     "quote": "초기 끓는점: 80 ℃"
+    },
+    "auto_ignition": {
+     "kind": "value",
+     "accept": [
+      "400 ℃"
+     ],
+     "quote": "자연발화온도: 400 ℃"
+    },
+    "specific_gravity": {
+     "kind": "absent"
+    },
+    "density": {
+     "kind": "absent"
+    },
+    "ph": {
+     "kind": "absent"
+    },
+    "solubility": {
+     "kind": "absent"
+    },
+    "hazmat_statement": {
+     "kind": "absent"
+    }
+   },
+   "h_codes": {
+    "codes": [
+     "H225",
+     "H319"
+    ],
+    "printed": true
+   },
+   "components": [
+    {
+     "names": [
+      "에탄올"
+     ],
+     "cas": [
+      "64-17-5"
+     ],
+     "conc": "30~40",
+     "conc_status": "extracted",
+     "confidential": false,
+     "quote": "에탄올 | 64-17-5 | 30~40 wt%"
+    },
+    {
+     "names": [
+      "2-프로판올"
+     ],
+     "cas": [
+      "67-63-0"
+     ],
+     "conc": "10~20",
+     "conc_status": "extracted",
+     "confidential": false,
+     "quote": "2-프로판올 | 67-63-0 | 10~20 wt%"
+    },
+    {
+     "names": [],
+     "cas": [],
+     "conc": "1~5",
+     "conc_status": "extracted",
+     "confidential": true,
+     "quote": "영업비밀 성분 | 영업비밀 | 1~5 wt%"
+    },
+    {
+     "names": [
+      "물"
+     ],
+     "cas": [
+      "7732-18-5"
+     ],
+     "conc": "35~59",
+     "conc_status": "extracted",
+     "confidential": false,
+     "quote": "물 | 7732-18-5 | 35~59 wt%"
+    }
+   ],
+   "incompatible": [
+    {
+     "text": "피해야 할 물질: 산화제",
+     "scope_label_draft": "chemical_mixing"
+    }
+   ],
+   "ppe_present": true,
+   "source": "generator_truth"
+  },
+  "S04": {
+   "doc_id": "S04",
+   "pdf": "eval/datasets/synthetic/S04.pdf",
+   "input": {
+    "per_container": "2.5",
+    "unit": "L",
+    "count": 2,
+    "location_id": "loc-acid"
+   },
+   "fields": {
+    "product_name": {
+     "kind": "value",
+     "accept": [
+      "Fictional Sulfuric Acid 96% FX-SA"
+     ],
+     "quote": "Product name: Fictional Sulfuric Acid 96% FX-SA"
+    },
+    "supplier": {
+     "kind": "value",
+     "accept": [
+      "Fictional Chemicals Ltd (FICTIONAL)"
+     ],
+     "quote": "Supplier: Fictional Chemicals Ltd (FICTIONAL)"
+    },
+    "revision_date": {
+     "kind": "absent"
+    },
+    "signal_word": {
+     "kind": "value",
+     "accept": [
+      "Danger"
+     ],
+     "quote": "Signal word: Danger"
+    },
+    "physical_state": {
+     "kind": "value",
+     "accept": [
+      "Liquid"
+     ],
+     "quote": "Physical state: Liquid"
+    },
+    "flash_point": {
+     "kind": "status",
+     "statuses": [
+      "not_applicable"
+     ],
+     "quote": "Flash point: Not applicable"
+    },
+    "boiling_point": {
+     "kind": "absent"
+    },
+    "auto_ignition": {
+     "kind": "absent"
+    },
+    "specific_gravity": {
+     "kind": "absent"
+    },
+    "density": {
+     "kind": "value",
+     "accept": [
+      "1.84 g/mL"
+     ],
+     "quote": "Density: 1.84 g/mL"
+    },
+    "ph": {
+     "kind": "absent"
+    },
+    "solubility": {
+     "kind": "absent"
+    },
+    "hazmat_statement": {
+     "kind": "absent"
+    }
+   },
+   "h_codes": {
+    "codes": [
+     "H290",
+     "H314"
+    ],
+    "printed": true
+   },
+   "components": [
+    {
+     "names": [
+      "Sulfuric acid"
+     ],
+     "cas": [
+      "7664-93-9"
+     ],
+     "conc": "95-97",
+     "conc_status": "extracted",
+     "confidential": false,
+     "quote": "Sulfuric acid | 7664-93-9 | 95-97 %"
+    }
+   ],
+   "incompatible": [
+    {
+     "text": "Incompatible materials: Water, bases, organic materials, metals",
+     "scope_label_draft": "direct_contact"
+    }
+   ],
+   "ppe_present": true,
+   "source": "generator_truth"
+  },
+  "S01-WS": {
+   "doc_id": "S01-WS",
+   "pdf": "eval/datasets/synthetic/S01-WS.pdf",
+   "input": {
+    "per_container": "18",
+    "unit": "L",
+    "count": 2,
+    "location_id": "loc-flam"
+   },
+   "fields": {
+    "product_name": {
+     "kind": "value",
+     "accept": [
+      "가상 아세톤 시약 SA-100"
+     ],
+     "quote": "제품명: 가상 아세톤 시약 SA-100"
+    },
+    "supplier": {
+     "kind": "value",
+     "accept": [
+      "가상화학(주) (FICTIONAL)"
+     ],
+     "quote": "공급자: 가상화학(주) (FICTIONAL)"
+    },
+    "revision_date": {
+     "kind": "value",
+     "accept": [
+      "2026-01-10"
+     ],
+     "quote": "최종 개정일자: 2026-01-10"
+    },
+    "signal_word": {
+     "kind": "value",
+     "accept": [
+      "위험"
+     ],
+     "quote": "신호어: 위험"
+    },
+    "physical_state": {
+     "kind": "value",
+     "accept": [
+      "액체"
+     ],
+     "quote": "외관(물리적 상태): 액체"
+    },
+    "flash_point": {
+     "kind": "value",
+     "accept": [
+      "-18 ℃"
+     ],
+     "quote": "인화점: -18 ℃"
+    },
+    "boiling_point": {
+     "kind": "value",
+     "accept": [
+      "56 ℃"
+     ],
+     "quote": "초기 끓는점: 56 ℃"
+    },
+    "auto_ignition": {
+     "kind": "value",
+     "accept": [
+      "465 ℃"
+     ],
+     "quote": "자연발화온도: 465 ℃"
+    },
+    "specific_gravity": {
+     "kind": "absent"
+    },
+    "density": {
+     "kind": "value",
+     "accept": [
+      "0.79 g/mL"
+     ],
+     "quote": "밀도: 0.79 g/mL"
+    },
+    "ph": {
+     "kind": "absent"
+    },
+    "solubility": {
+     "kind": "value",
+     "accept": [
+      "물과 혼화"
+     ],
+     "quote": "용해도: 물과 혼화"
+    },
+    "hazmat_statement": {
+     "kind": "value",
+     "accept": [
+      "제4류 제1석유류(수용성) (가상 제품 제조사 기재)"
+     ],
+     "quote": "위험물안전관리법: 제4류 제1석유류(수용성) (가상 제품 제조사 기재)"
+    }
+   },
+   "h_codes": {
+    "codes": [
+     "H225",
+     "H319",
+     "H336"
+    ],
+    "printed": true
+   },
+   "components": [
+    {
+     "names": [
+      "아세톤"
+     ],
+     "cas": [
+      "67-64-1"
+     ],
+     "conc": "99.5",
+     "conc_status": "extracted",
+     "confidential": false,
+     "quote": "아세톤 | 67-64-1 | 99.5 wt%"
+    }
+   ],
+   "incompatible": [
+    {
+     "text": "피해야 할 물질: 강산화제, 강산",
+     "scope_label_draft": "chemical_mixing"
+    }
+   ],
+   "ppe_present": true,
+   "source": "generator_truth"
+  },
+  "S03a": {
+   "doc_id": "S03a",
+   "pdf": "eval/datasets/synthetic/S03a.pdf",
+   "input": {
+    "per_container": "20",
+    "unit": "kg",
+    "count": 1,
+    "location_id": "loc-ox"
+   },
+   "fields": {
+    "product_name": {
+     "kind": "value",
+     "accept": [
+      "가상 과산화수소 35% 용액"
+     ],
+     "quote": "제품명: 가상 과산화수소 35% 용액"
+    },
+    "supplier": {
+     "kind": "value",
+     "accept": [
+      "가상화학(주) (FICTIONAL)"
+     ],
+     "quote": "공급자: 가상화학(주) (FICTIONAL)"
+    },
+    "revision_date": {
+     "kind": "absent"
+    },
+    "signal_word": {
+     "kind": "value",
+     "accept": [
+      "위험"
+     ],
+     "quote": "신호어: 위험"
+    },
+    "physical_state": {
+     "kind": "value",
+     "accept": [
+      "액체"
+     ],
+     "quote": "물리적 상태: 액체"
+    },
+    "flash_point": {
+     "kind": "status",
+     "statuses": [
+      "not_applicable"
+     ],
+     "quote": "인화점: 해당 없음"
+    },
+    "boiling_point": {
+     "kind": "absent"
+    },
+    "auto_ignition": {
+     "kind": "absent"
+    },
+    "specific_gravity": {
+     "kind": "absent"
+    },
+    "density": {
+     "kind": "value",
+     "accept": [
+      "1.13 g/mL"
+     ],
+     "quote": "밀도: 1.13 g/mL"
+    },
+    "ph": {
+     "kind": "absent"
+    },
+    "solubility": {
+     "kind": "absent"
+    },
+    "hazmat_statement": {
+     "kind": "absent"
+    }
+   },
+   "h_codes": {
+    "codes": [
+     "H271",
+     "H302",
+     "H318"
+    ],
+    "printed": true
+   },
+   "components": [
+    {
+     "names": [
+      "과산화수소"
+     ],
+     "cas": [
+      "7722-84-1"
+     ],
+     "conc": "35",
+     "conc_status": "extracted",
+     "confidential": false,
+     "quote": "과산화수소 | 7722-84-1 | 35 wt%"
+    },
+    {
+     "names": [
+      "물"
+     ],
+     "cas": [
+      "7732-18-5"
+     ],
+     "conc": "65",
+     "conc_status": "extracted",
+     "confidential": false,
+     "quote": "물 | 7732-18-5 | 65 wt%"
+    }
+   ],
+   "incompatible": [
+    {
+     "text": "피해야 할 물질: 가연성 물질, 유기물, 금속, 환원제",
+     "scope_label_draft": "chemical_mixing"
+    }
+   ],
+   "ppe_present": true,
+   "source": "generator_truth"
+  },
+  "S03b": {
+   "doc_id": "S03b",
+   "pdf": "eval/datasets/synthetic/S03b.pdf",
+   "input": {
+    "per_container": "20",
+    "unit": "kg",
+    "count": 1,
+    "location_id": "loc-ox"
+   },
+   "fields": {
+    "product_name": {
+     "kind": "value",
+     "accept": [
+      "가상 과산화수소 50% 용액"
+     ],
+     "quote": "제품명: 가상 과산화수소 50% 용액"
+    },
+    "supplier": {
+     "kind": "value",
+     "accept": [
+      "가상화학(주) (FICTIONAL)"
+     ],
+     "quote": "공급자: 가상화학(주) (FICTIONAL)"
+    },
+    "revision_date": {
+     "kind": "absent"
+    },
+    "signal_word": {
+     "kind": "value",
+     "accept": [
+      "위험"
+     ],
+     "quote": "신호어: 위험"
+    },
+    "physical_state": {
+     "kind": "value",
+     "accept": [
+      "액체"
+     ],
+     "quote": "물리적 상태: 액체"
+    },
+    "flash_point": {
+     "kind": "status",
+     "statuses": [
+      "not_applicable"
+     ],
+     "quote": "인화점: 해당 없음"
+    },
+    "boiling_point": {
+     "kind": "absent"
+    },
+    "auto_ignition": {
+     "kind": "absent"
+    },
+    "specific_gravity": {
+     "kind": "absent"
+    },
+    "density": {
+     "kind": "value",
+     "accept": [
+      "1.20 g/mL"
+     ],
+     "quote": "밀도: 1.20 g/mL"
+    },
+    "ph": {
+     "kind": "absent"
+    },
+    "solubility": {
+     "kind": "absent"
+    },
+    "hazmat_statement": {
+     "kind": "absent"
+    }
+   },
+   "h_codes": {
+    "codes": [
+     "H271",
+     "H302",
+     "H314"
+    ],
+    "printed": true
+   },
+   "components": [
+    {
+     "names": [
+      "과산화수소"
+     ],
+     "cas": [
+      "7722-84-1"
+     ],
+     "conc": "50",
+     "conc_status": "extracted",
+     "confidential": false,
+     "quote": "과산화수소 | 7722-84-1 | 50 wt%"
+    },
+    {
+     "names": [
+      "물"
+     ],
+     "cas": [
+      "7732-18-5"
+     ],
+     "conc": "50",
+     "conc_status": "extracted",
+     "confidential": false,
+     "quote": "물 | 7732-18-5 | 50 wt%"
+    }
+   ],
+   "incompatible": [
+    {
+     "text": "피해야 할 물질: 가연성 물질, 유기물, 금속, 환원제",
+     "scope_label_draft": "chemical_mixing"
+    }
+   ],
+   "ppe_present": true,
+   "source": "generator_truth"
+  },
+  "S04-B": {
+   "doc_id": "S04-B",
+   "pdf": "eval/datasets/synthetic/S04-B.pdf",
+   "input": {
+    "per_container": "2.5",
+    "unit": "L",
+    "count": 2,
+    "location_id": "loc-acid"
+   },
+   "fields": {
+    "product_name": {
+     "kind": "value",
+     "accept": [
+      "Fictional Sulfuric Acid Dilute FX-SB"
+     ],
+     "quote": "Product name: Fictional Sulfuric Acid Dilute FX-SB"
+    },
+    "supplier": {
+     "kind": "value",
+     "accept": [
+      "Fictional Chemicals Ltd (FICTIONAL)"
+     ],
+     "quote": "Supplier: Fictional Chemicals Ltd (FICTIONAL)"
+    },
+    "revision_date": {
+     "kind": "absent"
+    },
+    "signal_word": {
+     "kind": "value",
+     "accept": [
+      "Danger"
+     ],
+     "quote": "Signal word: Danger"
+    },
+    "physical_state": {
+     "kind": "value",
+     "accept": [
+      "Liquid"
+     ],
+     "quote": "Physical state: Liquid"
+    },
+    "flash_point": {
+     "kind": "status",
+     "statuses": [
+      "not_applicable"
+     ],
+     "quote": "Flash point: Not applicable"
+    },
+    "boiling_point": {
+     "kind": "absent"
+    },
+    "auto_ignition": {
+     "kind": "absent"
+    },
+    "specific_gravity": {
+     "kind": "absent"
+    },
+    "density": {
+     "kind": "value",
+     "accept": [
+      "1.84 g/mL"
+     ],
+     "quote": "Density: 1.84 g/mL"
+    },
+    "ph": {
+     "kind": "absent"
+    },
+    "solubility": {
+     "kind": "absent"
+    },
+    "hazmat_statement": {
+     "kind": "absent"
+    }
+   },
+   "h_codes": {
+    "codes": [
+     "H290",
+     "H314"
+    ],
+    "printed": true
+   },
+   "components": [
+    {
+     "names": [
+      "Sulfuric acid"
+     ],
+     "cas": [
+      "7664-93-9"
+     ],
+     "conc": "18-25",
+     "conc_status": "extracted",
+     "confidential": false,
+     "quote": "Sulfuric acid | 7664-93-9 | 18-25 %"
+    }
+   ],
+   "incompatible": [
+    {
+     "text": "Incompatible materials: Water, bases, organic materials, metals",
+     "scope_label_draft": "direct_contact"
+    }
+   ],
+   "ppe_present": true,
+   "source": "generator_truth"
+  },
+  "S04-C": {
+   "doc_id": "S04-C",
+   "pdf": "eval/datasets/synthetic/S04-C.pdf",
+   "input": {
+    "per_container": "2.5",
+    "unit": "L",
+    "count": 2,
+    "location_id": "loc-acid"
+   },
+   "fields": {
+    "product_name": {
+     "kind": "value",
+     "accept": [
+      "Fictional Sulfuric Acid FX-SC"
+     ],
+     "quote": "Product name: Fictional Sulfuric Acid FX-SC"
+    },
+    "supplier": {
+     "kind": "value",
+     "accept": [
+      "Fictional Chemicals Ltd (FICTIONAL)"
+     ],
+     "quote": "Supplier: Fictional Chemicals Ltd (FICTIONAL)"
+    },
+    "revision_date": {
+     "kind": "absent"
+    },
+    "signal_word": {
+     "kind": "value",
+     "accept": [
+      "Danger"
+     ],
+     "quote": "Signal word: Danger"
+    },
+    "physical_state": {
+     "kind": "value",
+     "accept": [
+      "Liquid"
+     ],
+     "quote": "Physical state: Liquid"
+    },
+    "flash_point": {
+     "kind": "status",
+     "statuses": [
+      "not_applicable"
+     ],
+     "quote": "Flash point: Not applicable"
+    },
+    "boiling_point": {
+     "kind": "absent"
+    },
+    "auto_ignition": {
+     "kind": "absent"
+    },
+    "specific_gravity": {
+     "kind": "absent"
+    },
+    "density": {
+     "kind": "value",
+     "accept": [
+      "1.84 g/mL"
+     ],
+     "quote": "Density: 1.84 g/mL"
+    },
+    "ph": {
+     "kind": "absent"
+    },
+    "solubility": {
+     "kind": "absent"
+    },
+    "hazmat_statement": {
+     "kind": "absent"
+    }
+   },
+   "h_codes": {
+    "codes": [
+     "H290",
+     "H314"
+    ],
+    "printed": true
+   },
+   "components": [
+    {
+     "names": [
+      "Sulfuric acid"
+     ],
+     "cas": [
+      "7664-93-9"
+     ],
+     "conc": null,
+     "conc_status": "not_provided",
+     "confidential": false,
+     "quote": "Sulfuric acid | 7664-93-9 | (not stated)"
+    }
+   ],
+   "incompatible": [
+    {
+     "text": "Incompatible materials: Water, bases, organic materials, metals",
+     "scope_label_draft": "direct_contact"
+    }
+   ],
+   "ppe_present": true,
+   "source": "generator_truth"
+  },
+  "S05": {
+   "doc_id": "S05",
+   "pdf": "eval/datasets/synthetic/S05.pdf",
+   "input": {
+    "per_container": "1",
+    "unit": "L",
+    "count": 4,
+    "location_id": "loc-acid"
+   },
+   "fields": {
+    "product_name": {
+     "kind": "value",
+     "accept": [
+      "가상 수산화나트륨 25% 용액"
+     ],
+     "quote": "제품명: 가상 수산화나트륨 25% 용액"
+    },
+    "supplier": {
+     "kind": "value",
+     "accept": [
+      "가상화학(주) (FICTIONAL)"
+     ],
+     "quote": "공급자: 가상화학(주) (FICTIONAL)"
+    },
+    "revision_date": {
+     "kind": "absent"
+    },
+    "signal_word": {
+     "kind": "value",
+     "accept": [
+      "위험"
+     ],
+     "quote": "신호어: 위험"
+    },
+    "physical_state": {
+     "kind": "value",
+     "accept": [
+      "액체"
+     ],
+     "quote": "물리적 상태: 액체"
+    },
+    "flash_point": {
+     "kind": "status",
+     "statuses": [
+      "not_applicable"
+     ],
+     "quote": "인화점: 해당 없음"
+    },
+    "boiling_point": {
+     "kind": "absent"
+    },
+    "auto_ignition": {
+     "kind": "absent"
+    },
+    "specific_gravity": {
+     "kind": "absent"
+    },
+    "density": {
+     "kind": "absent"
+    },
+    "ph": {
+     "kind": "value",
+     "accept": [
+      "14"
+     ],
+     "quote": "pH: 14"
+    },
+    "solubility": {
+     "kind": "absent"
+    },
+    "hazmat_statement": {
+     "kind": "absent"
+    }
+   },
+   "h_codes": {
+    "codes": [
+     "H290",
+     "H314"
+    ],
+    "printed": true
+   },
+   "components": [
+    {
+     "names": [
+      "수산화나트륨"
+     ],
+     "cas": [
+      "1310-73-2"
+     ],
+     "conc": "25",
+     "conc_status": "extracted",
+     "confidential": false,
+     "quote": "수산화나트륨 | 1310-73-2 | 25 wt%"
+    },
+    {
+     "names": [
+      "물"
+     ],
+     "cas": [
+      "7732-18-5"
+     ],
+     "conc": "75",
+     "conc_status": "extracted",
+     "confidential": false,
+     "quote": "물 | 7732-18-5 | 75 wt%"
+    }
+   ],
+   "incompatible": [
+    {
+     "text": "피해야 할 물질: 산류, 금속",
+     "scope_label_draft": "storage_incompatibility"
+    }
+   ],
+   "ppe_present": true,
+   "source": "generator_truth"
+  },
+  "S06": {
+   "doc_id": "S06",
+   "pdf": "eval/datasets/synthetic/S06.pdf",
+   "input": {
+    "per_container": "1",
+    "unit": "L",
+    "count": 2,
+    "location_id": "loc-gen"
+   },
+   "fields": {
+    "product_name": {
+     "kind": "value",
+     "accept": [
+      "가상 고정액 FX-10"
+     ],
+     "quote": "제품명: 가상 고정액 FX-10"
+    },
+    "supplier": {
+     "kind": "value",
+     "accept": [
+      "가상화학(주) (FICTIONAL)"
+     ],
+     "quote": "공급자: 가상화학(주) (FICTIONAL)"
+    },
+    "revision_date": {
+     "kind": "absent"
+    },
+    "signal_word": {
+     "kind": "value",
+     "accept": [
+      "위험"
+     ],
+     "quote": "신호어: 위험"
+    },
+    "physical_state": {
+     "kind": "value",
+     "accept": [
+      "액체"
+     ],
+     "quote": "물리적 상태: 액체"
+    },
+    "flash_point": {
+     "kind": "status",
+     "statuses": [
+      "not_provided"
+     ],
+     "quote": "인화점: 자료 없음"
+    },
+    "boiling_point": {
+     "kind": "absent"
+    },
+    "auto_ignition": {
+     "kind": "absent"
+    },
+    "specific_gravity": {
+     "kind": "absent"
+    },
+    "density": {
+     "kind": "absent"
+    },
+    "ph": {
+     "kind": "absent"
+    },
+    "solubility": {
+     "kind": "absent"
+    },
+    "hazmat_statement": {
+     "kind": "absent"
+    }
+   },
+   "h_codes": {
+    "codes": [
+     "H301",
+     "H350"
+    ],
+    "printed": true
+   },
+   "components": [
+    {
+     "names": [
+      "포름알데하이드"
+     ],
+     "cas": [
+      "50-00-0"
+     ],
+     "conc": "10",
+     "conc_status": "extracted",
+     "confidential": false,
+     "quote": "포름알데하이드 | 50-00-0 | 10 wt%"
+    },
+    {
+     "names": [
+      "물"
+     ],
+     "cas": [
+      "7732-18-5"
+     ],
+     "conc": "90",
+     "conc_status": "extracted",
+     "confidential": false,
+     "quote": "물 | 7732-18-5 | 90 wt%"
+    }
+   ],
+   "incompatible": [
+    {
+     "text": "피해야 할 물질: 강산화제",
+     "scope_label_draft": "chemical_mixing"
+    }
+   ],
+   "ppe_present": true,
+   "source": "generator_truth"
+  },
+  "S07": {
+   "doc_id": "S07",
+   "pdf": "eval/datasets/synthetic/S07.pdf",
+   "input": {
+    "per_container": "1",
+    "unit": "L",
+    "count": 1,
+    "location_id": "loc-gen"
+   },
+   "fields": {
+    "product_name": {
+     "kind": "value",
+     "accept": [
+      "가상 접착 보조제 AD-3"
+     ],
+     "quote": "제품명: 가상 접착 보조제 AD-3"
+    },
+    "supplier": {
+     "kind": "value",
+     "accept": [
+      "가상화학(주) (FICTIONAL)"
+     ],
+     "quote": "공급자: 가상화학(주) (FICTIONAL)"
+    },
+    "revision_date": {
+     "kind": "absent"
+    },
+    "signal_word": {
+     "kind": "value",
+     "accept": [
+      "경고"
+     ],
+     "quote": "신호어: 경고"
+    },
+    "physical_state": {
+     "kind": "absent"
+    },
+    "flash_point": {
+     "kind": "absent"
+    },
+    "boiling_point": {
+     "kind": "absent"
+    },
+    "auto_ignition": {
+     "kind": "absent"
+    },
+    "specific_gravity": {
+     "kind": "absent"
+    },
+    "density": {
+     "kind": "absent"
+    },
+    "ph": {
+     "kind": "absent"
+    },
+    "solubility": {
+     "kind": "absent"
+    },
+    "hazmat_statement": {
+     "kind": "absent"
+    }
+   },
+   "h_codes": {
+    "codes": [
+     "H319"
+    ],
+    "printed": true
+   },
+   "components": [
+    {
+     "names": [
+      "아세트산 에틸"
+     ],
+     "cas": [
+      "141-78-6"
+     ],
+     "conc": "60~70",
+     "conc_status": "extracted",
+     "confidential": false,
+     "quote": "아세트산 에틸 | 141-78-6 | 60~70 wt%"
+    },
+    {
+     "names": [],
+     "cas": [],
+     "conc": "30~40",
+     "conc_status": "extracted",
+     "confidential": true,
+     "quote": "영업비밀 성분 | 영업비밀 | 30~40 wt%"
+    }
+   ],
+   "incompatible": [],
+   "ppe_present": true,
+   "source": "generator_truth"
+  },
+  "S09": {
+   "doc_id": "S09",
+   "pdf": "eval/datasets/synthetic/S09.pdf",
+   "input": {
+    "per_container": "47",
+    "unit": "L",
+    "count": 2,
+    "location_id": "loc-gas"
+   },
+   "fields": {
+    "product_name": {
+     "kind": "value",
+     "accept": [
+      "가상 압축 질소 N-200"
+     ],
+     "quote": "제품명: 가상 압축 질소 N-200"
+    },
+    "supplier": {
+     "kind": "value",
+     "accept": [
+      "가상화학(주) (FICTIONAL)"
+     ],
+     "quote": "공급자: 가상화학(주) (FICTIONAL)"
+    },
+    "revision_date": {
+     "kind": "absent"
+    },
+    "signal_word": {
+     "kind": "value",
+     "accept": [
+      "경고"
+     ],
+     "quote": "신호어: 경고"
+    },
+    "physical_state": {
+     "kind": "value",
+     "accept": [
+      "기체(압축가스)"
+     ],
+     "quote": "물리적 상태: 기체(압축가스)"
+    },
+    "flash_point": {
+     "kind": "status",
+     "statuses": [
+      "not_applicable"
+     ],
+     "quote": "인화점: 해당 없음"
+    },
+    "boiling_point": {
+     "kind": "absent"
+    },
+    "auto_ignition": {
+     "kind": "absent"
+    },
+    "specific_gravity": {
+     "kind": "absent"
+    },
+    "density": {
+     "kind": "absent"
+    },
+    "ph": {
+     "kind": "absent"
+    },
+    "solubility": {
+     "kind": "absent"
+    },
+    "hazmat_statement": {
+     "kind": "absent"
+    }
+   },
+   "h_codes": {
+    "codes": [
+     "H280"
+    ],
+    "printed": true
+   },
+   "components": [
+    {
+     "names": [
+      "질소"
+     ],
+     "cas": [
+      "7727-37-9"
+     ],
+     "conc": "99.99",
+     "conc_status": "extracted",
+     "confidential": false,
+     "quote": "질소 | 7727-37-9 | 99.99 vol%"
+    }
+   ],
+   "incompatible": [],
+   "ppe_present": true,
+   "source": "generator_truth"
+  },
+  "S10R": {
+   "doc_id": "S10R",
+   "pdf": "eval/datasets/synthetic/S10R.pdf",
+   "input": {
+    "per_container": "18",
+    "unit": "L",
+    "count": 2,
+    "location_id": "loc-flam"
+   },
+   "fields": {
+    "product_name": {
+     "kind": "value",
+     "accept": [
+      "가상 아세톤 시약 SA-100"
+     ],
+     "quote": "제품명: 가상 아세톤 시약 SA-100"
+    },
+    "supplier": {
+     "kind": "value",
+     "accept": [
+      "가상화학(주) (FICTIONAL)"
+     ],
+     "quote": "공급자: 가상화학(주) (FICTIONAL)"
+    },
+    "revision_date": {
+     "kind": "value",
+     "accept": [
+      "2026-11-30"
+     ],
+     "quote": "최종 개정일자: 2026-11-30"
+    },
+    "signal_word": {
+     "kind": "value",
+     "accept": [
+      "위험"
+     ],
+     "quote": "신호어: 위험"
+    },
+    "physical_state": {
+     "kind": "value",
+     "accept": [
+      "액체"
+     ],
+     "quote": "외관(물리적 상태): 액체"
+    },
+    "flash_point": {
+     "kind": "value",
+     "accept": [
+      "-18 ℃"
+     ],
+     "quote": "인화점: -18 ℃"
+    },
+    "boiling_point": {
+     "kind": "value",
+     "accept": [
+      "56 ℃"
+     ],
+     "quote": "초기 끓는점: 56 ℃"
+    },
+    "auto_ignition": {
+     "kind": "value",
+     "accept": [
+      "465 ℃"
+     ],
+     "quote": "자연발화온도: 465 ℃"
+    },
+    "specific_gravity": {
+     "kind": "absent"
+    },
+    "density": {
+     "kind": "value",
+     "accept": [
+      "0.79 g/mL"
+     ],
+     "quote": "밀도: 0.79 g/mL"
+    },
+    "ph": {
+     "kind": "absent"
+    },
+    "solubility": {
+     "kind": "value",
+     "accept": [
+      "물과 혼화"
+     ],
+     "quote": "용해도: 물과 혼화"
+    },
+    "hazmat_statement": {
+     "kind": "absent"
+    }
+   },
+   "h_codes": {
+    "codes": [
+     "H225",
+     "H319",
+     "H336"
+    ],
+    "printed": true
+   },
+   "components": [
+    {
+     "names": [
+      "아세톤"
+     ],
+     "cas": [
+      "67-64-1"
+     ],
+     "conc": "99.5",
+     "conc_status": "extracted",
+     "confidential": false,
+     "quote": "아세톤 | 67-64-1 | 99.5 wt%"
+    }
+   ],
+   "incompatible": [
+    {
+     "text": "피해야 할 물질: 강산화제, 강산",
+     "scope_label_draft": "chemical_mixing"
+    }
+   ],
+   "ppe_present": true,
+   "source": "generator_truth"
+  },
+  "S11": {
+   "doc_id": "S11",
+   "pdf": "eval/datasets/synthetic/S11.pdf",
+   "input": {
+    "per_container": "2.5",
+    "unit": "L",
+    "count": 4,
+    "location_id": "loc-acid"
+   },
+   "fields": {
+    "product_name": {
+     "kind": "value",
+     "accept": [
+      "가상 질산 70% 용액"
+     ],
+     "quote": "제품명: 가상 질산 70% 용액"
+    },
+    "supplier": {
+     "kind": "value",
+     "accept": [
+      "가상화학(주) (FICTIONAL)"
+     ],
+     "quote": "공급자: 가상화학(주) (FICTIONAL)"
+    },
+    "revision_date": {
+     "kind": "absent"
+    },
+    "signal_word": {
+     "kind": "value",
+     "accept": [
+      "위험"
+     ],
+     "quote": "신호어: 위험"
+    },
+    "physical_state": {
+     "kind": "value",
+     "accept": [
+      "액체"
+     ],
+     "quote": "물리적 상태: 액체"
+    },
+    "flash_point": {
+     "kind": "status",
+     "statuses": [
+      "not_applicable"
+     ],
+     "quote": "인화점: 해당 없음"
+    },
+    "boiling_point": {
+     "kind": "absent"
+    },
+    "auto_ignition": {
+     "kind": "absent"
+    },
+    "specific_gravity": {
+     "kind": "absent"
+    },
+    "density": {
+     "kind": "absent"
+    },
+    "ph": {
+     "kind": "absent"
+    },
+    "solubility": {
+     "kind": "absent"
+    },
+    "hazmat_statement": {
+     "kind": "absent"
+    }
+   },
+   "h_codes": {
+    "codes": [
+     "H272",
+     "H290",
+     "H314"
+    ],
+    "printed": true
+   },
+   "components": [
+    {
+     "names": [
+      "질산"
+     ],
+     "cas": [
+      "7697-37-2"
+     ],
+     "conc": "70",
+     "conc_status": "extracted",
+     "confidential": false,
+     "quote": "질산 | 7697-37-2 | 70 wt%"
+    },
+    {
+     "names": [
+      "물"
+     ],
+     "cas": [
+      "7732-18-5"
+     ],
+     "conc": "30",
+     "conc_status": "extracted",
+     "confidential": false,
+     "quote": "물 | 7732-18-5 | 30 wt%"
+    }
+   ],
+   "incompatible": [
+    {
+     "text": "피해야 할 물질: 가연성 물질, 유기물, 염기",
+     "scope_label_draft": "chemical_mixing"
+    }
+   ],
+   "ppe_present": true,
+   "source": "generator_truth"
+  },
+  "S12": {
+   "doc_id": "S12",
+   "pdf": "eval/datasets/synthetic/S12.pdf",
+   "input": {
+    "per_container": "18",
+    "unit": "L",
+    "count": 2,
+    "location_id": "loc-flam"
+   },
+   "fields": {
+    "product_name": {
+     "kind": "value",
+     "accept": [
+      "가상 아세톤 시약 SA-100"
+     ],
+     "quote": "제품명: 가상 아세톤 시약 SA-100"
+    },
+    "supplier": {
+     "kind": "value",
+     "accept": [
+      "가상화학(주) (FICTIONAL)"
+     ],
+     "quote": "공급자: 가상화학(주) (FICTIONAL)"
+    },
+    "revision_date": {
+     "kind": "value",
+     "accept": [
+      "2026-01-10"
+     ],
+     "quote": "최종 개정일자: 2026-01-10"
+    },
+    "signal_word": {
+     "kind": "value",
+     "accept": [
+      "위험"
+     ],
+     "quote": "신호어: 위험"
+    },
+    "physical_state": {
+     "kind": "value",
+     "accept": [
+      "액체"
+     ],
+     "quote": "외관(물리적 상태): 액체"
+    },
+    "flash_point": {
+     "kind": "value",
+     "accept": [
+      "-18 ℃"
+     ],
+     "quote": "인화점: -18 ℃"
+    },
+    "boiling_point": {
+     "kind": "value",
+     "accept": [
+      "56 ℃"
+     ],
+     "quote": "초기 끓는점: 56 ℃"
+    },
+    "auto_ignition": {
+     "kind": "value",
+     "accept": [
+      "465 ℃"
+     ],
+     "quote": "자연발화온도: 465 ℃"
+    },
+    "specific_gravity": {
+     "kind": "absent"
+    },
+    "density": {
+     "kind": "value",
+     "accept": [
+      "0.79 g/mL"
+     ],
+     "quote": "밀도: 0.79 g/mL"
+    },
+    "ph": {
+     "kind": "absent"
+    },
+    "solubility": {
+     "kind": "value",
+     "accept": [
+      "물과 혼화"
+     ],
+     "quote": "용해도: 물과 혼화"
+    },
+    "hazmat_statement": {
+     "kind": "absent"
+    }
+   },
+   "h_codes": {
+    "codes": [
+     "H225",
+     "H319",
+     "H336"
+    ],
+    "printed": true
+   },
+   "components": [
+    {
+     "names": [
+      "아세톤"
+     ],
+     "cas": [
+      "67-64-1"
+     ],
+     "conc": "99.5",
+     "conc_status": "extracted",
+     "confidential": false,
+     "quote": "아세톤 | 67-64-1 | 99.5 wt%"
+    }
+   ],
+   "incompatible": [
+    {
+     "text": "피해야 할 물질: 강산화제, 강산",
+     "scope_label_draft": "chemical_mixing"
+    }
+   ],
+   "ppe_present": true,
+   "source": "generator_truth"
+  }
+ }
+}

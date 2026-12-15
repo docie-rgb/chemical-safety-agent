@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block body %}
+<div class="card"><h2>가상 사용자 로그인</h2><p class="muted">교육용 시연 — 가상 작업공간의 가상 사용자만 있습니다. 비밀번호를 쓰지 않습니다.</p>
+<form method="post" action="/login"><select name="user_id">{% for u in users %}<option value="{{ u.id }}">{{ u.display_name }} — {{ u.role }}</option>{% endfor %}</select>
+<button>들어가기</button></form></div>{% endblock %}

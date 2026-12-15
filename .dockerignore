@@ -1,0 +1,13 @@
+.venv
+data
+sources
+assets/private
+eval/datasets/real
+eval/ground_truth/real
+eval/results
+docs
+tests
+.env
+*.log
+.git
+.claude

@@ -1,0 +1,200 @@
+{
+ "case_id": "S09",
+ "sha256": "a1efc0d9c8be4c4ef7b906ed1f14d61dd33b414e90b38eed8480dadce39391f0",
+ "fictional": true,
+ "input": {
+  "per_container": "47",
+  "unit": "L",
+  "count": 2,
+  "location_id": "loc-gas"
+ },
+ "annotations": {},
+ "extraction": {
+  "product_name": {
+   "value": "가상 압축 질소 N-200",
+   "unit": null,
+   "page": 1,
+   "quote": "제품명: 가상 압축 질소 N-200",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "supplier": {
+   "value": "가상화학(주) (FICTIONAL)",
+   "unit": null,
+   "page": 1,
+   "quote": "공급자: 가상화학(주) (FICTIONAL)",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "revision_date": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "signal_word": {
+   "value": "경고",
+   "unit": null,
+   "page": 1,
+   "quote": "신호어: 경고",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "h_codes": [
+   {
+    "value": "H280",
+    "unit": null,
+    "page": 1,
+    "quote": "H280 고압가스 포함; 가열하면 폭발할 수 있음",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   }
+  ],
+  "components": [
+   {
+    "name": {
+     "value": "질소",
+     "unit": null,
+     "page": 1,
+     "quote": "질소 | 7727-37-9 | 99.99 vol%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "cas": {
+     "value": "7727-37-9",
+     "unit": null,
+     "page": 1,
+     "quote": "질소 | 7727-37-9 | 99.99 vol%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "concentration": {
+     "value": "99.99",
+     "unit": "vol%",
+     "page": 1,
+     "quote": "질소 | 7727-37-9 | 99.99 vol%",
+     "status": "extracted",
+     "source": "llm",
+     "issues": []
+    },
+    "confidential": false
+   }
+  ],
+  "storage_conditions": [
+   {
+    "value": "보관: 용기를 세워 고정하고 40 ℃ 이하에서 보관",
+    "unit": null,
+    "page": 1,
+    "quote": "보관: 용기를 세워 고정하고 40 ℃ 이하에서 보관",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   }
+  ],
+  "ppe_statements": [
+   {
+    "value": "눈 보호: 보안경 착용",
+    "unit": null,
+    "page": 1,
+    "quote": "눈 보호: 보안경 착용",
+    "status": "extracted",
+    "source": "llm",
+    "issues": []
+   }
+  ],
+  "physical_state": {
+   "value": "기체(압축가스)",
+   "unit": null,
+   "page": 1,
+   "quote": "물리적 상태: 기체(압축가스)",
+   "status": "extracted",
+   "source": "llm",
+   "issues": []
+  },
+  "flash_point": {
+   "value": null,
+   "unit": null,
+   "page": 1,
+   "quote": "인화점: 해당 없음",
+   "status": "not_applicable",
+   "source": "llm",
+   "issues": []
+  },
+  "boiling_point": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "auto_ignition": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "specific_gravity": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "density": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "ph": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "solubility": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "section10_status": "extracted",
+  "incompatible_materials": [],
+  "hazmat_statement": {
+   "value": null,
+   "unit": null,
+   "page": null,
+   "quote": null,
+   "status": "not_found",
+   "source": "llm",
+   "issues": []
+  },
+  "llm_notes": [],
+  "suspected_instructions": []
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "_comment": "Free-tier limits are per PROJECT and per MODEL and can change. Copy the values shown for YOUR project at https://aistudio.google.com/rate-limit, then set verified_by_owner=true. Until then cloud calls are refused (fail closed). Paid billing is NOT authorized.",
+ "cloud_requires_verified": true,
+ "models": [
+  {"provider": "gemini", "model": "gemini-3.6-flash", "rpm": null, "tpm_input": null, "rpd": null, "tpd": null,
+   "verified_by_owner": false, "source": "owner to fill from AI Studio rate-limit page"},
+  {"provider": "gemini", "model": "gemini-3.5-flash-lite", "rpm": null, "tpm_input": null, "rpd": null, "tpd": null,
+   "verified_by_owner": false, "source": "owner to fill from AI Studio rate-limit page"},
+  {"provider": "ollama", "model": "qwen3.5:4b", "rpm": null, "tpm_input": null, "rpd": null, "tpd": null,
+   "verified_by_owner": true, "source": "local — no provider quota; workflow limits still apply"}
+ ],
+ "workflow": {
+  "local":  {"max_requests": 20, "max_tokens": 120000},
+  "cloud":  {"max_requests": 12, "max_tokens": 60000},
+  "hybrid_escalation": {"max_requests": 4,  "max_tokens": 30000}
+ }
+}

@@ -1,0 +1,26 @@
+{% extends "base.html" %}{% block body %}
+<div class="card"><h2>신규 화학제품 반입 검토</h2>
+<form method="post" action="/runs" enctype="multipart/form-data">
+<input type="hidden" name="csrf" value="{{ sess.csrf }}">
+<p>가상 예제 문서: <select name="sample"><option value="">{% if public %}선택하세요{% else %}(업로드 파일 사용){% endif %}</option>
+{% for x in samples %}<option value="{{ x.id }}">{{ x.id }} · {{ x.title }}</option>{% endfor %}</select></p>
+{% if not public %}<p>또는 MSDS PDF 업로드 (최대 20 MB·30쪽): <input type="file" name="file" accept="application/pdf"></p>
+{% else %}<p class="muted">공개 데모는 파일 업로드를 받지 않습니다. 실제 MSDS는 설치형(Local 모드)에서 검토하세요.</p>{% endif %}
+<p>실행 모드: <select name="mode">
+{% if not public %}<option value="local" {% if default_mode=='local' %}selected{% endif %}>{{ labels.local }}</option>
+<option value="hybrid">{{ labels.hybrid }}</option>{% endif %}
+{% if live_ok %}<option value="cloud">{{ labels.cloud }}</option>{% endif %}
+<option value="demo">{{ labels.demo }}</option>
+<option value="mock" {% if default_mode=='mock' %}selected{% endif %}>{{ labels.mock }}</option>
+</select> {% if not live_ok %}<span class="muted">Cloud 비활성 — 한도 확인·허용 전</span>{% endif %}</p>
+<p>자료 구분: <select name="data_class"><option value="unspecified">미지정(외부 전송 불가)</option><option value="fictional">가상 시험 문서</option>
+<option value="public">공개 자료</option><option value="authorized">외부 전송 허가된 자료</option><option value="confidential">비공개 자료(외부 전송 불가)</option></select>
+<label><input type="checkbox" name="allow_external" value="yes"> 이 문서를 외부 LLM(Gemini 무료 등급)으로 보내는 것을 허용</label></p>
+<p class="muted">Gemini 무료 등급에 보낸 내용은 Google 제품 개선에 쓰일 수 있습니다. 비공개 MSDS는 Local 모드를 쓰세요. Local 모드는 외부로 전송하지 않습니다.</p>
+<p>용기당 양 <input name="per_container" size="6"> 단위 <select name="unit"><option></option><option>mL</option><option>L</option><option>g</option><option>kg</option></select>
+용기 수 <input name="count" size="4"> 보관 예정 장소 <select name="location_id"><option value=""></option>{% for l in locs %}<option value="{{ l.id }}">{{ l.name }}</option>{% endfor %}</select></p>
+<p class="muted">비워 두면 에이전트가 필요한 때 질문합니다.</p><button>검토 시작</button></form></div>
+<div class="card"><h3>최근 실행</h3><table><tr><th>시각</th><th>모드</th><th>상태</th><th></th></tr>
+{% for r in runs %}<tr><td>{{ r.created_at.strftime('%Y-%m-%d %H:%M') }}</td><td>{{ r.mode }}</td><td><span class="tag">{{ r.state }}</span></td><td><a href="/runs/{{ r.id }}">열기</a></td></tr>{% endfor %}</table>
+<p class="muted">Gemini 무료 등급 사용량({{ quota.model }}): 분당 {{ quota.minute_requests }}/{{ quota.limits.rpm or '미설정' }} 요청 · 오늘 {{ quota.day_requests }}/{{ quota.limits.rpd or '미설정' }} 요청 · 재설정 {{ quota.day_resets_at }} {% if not quota.limits.verified %}· 한도 미확인(외부 호출 차단){% endif %}</p></div>
+{% endblock %}

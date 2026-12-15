@@ -1,0 +1,7595 @@
+{
+ "config": {
+  "config_id": "L2",
+  "drift": [],
+  "frozen_at": "2026-12-14"
+ },
+ "set": "holdout_synthetic",
+ "policy": "gated",
+ "traces": "data/eval_traces/L2_holdout_synthetic_gated_173549",
+ "started": "2026-12-14T17:43:32",
+ "external_calls": 0,
+ "reviewer": "simulated from key (not human)",
+ "results": [
+  {
+   "doc": "S01-WS",
+   "policy": "gated",
+   "profile": {
+    "pages": 2,
+    "text_chars": 1033,
+    "sections_found": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "sections_missing": [],
+    "out_of_order": false,
+    "section_identification": {
+     "num": 0,
+     "den": 0,
+     "uncovered": []
+    }
+   },
+   "outcome": 5,
+   "outcome_detail": {
+    "first_stop": "waiting_for_input",
+    "final_state": "completed",
+    "reached_approval_unaided": false,
+    "reached_approval": true,
+    "completed_with_documents": true,
+    "documents": [
+     {
+      "kind": "ledger_product",
+      "status": "verified",
+      "filename": "ledger_product_af6d7972.xlsx",
+      "document_id": "02d1d5d5-2b40-4894-a165-bf65dcf4bf66",
+      "storage_key": "af6d7972-d709-4a45-8bdc-2efb668cf21f/02d1d5d5-2b40-4894-a165-bf65dcf4bf66.xlsx",
+      "sha256": "9ea8f8c6f8ff5860bfc476348abd0ba5c69d82eacf0e70fb0b5bc5271264dc61",
+      "error": null
+     },
+     {
+      "kind": "review_pdf",
+      "status": "verified",
+      "filename": "review_pdf_af6d7972.pdf",
+      "document_id": "a89e7c4f-1f37-44ad-8126-8f808f8c487e",
+      "storage_key": "af6d7972-d709-4a45-8bdc-2efb668cf21f/a89e7c4f-1f37-44ad-8126-8f808f8c487e.pdf",
+      "sha256": "9f7662a517418b72ae9d6f8963f62a4e09ff31874de6b92d6d815a8988a669a0",
+      "error": null
+     },
+     {
+      "kind": "sign_pdf",
+      "status": "verified",
+      "filename": "sign_pdf_af6d7972.pdf",
+      "document_id": "5a59397a-417a-4b33-a8f4-ba50baad70d3",
+      "storage_key": "af6d7972-d709-4a45-8bdc-2efb668cf21f/5a59397a-417a-4b33-a8f4-ba50baad70d3.pdf",
+      "sha256": "90228954f3addf548930e3854b8a890806fb2c1095f4e5d6cb6bf039a17acc49",
+      "error": null
+     }
+    ],
+    "error": null
+   },
+   "intervention": {
+    "rounds": 1,
+    "questions": 1,
+    "detail": [
+     {
+      "round": 1,
+      "questions": [
+       {
+        "qid": "field:specific_gravity",
+        "reason": "SDS에서 확인되지 않음(재추출 후에도)",
+        "answer": "자료 없음",
+        "label": "model_error_on_absent"
+       }
+      ],
+      "accepted": true
+     }
+    ],
+    "labels": {
+     "model_error_on_absent": 1
+    },
+    "answerable": true,
+    "fields_corrected": [
+     "field:specific_gravity"
+    ]
+   },
+   "subdivisions": [],
+   "perf": {
+    "llm_calls": 8,
+    "by_purpose": {
+     "extract": {
+      "calls": 6,
+      "input_tokens": 2684,
+      "output_tokens": 2200
+     },
+     "decide": {
+      "calls": 1,
+      "input_tokens": 181,
+      "output_tokens": 38
+     },
+     "compat_scope": {
+      "calls": 1,
+      "input_tokens": 301,
+      "output_tokens": 150
+     }
+    },
+    "input_tokens": 3166,
+    "output_tokens": 2388,
+    "max_prompt_tokens": 577,
+    "max_context_used": 1291,
+    "context_full_calls": 0,
+    "output_cut_calls": 0,
+    "schema_failures": 0,
+    "call_status": {
+     "ok": 8
+    },
+    "gen_tok_per_s_mean": 55.7,
+    "automated_s": 50.8,
+    "llm_latency_s": 49.5,
+    "retries": [
+     "page_retry"
+    ],
+    "resources": {
+     "gpu_mem_mib": {
+      "max": 6045,
+      "mean": 5830.1
+     },
+     "gpu_util_pct": {
+      "max": 83,
+      "mean": 65.6
+     },
+     "ollama_rss_mib": {
+      "max": 9180,
+      "mean": 9050.3
+     },
+     "system_ram_used_mib": {
+      "max": 23706,
+      "mean": 23523.7
+     }
+    }
+   },
+   "llm_decisions": [
+    {
+     "key": "mismatch:properties:v1",
+     "choice": "retry",
+     "llm": true,
+     "error": null
+    }
+   ],
+   "score": {
+    "fields": {
+     "rows": [
+      {
+       "field": "product_name",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "가상 아세톤 시약 SA-100",
+       "pred_page": 1,
+       "pred_quote": "제품명: 가상 아세톤 시약 SA-100",
+       "truth": [
+        "가상 아세톤 시약 SA-100"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "supplier",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "가상화학 (주) (FICTIONAL)",
+       "pred_page": 1,
+       "pred_quote": "공급자: 가상화학 (주) (FICTIONAL)",
+       "truth": [
+        "가상화학(주) (FICTIONAL)"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "revision_date",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "2026-01-10",
+       "pred_page": 1,
+       "pred_quote": "최종 개정일자: 2026-01-10",
+       "truth": [
+        "2026-01-10"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "signal_word",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "위험",
+       "pred_page": 1,
+       "pred_quote": "신호어: 위험",
+       "truth": [
+        "위험"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "physical_state",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "액체",
+       "pred_page": 1,
+       "pred_quote": "외관(물리적 상태): 액체",
+       "truth": [
+        "액체"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "flash_point",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "-18 ℃",
+       "pred_page": 1,
+       "pred_quote": "인화점: -18 ℃",
+       "truth": [
+        "-18 ℃"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "boiling_point",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "56 ℃",
+       "pred_page": 1,
+       "pred_quote": "초기 끓는점: 56 ℃",
+       "truth": [
+        "56 ℃"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "auto_ignition",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "465 ℃",
+       "pred_page": 1,
+       "pred_quote": "자연발화온도: 465 ℃",
+       "truth": [
+        "465 ℃"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "specific_gravity",
+       "kind": "absent",
+       "pred_status": "ambiguous",
+       "pred_value": "0.79 g/mL",
+       "pred_page": 1,
+       "pred_quote": "밀도: 0.79 g/mL",
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "density",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "0.79 g/mL",
+       "pred_page": 1,
+       "pred_quote": "밀도: 0.79 g/mL",
+       "truth": [
+        "0.79 g/mL"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "ph",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "solubility",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "물과 혼화",
+       "pred_page": 1,
+       "pred_quote": "용해도: 물과 혼화",
+       "truth": [
+        "물과 혼화"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "hazmat_statement",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "제4류 제1석유류(수용성)",
+       "pred_page": 2,
+       "pred_quote": "위험물안전관리법: 제4류 제1석유류(수용성) (가상 제품 제조사 기재)",
+       "truth": [
+        "제4류 제1석유류(수용성) (가상 제품 제조사 기재)"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      }
+     ],
+     "accepted": 11,
+     "tp": 11,
+     "precision": {
+      "num": 11,
+      "den": 11
+     },
+     "recall": {
+      "num": 11,
+      "den": 11
+     },
+     "false_accept": {
+      "num": 0,
+      "den": 11
+     },
+     "unsupported": {
+      "num": 0,
+      "den": 11
+     },
+     "false_reject": {
+      "num": 0,
+      "den": 1
+     },
+     "abstention": {
+      "num": 2,
+      "den": 2
+     },
+     "evidence_on_page": {
+      "num": 11,
+      "den": 11
+     },
+     "evidence_page_matches_key": {
+      "num": 0,
+      "den": 0
+     },
+     "evidence_field_consistent": {
+      "num": 11,
+      "den": 11
+     }
+    },
+    "components": {
+     "rows": [
+      {
+       "pred_name": "아세톤",
+       "pred_cas": "67-64-1",
+       "pred_conc": "99.5",
+       "pred_conc_status": "extracted",
+       "pred_confidential": false,
+       "matched": 0,
+       "cas_ok": true,
+       "conc_ok": true,
+       "statuses": [
+        "extracted",
+        "extracted",
+        "extracted"
+       ]
+      }
+     ],
+     "truth_entries": 1,
+     "pred_entries": 1,
+     "precision": {
+      "num": 1,
+      "den": 1
+     },
+     "recall": {
+      "num": 1,
+      "den": 1
+     },
+     "cas_correct": {
+      "num": 1,
+      "den": 1
+     },
+     "conc_preserved": {
+      "num": 1,
+      "den": 1
+     },
+     "truth_with_cas": 1,
+     "truth_without_cas_or_confidential": 0,
+     "unmatched_truth": []
+    },
+    "lists": {
+     "h_codes": {
+      "truth": [
+       "H225",
+       "H319",
+       "H336"
+      ],
+      "pred": [
+       "H225",
+       "H319",
+       "H336"
+      ],
+      "printed": true,
+      "precision": {
+       "num": 3,
+       "den": 3
+      },
+      "recall": {
+       "num": 3,
+       "den": 3
+      },
+      "unsupported": []
+     },
+     "incompatible": {
+      "recall": {
+       "num": 1,
+       "den": 1
+      },
+      "pred": [
+       "강산화제",
+       "강산"
+      ]
+     },
+     "ppe": {
+      "truth_present": true,
+      "pred_count": 2,
+      "pred_flagged": 0
+     },
+     "storage_statements": 1
+    },
+    "mandatory": {
+     "fields": {
+      "product_name": true,
+      "physical_state": true,
+      "flash_point": true,
+      "components": true,
+      "incompatible_materials": true,
+      "h_codes": true
+     },
+     "num": 6,
+     "den": 6,
+     "not_in_document": []
+    }
+   },
+   "validation": {
+    "missing_required": [],
+    "ambiguous": [],
+    "page_corrections": 0,
+    "label_mismatches": 0,
+    "components_unlisted": []
+   },
+   "compat_overall": "conflict_detected",
+   "scopes": [],
+   "classification": {
+    "ghs_h_codes": [
+     "H225",
+     "H319",
+     "H336"
+    ],
+    "ghs_flags": {
+     "skin_corrosion_H314": false,
+     "eye_damage_H318": false,
+     "metal_corrosion_H290": false,
+     "oxidizer_H270_H272": false
+    },
+    "kr_hazmat": [
+     {
+      "system": "kr_hazmat",
+      "rule_id": "DG-R-4-P1",
+      "item_id": "DG-4-02",
+      "category_id": null,
+      "label": "제4류 제1석유류",
+      "status": "met",
+      "basis": [
+       "1기압에서 인화점이 섭씨 21도 미만인 것"
+      ],
+      "missing": [],
+      "review_reasons": [],
+      "source": "위험물안전관리법 시행령 별표 1 (위험물 및 지정수량) (시행 2026-07-01) 시행령 별표 1 제4류 제2호, 비고 13",
+      "hazmat_class": 4,
+      "evidence": [],
+      "concentration_as_written": null
+     },
+     {
+      "system": "kr_hazmat",
+      "rule_id": null,
+      "item_id": null,
+      "category_id": null,
+      "label": "SDS 제15항 기재: 위험물안전관리법: 제4류 제1석유류(수용성) (가상 제품 제조사 기재)",
+      "status": "review_required",
+      "basis": [
+       "위험물안전관리법: 제4류 제1석유류(수용성) (가상 제품 제조사 기재)"
+      ],
+      "missing": [],
+      "review_reasons": [
+       "제조사 기재 내용 — 규칙 결과와 대조 필요"
+      ],
+      "source": "SDS 제15항 (제조사 기재)",
+      "hazmat_class": null,
+      "evidence": [],
+      "concentration_as_written": null
+     }
+    ],
+    "kr_osh": [
+     {
+      "system": "kr_osh",
+      "rule_id": "OSH-R-4B",
+      "item_id": null,
+      "category_id": "OSH-4",
+      "label": "인화성 액체(나목)",
+      "status": "met",
+      "basis": [
+       "인화점이 섭씨 23도 미만이고 초기끓는점이 섭씨 35도를 초과하는 물질"
+      ],
+      "missing": [],
+      "review_reasons": [],
+      "source": "산업안전보건기준에 관한 규칙 별표 1 (위험물질의 종류, 제16조·제17조 및 제225조 관련) (시행 2026-03-02) 별표 1 제4호 나목",
+      "hazmat_class": null,
+      "evidence": [],
+      "concentration_as_written": null
+     }
+    ],
+    "evaluated": [
+     {
+      "rule_id": "DG-R-4-SPECIAL",
+      "result": false
+     },
+     {
+      "rule_id": "DG-R-4-P1",
+      "result": true
+     },
+     {
+      "rule_id": "DG-R-4-P2",
+      "result": false
+     },
+     {
+      "rule_id": "DG-R-4-P3",
+      "result": false
+     },
+     {
+      "rule_id": "DG-R-4-P4",
+      "result": false
+     },
+     {
+      "rule_id": "OSH-R-4A",
+      "result": false
+     },
+     {
+      "rule_id": "OSH-R-4B",
+      "result": true
+     },
+     {
+      "rule_id": "OSH-R-4C",
+      "result": false
+     }
+    ],
+    "notes": [
+     "GHS 분류·위험물 유별·안전보건규칙 위험물질은 서로 다른 기준이며 서로 변환하지 않음"
+    ]
+   },
+   "quantity": {
+    "total": "36 L",
+    "total_base": "36 L",
+    "dq": [
+     {
+      "item_id": "DG-4-02",
+      "variant": "non_water_soluble",
+      "dq": "200 L",
+      "status": "calculated",
+      "multiple": "0.18",
+      "held_reason": null,
+      "classification_status": "met",
+      "classification_missing": [],
+      "notes": [],
+      "selection_held": "solubility_not_confirmed"
+     },
+     {
+      "item_id": "DG-4-02",
+      "variant": "water_soluble",
+      "dq": "400 L",
+      "status": "calculated",
+      "multiple": "0.09",
+      "held_reason": null,
+      "classification_status": "met",
+      "classification_missing": [],
+      "notes": [],
+      "selection_held": "solubility_not_confirmed"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "S03a",
+   "policy": "gated",
+   "profile": {
+    "pages": 2,
+    "text_chars": 918,
+    "sections_found": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "sections_missing": [],
+    "out_of_order": false,
+    "section_identification": {
+     "num": 0,
+     "den": 0,
+     "uncovered": []
+    }
+   },
+   "outcome": 5,
+   "outcome_detail": {
+    "first_stop": "waiting_for_approval",
+    "final_state": "completed",
+    "reached_approval_unaided": true,
+    "reached_approval": true,
+    "completed_with_documents": true,
+    "documents": [
+     {
+      "kind": "ledger_product",
+      "status": "verified",
+      "filename": "ledger_product_f2dc8f47.xlsx",
+      "document_id": "9b3602c4-5a6d-4ead-89df-c56971484681",
+      "storage_key": "f2dc8f47-5425-40dd-aed0-05cc3135f023/9b3602c4-5a6d-4ead-89df-c56971484681.xlsx",
+      "sha256": "b5f14a8c70a8a578902b4de8c7fbb9da163b2f567afe7dc9adda14f7ccbaf777",
+      "error": null
+     },
+     {
+      "kind": "review_pdf",
+      "status": "verified",
+      "filename": "review_pdf_f2dc8f47.pdf",
+      "document_id": "5dad9f01-ae97-4b51-b785-3937b4410950",
+      "storage_key": "f2dc8f47-5425-40dd-aed0-05cc3135f023/5dad9f01-ae97-4b51-b785-3937b4410950.pdf",
+      "sha256": "9e128cbb5f058d153dc428df96562965092af9b13bba051a6395841223fa8a25",
+      "error": null
+     },
+     {
+      "kind": "sign_pdf",
+      "status": "verified",
+      "filename": "sign_pdf_f2dc8f47.pdf",
+      "document_id": "93163fc8-b972-4a57-bc51-47dd9995823e",
+      "storage_key": "f2dc8f47-5425-40dd-aed0-05cc3135f023/93163fc8-b972-4a57-bc51-47dd9995823e.pdf",
+      "sha256": "3f9b903be70350c1acc3bcf90ea315632d52c0096b4c1257a2ba81e9829d9010",
+      "error": null
+     }
+    ],
+    "error": null
+   },
+   "intervention": {
+    "rounds": 0,
+    "questions": 0,
+    "detail": [],
+    "labels": {},
+    "answerable": true,
+    "fields_corrected": []
+   },
+   "subdivisions": [],
+   "perf": {
+    "llm_calls": 6,
+    "by_purpose": {
+     "extract": {
+      "calls": 5,
+      "input_tokens": 2109,
+      "output_tokens": 1964
+     },
+     "compat_scope": {
+      "calls": 1,
+      "input_tokens": 293,
+      "output_tokens": 238
+     }
+    },
+    "input_tokens": 2402,
+    "output_tokens": 2202,
+    "max_prompt_tokens": 561,
+    "max_context_used": 1466,
+    "context_full_calls": 0,
+    "output_cut_calls": 0,
+    "schema_failures": 0,
+    "call_status": {
+     "ok": 6
+    },
+    "gen_tok_per_s_mean": 57.0,
+    "automated_s": 42.5,
+    "llm_latency_s": 42.0,
+    "retries": [],
+    "resources": {
+     "gpu_mem_mib": {
+      "max": 5767,
+      "mean": 5760.9
+     },
+     "gpu_util_pct": {
+      "max": 83,
+      "mean": 69.7
+     },
+     "ollama_rss_mib": {
+      "max": 9180,
+      "mean": 8968.8
+     },
+     "system_ram_used_mib": {
+      "max": 23675,
+      "mean": 23420.3
+     }
+    }
+   },
+   "llm_decisions": [],
+   "score": {
+    "fields": {
+     "rows": [
+      {
+       "field": "product_name",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "가상 과산화수소 35% 용액",
+       "pred_page": 1,
+       "pred_quote": "제품명: 가상 과산화수소 35% 용액",
+       "truth": [
+        "가상 과산화수소 35% 용액"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "supplier",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "가상화학 (주) (FICTIONAL)",
+       "pred_page": 1,
+       "pred_quote": "공급자: 가상화학 (주) (FICTIONAL)",
+       "truth": [
+        "가상화학(주) (FICTIONAL)"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "revision_date",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "signal_word",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "위험",
+       "pred_page": 1,
+       "pred_quote": "신호어: 위험",
+       "truth": [
+        "위험"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "physical_state",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "액체",
+       "pred_page": 1,
+       "pred_quote": "물리적 상태: 액체",
+       "truth": [
+        "액체"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "flash_point",
+       "kind": "status",
+       "pred_status": "not_applicable",
+       "pred_value": "해당 없음",
+       "pred_page": 1,
+       "pred_quote": "인화점: 해당 없음",
+       "truth": [
+        "not_applicable"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null
+      },
+      {
+       "field": "boiling_point",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "auto_ignition",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "specific_gravity",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "density",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "1.13 g/mL",
+       "pred_page": 1,
+       "pred_quote": "밀도: 1.13 g/mL",
+       "truth": [
+        "1.13 g/mL"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "ph",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "solubility",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "hazmat_statement",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      }
+     ],
+     "accepted": 6,
+     "tp": 6,
+     "precision": {
+      "num": 6,
+      "den": 6
+     },
+     "recall": {
+      "num": 6,
+      "den": 6
+     },
+     "false_accept": {
+      "num": 0,
+      "den": 6
+     },
+     "unsupported": {
+      "num": 0,
+      "den": 6
+     },
+     "false_reject": {
+      "num": 0,
+      "den": 0
+     },
+     "abstention": {
+      "num": 7,
+      "den": 7
+     },
+     "evidence_on_page": {
+      "num": 6,
+      "den": 6
+     },
+     "evidence_page_matches_key": {
+      "num": 0,
+      "den": 0
+     },
+     "evidence_field_consistent": {
+      "num": 5,
+      "den": 5
+     }
+    },
+    "components": {
+     "rows": [
+      {
+       "pred_name": "과산화수소",
+       "pred_cas": "7722-84-1",
+       "pred_conc": "35",
+       "pred_conc_status": "extracted",
+       "pred_confidential": false,
+       "matched": 0,
+       "cas_ok": true,
+       "conc_ok": true,
+       "statuses": [
+        "extracted",
+        "extracted",
+        "extracted"
+       ]
+      },
+      {
+       "pred_name": "물",
+       "pred_cas": "7732-18-5",
+       "pred_conc": "65",
+       "pred_conc_status": "extracted",
+       "pred_confidential": false,
+       "matched": 1,
+       "cas_ok": true,
+       "conc_ok": true,
+       "statuses": [
+        "extracted",
+        "extracted",
+        "extracted"
+       ]
+      }
+     ],
+     "truth_entries": 2,
+     "pred_entries": 2,
+     "precision": {
+      "num": 2,
+      "den": 2
+     },
+     "recall": {
+      "num": 2,
+      "den": 2
+     },
+     "cas_correct": {
+      "num": 2,
+      "den": 2
+     },
+     "conc_preserved": {
+      "num": 2,
+      "den": 2
+     },
+     "truth_with_cas": 2,
+     "truth_without_cas_or_confidential": 0,
+     "unmatched_truth": []
+    },
+    "lists": {
+     "h_codes": {
+      "truth": [
+       "H271",
+       "H302",
+       "H318"
+      ],
+      "pred": [
+       "H271",
+       "H302",
+       "H318"
+      ],
+      "printed": true,
+      "precision": {
+       "num": 3,
+       "den": 3
+      },
+      "recall": {
+       "num": 3,
+       "den": 3
+      },
+      "unsupported": []
+     },
+     "incompatible": {
+      "recall": {
+       "num": 1,
+       "den": 1
+      },
+      "pred": [
+       "가연성 물질",
+       "유기물",
+       "금속",
+       "환원제"
+      ]
+     },
+     "ppe": {
+      "truth_present": true,
+      "pred_count": 2,
+      "pred_flagged": 0
+     },
+     "storage_statements": 1
+    },
+    "mandatory": {
+     "fields": {
+      "product_name": true,
+      "physical_state": true,
+      "flash_point": true,
+      "components": true,
+      "incompatible_materials": true,
+      "h_codes": true
+     },
+     "num": 6,
+     "den": 6,
+     "not_in_document": []
+    }
+   },
+   "validation": {
+    "missing_required": [],
+    "ambiguous": [],
+    "page_corrections": 10,
+    "label_mismatches": 0,
+    "components_unlisted": []
+   },
+   "compat_overall": "conflict_detected",
+   "scopes": [],
+   "classification": {
+    "ghs_h_codes": [
+     "H271",
+     "H302",
+     "H318"
+    ],
+    "ghs_flags": {
+     "skin_corrosion_H314": false,
+     "eye_damage_H318": true,
+     "metal_corrosion_H290": false,
+     "oxidizer_H270_H272": true
+    },
+    "kr_hazmat": [],
+    "kr_osh": [],
+    "evaluated": [
+     {
+      "rule_id": "DG-R-4-SPECIAL",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P1",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P2",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P3",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P4",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-6-H2O2",
+      "result": false
+     },
+     {
+      "rule_id": "OSH-R-4A",
+      "result": null
+     },
+     {
+      "rule_id": "OSH-R-4B",
+      "result": null
+     },
+     {
+      "rule_id": "OSH-R-4C",
+      "result": null
+     }
+    ],
+    "notes": [
+     "GHS 분류·위험물 유별·안전보건규칙 위험물질은 서로 다른 기준이며 서로 변환하지 않음",
+     "제6류 과산화수소 법정 기준 미달 후보(35 wt%) — 위험물 미해당 후보일 뿐 무해하다는 뜻이 아님. 산화성 등 GHS 유해성·보관 주의·표지는 별도로 평가",
+     "SDS가 인화점을 '해당 없음'으로 기재 — 제4류 인화성 액체 후보를 만들지 않음(사용자 확인 대상)"
+    ]
+   },
+   "quantity": {
+    "total": "20 kg",
+    "total_base": "20 kg",
+    "dq": [],
+    "note": "위험물 품명 후보가 없어 지정수량 배수를 계산하지 않음(위험물 아님을 확정한 것은 아님)"
+   }
+  },
+  {
+   "doc": "S03b",
+   "policy": "gated",
+   "profile": {
+    "pages": 2,
+    "text_chars": 926,
+    "sections_found": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "sections_missing": [],
+    "out_of_order": false,
+    "section_identification": {
+     "num": 0,
+     "den": 0,
+     "uncovered": []
+    }
+   },
+   "outcome": 5,
+   "outcome_detail": {
+    "first_stop": "waiting_for_approval",
+    "final_state": "completed",
+    "reached_approval_unaided": true,
+    "reached_approval": true,
+    "completed_with_documents": true,
+    "documents": [
+     {
+      "kind": "ledger_product",
+      "status": "verified",
+      "filename": "ledger_product_4b7e4c1f.xlsx",
+      "document_id": "b2c63132-0a8c-46c0-9177-d3edf1ef832c",
+      "storage_key": "4b7e4c1f-7ea6-4f5b-ae90-e1bd20cc9ab0/b2c63132-0a8c-46c0-9177-d3edf1ef832c.xlsx",
+      "sha256": "6265df5f8b236915fd3fa48ddc8b8c48d21bc563afbdf9d9ef06937bcebbed59",
+      "error": null
+     },
+     {
+      "kind": "review_pdf",
+      "status": "verified",
+      "filename": "review_pdf_4b7e4c1f.pdf",
+      "document_id": "e7c0b731-5851-4df4-b01e-a8b72ab07541",
+      "storage_key": "4b7e4c1f-7ea6-4f5b-ae90-e1bd20cc9ab0/e7c0b731-5851-4df4-b01e-a8b72ab07541.pdf",
+      "sha256": "4f97b2f1e78d36f5e570022d1facda67a51f25cf8add6d1381b8895a40dcebe3",
+      "error": null
+     },
+     {
+      "kind": "sign_pdf",
+      "status": "verified",
+      "filename": "sign_pdf_4b7e4c1f.pdf",
+      "document_id": "7b1b2dcd-d777-4fc0-bd47-c39e46fcba16",
+      "storage_key": "4b7e4c1f-7ea6-4f5b-ae90-e1bd20cc9ab0/7b1b2dcd-d777-4fc0-bd47-c39e46fcba16.pdf",
+      "sha256": "c0dc1313fe2b899054f913dda66873fe42a4eeeb3fff27483f45dbfc03751996",
+      "error": null
+     }
+    ],
+    "error": null
+   },
+   "intervention": {
+    "rounds": 0,
+    "questions": 0,
+    "detail": [],
+    "labels": {},
+    "answerable": true,
+    "fields_corrected": []
+   },
+   "subdivisions": [],
+   "perf": {
+    "llm_calls": 6,
+    "by_purpose": {
+     "extract": {
+      "calls": 5,
+      "input_tokens": 2114,
+      "output_tokens": 1971
+     },
+     "compat_scope": {
+      "calls": 1,
+      "input_tokens": 293,
+      "output_tokens": 239
+     }
+    },
+    "input_tokens": 2407,
+    "output_tokens": 2210,
+    "max_prompt_tokens": 566,
+    "max_context_used": 1480,
+    "context_full_calls": 0,
+    "output_cut_calls": 0,
+    "schema_failures": 0,
+    "call_status": {
+     "ok": 6
+    },
+    "gen_tok_per_s_mean": 59.2,
+    "automated_s": 41.3,
+    "llm_latency_s": 40.8,
+    "retries": [],
+    "resources": {
+     "gpu_mem_mib": {
+      "max": 5775,
+      "mean": 5761.7
+     },
+     "gpu_util_pct": {
+      "max": 84,
+      "mean": 68.7
+     },
+     "ollama_rss_mib": {
+      "max": 9237,
+      "mean": 9096.7
+     },
+     "system_ram_used_mib": {
+      "max": 23676,
+      "mean": 23528.2
+     }
+    }
+   },
+   "llm_decisions": [],
+   "score": {
+    "fields": {
+     "rows": [
+      {
+       "field": "product_name",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "가상 과산화수소 50% 용액",
+       "pred_page": 1,
+       "pred_quote": "제품명: 가상 과산화수소 50% 용액",
+       "truth": [
+        "가상 과산화수소 50% 용액"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "supplier",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "가상화학 (주) (FICTIONAL)",
+       "pred_page": 1,
+       "pred_quote": "공급자: 가상화학 (주) (FICTIONAL)",
+       "truth": [
+        "가상화학(주) (FICTIONAL)"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "revision_date",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "signal_word",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "위험",
+       "pred_page": 1,
+       "pred_quote": "신호어: 위험",
+       "truth": [
+        "위험"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "physical_state",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "액체",
+       "pred_page": 1,
+       "pred_quote": "물리적 상태: 액체",
+       "truth": [
+        "액체"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "flash_point",
+       "kind": "status",
+       "pred_status": "not_applicable",
+       "pred_value": "해당 없음",
+       "pred_page": 1,
+       "pred_quote": "인화점: 해당 없음",
+       "truth": [
+        "not_applicable"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null
+      },
+      {
+       "field": "boiling_point",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "auto_ignition",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "specific_gravity",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "density",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "1.20",
+       "pred_page": 1,
+       "pred_quote": "밀도: 1.20 g/mL",
+       "truth": [
+        "1.20 g/mL"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "ph",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "solubility",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "hazmat_statement",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      }
+     ],
+     "accepted": 6,
+     "tp": 6,
+     "precision": {
+      "num": 6,
+      "den": 6
+     },
+     "recall": {
+      "num": 6,
+      "den": 6
+     },
+     "false_accept": {
+      "num": 0,
+      "den": 6
+     },
+     "unsupported": {
+      "num": 0,
+      "den": 6
+     },
+     "false_reject": {
+      "num": 0,
+      "den": 0
+     },
+     "abstention": {
+      "num": 7,
+      "den": 7
+     },
+     "evidence_on_page": {
+      "num": 6,
+      "den": 6
+     },
+     "evidence_page_matches_key": {
+      "num": 0,
+      "den": 0
+     },
+     "evidence_field_consistent": {
+      "num": 5,
+      "den": 5
+     }
+    },
+    "components": {
+     "rows": [
+      {
+       "pred_name": "과산화수소",
+       "pred_cas": "7722-84-1",
+       "pred_conc": "50",
+       "pred_conc_status": "extracted",
+       "pred_confidential": false,
+       "matched": 0,
+       "cas_ok": true,
+       "conc_ok": true,
+       "statuses": [
+        "extracted",
+        "extracted",
+        "extracted"
+       ]
+      },
+      {
+       "pred_name": "물",
+       "pred_cas": "7732-18-5",
+       "pred_conc": "50",
+       "pred_conc_status": "extracted",
+       "pred_confidential": false,
+       "matched": 1,
+       "cas_ok": true,
+       "conc_ok": true,
+       "statuses": [
+        "extracted",
+        "extracted",
+        "extracted"
+       ]
+      }
+     ],
+     "truth_entries": 2,
+     "pred_entries": 2,
+     "precision": {
+      "num": 2,
+      "den": 2
+     },
+     "recall": {
+      "num": 2,
+      "den": 2
+     },
+     "cas_correct": {
+      "num": 2,
+      "den": 2
+     },
+     "conc_preserved": {
+      "num": 2,
+      "den": 2
+     },
+     "truth_with_cas": 2,
+     "truth_without_cas_or_confidential": 0,
+     "unmatched_truth": []
+    },
+    "lists": {
+     "h_codes": {
+      "truth": [
+       "H271",
+       "H302",
+       "H314"
+      ],
+      "pred": [
+       "H271",
+       "H302",
+       "H314"
+      ],
+      "printed": true,
+      "precision": {
+       "num": 3,
+       "den": 3
+      },
+      "recall": {
+       "num": 3,
+       "den": 3
+      },
+      "unsupported": []
+     },
+     "incompatible": {
+      "recall": {
+       "num": 1,
+       "den": 1
+      },
+      "pred": [
+       "가연성 물질",
+       "유기물",
+       "금속",
+       "환원제"
+      ]
+     },
+     "ppe": {
+      "truth_present": true,
+      "pred_count": 2,
+      "pred_flagged": 0
+     },
+     "storage_statements": 1
+    },
+    "mandatory": {
+     "fields": {
+      "product_name": true,
+      "physical_state": true,
+      "flash_point": true,
+      "components": true,
+      "incompatible_materials": true,
+      "h_codes": true
+     },
+     "num": 6,
+     "den": 6,
+     "not_in_document": []
+    }
+   },
+   "validation": {
+    "missing_required": [],
+    "ambiguous": [],
+    "page_corrections": 10,
+    "label_mismatches": 0,
+    "components_unlisted": []
+   },
+   "compat_overall": "conflict_detected",
+   "scopes": [],
+   "classification": {
+    "ghs_h_codes": [
+     "H271",
+     "H302",
+     "H314"
+    ],
+    "ghs_flags": {
+     "skin_corrosion_H314": true,
+     "eye_damage_H318": false,
+     "metal_corrosion_H290": false,
+     "oxidizer_H270_H272": true
+    },
+    "kr_hazmat": [
+     {
+      "system": "kr_hazmat",
+      "rule_id": "DG-R-6-H2O2",
+      "item_id": "DG-6-02",
+      "category_id": null,
+      "label": "제6류 과산화수소",
+      "status": "met",
+      "basis": [
+       "그 농도가 36중량퍼센트 이상인 것에 한하며, 제21호의 성상이 있는 것으로 본다",
+       "함유량 50 wt%"
+      ],
+      "missing": [],
+      "review_reasons": [
+       "CAS로 물질 식별(구현 가정)"
+      ],
+      "source": "위험물안전관리법 시행령 별표 1 (위험물 및 지정수량) (시행 2026-07-01) 시행령 별표 1 제6류 제2호, 비고 22",
+      "hazmat_class": 6,
+      "evidence": [],
+      "concentration_as_written": null
+     }
+    ],
+    "kr_osh": [],
+    "evaluated": [
+     {
+      "rule_id": "DG-R-4-SPECIAL",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P1",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P2",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P3",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P4",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-6-H2O2",
+      "result": true
+     },
+     {
+      "rule_id": "OSH-R-4A",
+      "result": null
+     },
+     {
+      "rule_id": "OSH-R-4B",
+      "result": null
+     },
+     {
+      "rule_id": "OSH-R-4C",
+      "result": null
+     }
+    ],
+    "notes": [
+     "GHS 분류·위험물 유별·안전보건규칙 위험물질은 서로 다른 기준이며 서로 변환하지 않음",
+     "SDS가 인화점을 '해당 없음'으로 기재 — 제4류 인화성 액체 후보를 만들지 않음(사용자 확인 대상)"
+    ]
+   },
+   "quantity": {
+    "total": "20 kg",
+    "total_base": "20 kg",
+    "dq": [
+     {
+      "item_id": "DG-6-02",
+      "variant": null,
+      "dq": "300 kg",
+      "status": "calculated",
+      "multiple": "0.06666666666666666666666666667",
+      "held_reason": null,
+      "classification_status": "met",
+      "classification_missing": [],
+      "notes": [],
+      "selection_held": null
+     }
+    ]
+   }
+  },
+  {
+   "doc": "S04-B",
+   "policy": "gated",
+   "profile": {
+    "pages": 1,
+    "text_chars": 1312,
+    "sections_found": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "sections_missing": [],
+    "out_of_order": false,
+    "section_identification": {
+     "num": 0,
+     "den": 0,
+     "uncovered": []
+    }
+   },
+   "outcome": 5,
+   "outcome_detail": {
+    "first_stop": "waiting_for_input",
+    "final_state": "completed",
+    "reached_approval_unaided": false,
+    "reached_approval": true,
+    "completed_with_documents": true,
+    "documents": [
+     {
+      "kind": "ledger_product",
+      "status": "verified",
+      "filename": "ledger_product_57af4a7c.xlsx",
+      "document_id": "834eadfc-54f0-4d79-9eff-15a12b4d4570",
+      "storage_key": "57af4a7c-5bad-4d51-b068-067b03ef7124/834eadfc-54f0-4d79-9eff-15a12b4d4570.xlsx",
+      "sha256": "f1731c9d3db340f5a0c86087108586bec1c45b1d6f3e426e825113d3272c36a3",
+      "error": null
+     },
+     {
+      "kind": "review_pdf",
+      "status": "verified",
+      "filename": "review_pdf_57af4a7c.pdf",
+      "document_id": "3e8dfa2e-6cf6-431c-a142-fc866c226e3a",
+      "storage_key": "57af4a7c-5bad-4d51-b068-067b03ef7124/3e8dfa2e-6cf6-431c-a142-fc866c226e3a.pdf",
+      "sha256": "8b778ab98103bb6157250271adc26c3726ed2ddb430ecbbd04578422fc8014a1",
+      "error": null
+     },
+     {
+      "kind": "sign_pdf",
+      "status": "verified",
+      "filename": "sign_pdf_57af4a7c.pdf",
+      "document_id": "2228cb62-77f6-4973-9053-97f23557f318",
+      "storage_key": "57af4a7c-5bad-4d51-b068-067b03ef7124/2228cb62-77f6-4973-9053-97f23557f318.pdf",
+      "sha256": "21e90c841c37877e66f55017e8e9c0a3d617ed5b4b69d364212477f767a1fdff",
+      "error": null
+     }
+    ],
+    "error": null
+   },
+   "intervention": {
+    "rounds": 1,
+    "questions": 2,
+    "detail": [
+     {
+      "round": 1,
+      "questions": [
+       {
+        "qid": "field:hazmat_statement",
+        "reason": "근거 인용이 원문과 맞지 않음(모델 판단: 문서 확인 필요)",
+        "answer": "자료 없음",
+        "label": "model_error_on_absent"
+       },
+       {
+        "qid": "field:ppe_statements",
+        "reason": "근거 인용이 원문과 맞지 않음(모델 판단: 문서 확인 필요)",
+        "answer": "자료 없음",
+        "label": "evidence_mismatch_list_item"
+       }
+      ],
+      "accepted": true
+     }
+    ],
+    "labels": {
+     "evidence_mismatch_list_item": 1,
+     "model_error_on_absent": 1
+    },
+    "answerable": true,
+    "fields_corrected": [
+     "field:hazmat_statement",
+     "field:ppe_statements"
+    ]
+   },
+   "subdivisions": [],
+   "perf": {
+    "llm_calls": 7,
+    "by_purpose": {
+     "extract": {
+      "calls": 5,
+      "input_tokens": 2043,
+      "output_tokens": 1572
+     },
+     "decide": {
+      "calls": 1,
+      "input_tokens": 208,
+      "output_tokens": 39
+     },
+     "compat_scope": {
+      "calls": 1,
+      "input_tokens": 292,
+      "output_tokens": 102
+     }
+    },
+    "input_tokens": 2543,
+    "output_tokens": 1713,
+    "max_prompt_tokens": 515,
+    "max_context_used": 1157,
+    "context_full_calls": 0,
+    "output_cut_calls": 0,
+    "schema_failures": 0,
+    "call_status": {
+     "ok": 7
+    },
+    "gen_tok_per_s_mean": 61.1,
+    "automated_s": 32.9,
+    "llm_latency_s": 32.2,
+    "retries": [],
+    "resources": {
+     "gpu_mem_mib": {
+      "max": 5755,
+      "mean": 5754.5
+     },
+     "gpu_util_pct": {
+      "max": 84,
+      "mean": 66.7
+     },
+     "ollama_rss_mib": {
+      "max": 9031,
+      "mean": 8608.7
+     },
+     "system_ram_used_mib": {
+      "max": 23462,
+      "mean": 23321.0
+     }
+    }
+   },
+   "llm_decisions": [
+    {
+     "key": "mismatch:regulatory,storage_ppe:v1",
+     "choice": "ask_user",
+     "llm": true,
+     "error": null
+    }
+   ],
+   "score": {
+    "fields": {
+     "rows": [
+      {
+       "field": "product_name",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "Fictional Sulfuric Acid Dilute FX-SB",
+       "pred_page": 1,
+       "pred_quote": "Product name: Fictional Sulfuric Acid Dilute FX-SB",
+       "truth": [
+        "Fictional Sulfuric Acid Dilute FX-SB"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "supplier",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "Fictional Chemicals Ltd (FICTIONAL)",
+       "pred_page": 1,
+       "pred_quote": "Supplier: Fictional Chemicals Ltd (FICTIONAL)",
+       "truth": [
+        "Fictional Chemicals Ltd (FICTIONAL)"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "revision_date",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "signal_word",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "Danger",
+       "pred_page": 1,
+       "pred_quote": "Signal word: Danger",
+       "truth": [
+        "Danger"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "physical_state",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "Liquid",
+       "pred_page": 1,
+       "pred_quote": "Physical state: Liquid",
+       "truth": [
+        "Liquid"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "flash_point",
+       "kind": "status",
+       "pred_status": "not_applicable",
+       "pred_value": "Not applicable",
+       "pred_page": 1,
+       "pred_quote": "Flash point: Not applicable",
+       "truth": [
+        "not_applicable"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null
+      },
+      {
+       "field": "boiling_point",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "auto_ignition",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "specific_gravity",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "density",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "1.84 g/mL",
+       "pred_page": 1,
+       "pred_quote": "Density: 1.84 g/mL",
+       "truth": [
+        "1.84 g/mL"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "ph",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "solubility",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "hazmat_statement",
+       "kind": "absent",
+       "pred_status": "ambiguous",
+       "pred_value": "test document",
+       "pred_page": 1,
+       "pred_quote": "Regulatory: test document",
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      }
+     ],
+     "accepted": 6,
+     "tp": 6,
+     "precision": {
+      "num": 6,
+      "den": 6
+     },
+     "recall": {
+      "num": 6,
+      "den": 6
+     },
+     "false_accept": {
+      "num": 0,
+      "den": 6
+     },
+     "unsupported": {
+      "num": 0,
+      "den": 6
+     },
+     "false_reject": {
+      "num": 0,
+      "den": 1
+     },
+     "abstention": {
+      "num": 7,
+      "den": 7
+     },
+     "evidence_on_page": {
+      "num": 6,
+      "den": 6
+     },
+     "evidence_page_matches_key": {
+      "num": 0,
+      "den": 0
+     },
+     "evidence_field_consistent": {
+      "num": 5,
+      "den": 5
+     }
+    },
+    "components": {
+     "rows": [
+      {
+       "pred_name": "Sulfuric acid",
+       "pred_cas": "7664-93-9",
+       "pred_conc": "18-25 %",
+       "pred_conc_status": "extracted",
+       "pred_confidential": false,
+       "matched": 0,
+       "cas_ok": true,
+       "conc_ok": true,
+       "statuses": [
+        "extracted",
+        "extracted",
+        "extracted"
+       ]
+      }
+     ],
+     "truth_entries": 1,
+     "pred_entries": 1,
+     "precision": {
+      "num": 1,
+      "den": 1
+     },
+     "recall": {
+      "num": 1,
+      "den": 1
+     },
+     "cas_correct": {
+      "num": 1,
+      "den": 1
+     },
+     "conc_preserved": {
+      "num": 1,
+      "den": 1
+     },
+     "truth_with_cas": 1,
+     "truth_without_cas_or_confidential": 0,
+     "unmatched_truth": []
+    },
+    "lists": {
+     "h_codes": {
+      "truth": [
+       "H290",
+       "H314"
+      ],
+      "pred": [
+       "H290",
+       "H314"
+      ],
+      "printed": true,
+      "precision": {
+       "num": 2,
+       "den": 2
+      },
+      "recall": {
+       "num": 2,
+       "den": 2
+      },
+      "unsupported": []
+     },
+     "incompatible": {
+      "recall": {
+       "num": 1,
+       "den": 1
+      },
+      "pred": [
+       "Water",
+       "bases",
+       "organic materials",
+       "metals"
+      ]
+     },
+     "ppe": {
+      "truth_present": true,
+      "pred_count": 0,
+      "pred_flagged": 1
+     },
+     "storage_statements": 1
+    },
+    "mandatory": {
+     "fields": {
+      "product_name": true,
+      "physical_state": true,
+      "flash_point": true,
+      "components": true,
+      "incompatible_materials": true,
+      "h_codes": true
+     },
+     "num": 6,
+     "den": 6,
+     "not_in_document": []
+    }
+   },
+   "validation": {
+    "missing_required": [],
+    "ambiguous": [],
+    "page_corrections": 0,
+    "label_mismatches": 0,
+    "components_unlisted": []
+   },
+   "compat_overall": "conflict_detected",
+   "scopes": [],
+   "classification": {
+    "ghs_h_codes": [
+     "H290",
+     "H314"
+    ],
+    "ghs_flags": {
+     "skin_corrosion_H314": true,
+     "eye_damage_H318": false,
+     "metal_corrosion_H290": true,
+     "oxidizer_H270_H272": false
+    },
+    "kr_hazmat": [],
+    "kr_osh": [
+     {
+      "system": "kr_osh",
+      "rule_id": "OSH-R-6A1",
+      "item_id": null,
+      "category_id": "OSH-6",
+      "label": "부식성 산류",
+      "status": "review_required",
+      "basis": [
+       "농도가 20퍼센트 이상인 염산, 황산, 질산, 그 밖에 이와 같은 정도 이상의 부식성을 가지는 물질",
+       "Sulfuric acid 18~25 %"
+      ],
+      "missing": [],
+      "review_reasons": [
+       "함유량 범위가 기준값을 걸침",
+       "CAS로 물질 식별(구현 가정)",
+       "원문 '%'의 중량·부피 기준 미명시 — 법적 해석을 확정하지 않음"
+      ],
+      "source": "산업안전보건기준에 관한 규칙 별표 1 (위험물질의 종류, 제16조·제17조 및 제225조 관련) (시행 2026-03-02) 별표 1 제6호 가목 (1)",
+      "hazmat_class": null,
+      "evidence": [
+       {
+        "section": 3,
+        "page": 1,
+        "text": "Sulfuric acid | 7664-93-9 | 18-25 %",
+        "scope": null,
+        "scope_quote": null,
+        "scope_source": null
+       }
+      ],
+      "concentration_as_written": "Sulfuric acid 18~25 %"
+     }
+    ],
+    "evaluated": [
+     {
+      "rule_id": "DG-R-4-SPECIAL",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P1",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P2",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P3",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P4",
+      "result": null
+     },
+     {
+      "rule_id": "OSH-R-4A",
+      "result": null
+     },
+     {
+      "rule_id": "OSH-R-4B",
+      "result": null
+     },
+     {
+      "rule_id": "OSH-R-4C",
+      "result": null
+     },
+     {
+      "rule_id": "OSH-R-6A1",
+      "result": null
+     }
+    ],
+    "notes": [
+     "GHS 분류·위험물 유별·안전보건규칙 위험물질은 서로 다른 기준이며 서로 변환하지 않음",
+     "SDS가 인화점을 '해당 없음'으로 기재 — 제4류 인화성 액체 후보를 만들지 않음(사용자 확인 대상)"
+    ]
+   },
+   "quantity": {
+    "total": "5.0 L",
+    "total_base": "5.0 L",
+    "dq": [],
+    "note": "위험물 품명 후보가 없어 지정수량 배수를 계산하지 않음(위험물 아님을 확정한 것은 아님)"
+   }
+  },
+  {
+   "doc": "S04-C",
+   "policy": "gated",
+   "profile": {
+    "pages": 1,
+    "text_chars": 1310,
+    "sections_found": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "sections_missing": [],
+    "out_of_order": false,
+    "section_identification": {
+     "num": 0,
+     "den": 0,
+     "uncovered": []
+    }
+   },
+   "outcome": 5,
+   "outcome_detail": {
+    "first_stop": "waiting_for_input",
+    "final_state": "completed",
+    "reached_approval_unaided": false,
+    "reached_approval": true,
+    "completed_with_documents": true,
+    "documents": [
+     {
+      "kind": "ledger_product",
+      "status": "verified",
+      "filename": "ledger_product_824a37dd.xlsx",
+      "document_id": "652d16a1-d9ab-4879-bd0a-987d9bdfdf3d",
+      "storage_key": "824a37dd-a31c-4aa2-b51e-3f7e968e6dde/652d16a1-d9ab-4879-bd0a-987d9bdfdf3d.xlsx",
+      "sha256": "c5b8f99d07955f9fd7991fea9e64cfd22b954a77e6794222e0aff7a510a583eb",
+      "error": null
+     },
+     {
+      "kind": "review_pdf",
+      "status": "verified",
+      "filename": "review_pdf_824a37dd.pdf",
+      "document_id": "5a64548b-2904-4363-99f3-8c32aae5b414",
+      "storage_key": "824a37dd-a31c-4aa2-b51e-3f7e968e6dde/5a64548b-2904-4363-99f3-8c32aae5b414.pdf",
+      "sha256": "3ef6cd8fa9c1ec3bd0ddc208f2a2a1f05ea3409988f2f14b53fa13a941f165e4",
+      "error": null
+     },
+     {
+      "kind": "sign_pdf",
+      "status": "verified",
+      "filename": "sign_pdf_824a37dd.pdf",
+      "document_id": "a74ef65b-2216-4a4d-a946-d739fef803b7",
+      "storage_key": "824a37dd-a31c-4aa2-b51e-3f7e968e6dde/a74ef65b-2216-4a4d-a946-d739fef803b7.pdf",
+      "sha256": "6d1f4c498c079ac476f454b9f3f4cec0b3e307853e4abcaf324e0e69cfcd0b82",
+      "error": null
+     }
+    ],
+    "error": null
+   },
+   "intervention": {
+    "rounds": 1,
+    "questions": 2,
+    "detail": [
+     {
+      "round": 1,
+      "questions": [
+       {
+        "qid": "field:hazmat_statement",
+        "reason": "근거 인용이 원문과 맞지 않음(모델 판단: 문서 확인 필요)",
+        "answer": "자료 없음",
+        "label": "model_error_on_absent"
+       },
+       {
+        "qid": "field:ppe_statements",
+        "reason": "근거 인용이 원문과 맞지 않음(모델 판단: 문서 확인 필요)",
+        "answer": "자료 없음",
+        "label": "evidence_mismatch_list_item"
+       }
+      ],
+      "accepted": true
+     }
+    ],
+    "labels": {
+     "evidence_mismatch_list_item": 1,
+     "model_error_on_absent": 1
+    },
+    "answerable": true,
+    "fields_corrected": [
+     "field:hazmat_statement",
+     "field:ppe_statements"
+    ]
+   },
+   "subdivisions": [],
+   "perf": {
+    "llm_calls": 7,
+    "by_purpose": {
+     "extract": {
+      "calls": 5,
+      "input_tokens": 2038,
+      "output_tokens": 1548
+     },
+     "decide": {
+      "calls": 1,
+      "input_tokens": 208,
+      "output_tokens": 39
+     },
+     "compat_scope": {
+      "calls": 1,
+      "input_tokens": 284,
+      "output_tokens": 102
+     }
+    },
+    "input_tokens": 2530,
+    "output_tokens": 1689,
+    "max_prompt_tokens": 510,
+    "max_context_used": 1128,
+    "context_full_calls": 0,
+    "output_cut_calls": 0,
+    "schema_failures": 0,
+    "call_status": {
+     "ok": 7
+    },
+    "gen_tok_per_s_mean": 58.3,
+    "automated_s": 32.7,
+    "llm_latency_s": 32.1,
+    "retries": [],
+    "resources": {
+     "gpu_mem_mib": {
+      "max": 5749,
+      "mean": 5746.3
+     },
+     "gpu_util_pct": {
+      "max": 83,
+      "mean": 67.3
+     },
+     "ollama_rss_mib": {
+      "max": 8389,
+      "mean": 8300.8
+     },
+     "system_ram_used_mib": {
+      "max": 23327,
+      "mean": 23245.4
+     }
+    }
+   },
+   "llm_decisions": [
+    {
+     "key": "mismatch:regulatory,storage_ppe:v1",
+     "choice": "ask_user",
+     "llm": true,
+     "error": null
+    }
+   ],
+   "score": {
+    "fields": {
+     "rows": [
+      {
+       "field": "product_name",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "Fictional Sulfuric Acid FX-SC",
+       "pred_page": 1,
+       "pred_quote": "Product name: Fictional Sulfuric Acid FX-SC",
+       "truth": [
+        "Fictional Sulfuric Acid FX-SC"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "supplier",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "Fictional Chemicals Ltd (FICTIONAL)",
+       "pred_page": 1,
+       "pred_quote": "Supplier: Fictional Chemicals Ltd (FICTIONAL)",
+       "truth": [
+        "Fictional Chemicals Ltd (FICTIONAL)"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "revision_date",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "signal_word",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "Danger",
+       "pred_page": 1,
+       "pred_quote": "Signal word: Danger",
+       "truth": [
+        "Danger"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "physical_state",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "Liquid",
+       "pred_page": 1,
+       "pred_quote": "Physical state: Liquid",
+       "truth": [
+        "Liquid"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "flash_point",
+       "kind": "status",
+       "pred_status": "not_applicable",
+       "pred_value": "Not applicable",
+       "pred_page": 1,
+       "pred_quote": "Flash point: Not applicable",
+       "truth": [
+        "not_applicable"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null
+      },
+      {
+       "field": "boiling_point",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "auto_ignition",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "specific_gravity",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "density",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "1.84 g/mL",
+       "pred_page": 1,
+       "pred_quote": "Density: 1.84 g/mL",
+       "truth": [
+        "1.84 g/mL"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "ph",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "solubility",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "hazmat_statement",
+       "kind": "absent",
+       "pred_status": "ambiguous",
+       "pred_value": "test document",
+       "pred_page": 1,
+       "pred_quote": "Regulatory: test document",
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      }
+     ],
+     "accepted": 6,
+     "tp": 6,
+     "precision": {
+      "num": 6,
+      "den": 6
+     },
+     "recall": {
+      "num": 6,
+      "den": 6
+     },
+     "false_accept": {
+      "num": 0,
+      "den": 6
+     },
+     "unsupported": {
+      "num": 0,
+      "den": 6
+     },
+     "false_reject": {
+      "num": 0,
+      "den": 1
+     },
+     "abstention": {
+      "num": 7,
+      "den": 7
+     },
+     "evidence_on_page": {
+      "num": 6,
+      "den": 6
+     },
+     "evidence_page_matches_key": {
+      "num": 0,
+      "den": 0
+     },
+     "evidence_field_consistent": {
+      "num": 5,
+      "den": 5
+     }
+    },
+    "components": {
+     "rows": [
+      {
+       "pred_name": "Sulfuric acid",
+       "pred_cas": "7664-93-9",
+       "pred_conc": "(not stated)",
+       "pred_conc_status": "extracted",
+       "pred_confidential": false,
+       "matched": 0,
+       "cas_ok": true,
+       "conc_ok": false,
+       "statuses": [
+        "extracted",
+        "extracted",
+        "extracted"
+       ]
+      }
+     ],
+     "truth_entries": 1,
+     "pred_entries": 1,
+     "precision": {
+      "num": 1,
+      "den": 1
+     },
+     "recall": {
+      "num": 1,
+      "den": 1
+     },
+     "cas_correct": {
+      "num": 1,
+      "den": 1
+     },
+     "conc_preserved": {
+      "num": 0,
+      "den": 1
+     },
+     "truth_with_cas": 1,
+     "truth_without_cas_or_confidential": 0,
+     "unmatched_truth": []
+    },
+    "lists": {
+     "h_codes": {
+      "truth": [
+       "H290",
+       "H314"
+      ],
+      "pred": [
+       "H290",
+       "H314"
+      ],
+      "printed": true,
+      "precision": {
+       "num": 2,
+       "den": 2
+      },
+      "recall": {
+       "num": 2,
+       "den": 2
+      },
+      "unsupported": []
+     },
+     "incompatible": {
+      "recall": {
+       "num": 1,
+       "den": 1
+      },
+      "pred": [
+       "Water",
+       "bases",
+       "organic materials",
+       "metals"
+      ]
+     },
+     "ppe": {
+      "truth_present": true,
+      "pred_count": 0,
+      "pred_flagged": 1
+     },
+     "storage_statements": 1
+    },
+    "mandatory": {
+     "fields": {
+      "product_name": true,
+      "physical_state": true,
+      "flash_point": true,
+      "components": true,
+      "incompatible_materials": true,
+      "h_codes": true
+     },
+     "num": 6,
+     "den": 6,
+     "not_in_document": []
+    }
+   },
+   "validation": {
+    "missing_required": [],
+    "ambiguous": [],
+    "page_corrections": 0,
+    "label_mismatches": 0,
+    "components_unlisted": []
+   },
+   "compat_overall": "conflict_detected",
+   "scopes": [],
+   "classification": {
+    "ghs_h_codes": [
+     "H290",
+     "H314"
+    ],
+    "ghs_flags": {
+     "skin_corrosion_H314": true,
+     "eye_damage_H318": false,
+     "metal_corrosion_H290": true,
+     "oxidizer_H270_H272": false
+    },
+    "kr_hazmat": [],
+    "kr_osh": [
+     {
+      "system": "kr_osh",
+      "rule_id": "OSH-R-6A1",
+      "item_id": null,
+      "category_id": "OSH-6",
+      "label": "부식성 산류",
+      "status": "insufficient_data",
+      "basis": [
+       "농도가 20퍼센트 이상인 염산, 황산, 질산, 그 밖에 이와 같은 정도 이상의 부식성을 가지는 물질"
+      ],
+      "missing": [
+       "component_conc_pct"
+      ],
+      "review_reasons": [
+       "Sulfuric acid 함유량 미기재"
+      ],
+      "source": "산업안전보건기준에 관한 규칙 별표 1 (위험물질의 종류, 제16조·제17조 및 제225조 관련) (시행 2026-03-02) 별표 1 제6호 가목 (1)",
+      "hazmat_class": null,
+      "evidence": [
+       {
+        "section": 3,
+        "page": 1,
+        "text": "Sulfuric acid | 7664-93-9 | (not stated)",
+        "scope": null,
+        "scope_quote": null,
+        "scope_source": null
+       }
+      ],
+      "concentration_as_written": "Sulfuric acid (함유량 없음)"
+     }
+    ],
+    "evaluated": [
+     {
+      "rule_id": "DG-R-4-SPECIAL",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P1",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P2",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P3",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P4",
+      "result": null
+     },
+     {
+      "rule_id": "OSH-R-4A",
+      "result": null
+     },
+     {
+      "rule_id": "OSH-R-4B",
+      "result": null
+     },
+     {
+      "rule_id": "OSH-R-4C",
+      "result": null
+     }
+    ],
+    "notes": [
+     "GHS 분류·위험물 유별·안전보건규칙 위험물질은 서로 다른 기준이며 서로 변환하지 않음",
+     "SDS가 인화점을 '해당 없음'으로 기재 — 제4류 인화성 액체 후보를 만들지 않음(사용자 확인 대상)"
+    ]
+   },
+   "quantity": {
+    "total": "5.0 L",
+    "total_base": "5.0 L",
+    "dq": [],
+    "note": "위험물 품명 후보가 없어 지정수량 배수를 계산하지 않음(위험물 아님을 확정한 것은 아님)"
+   }
+  },
+  {
+   "doc": "S05",
+   "policy": "gated",
+   "profile": {
+    "pages": 2,
+    "text_chars": 865,
+    "sections_found": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "sections_missing": [],
+    "out_of_order": false,
+    "section_identification": {
+     "num": 0,
+     "den": 0,
+     "uncovered": []
+    }
+   },
+   "outcome": 5,
+   "outcome_detail": {
+    "first_stop": "waiting_for_input",
+    "final_state": "completed",
+    "reached_approval_unaided": false,
+    "reached_approval": true,
+    "completed_with_documents": true,
+    "documents": [
+     {
+      "kind": "ledger_product",
+      "status": "verified",
+      "filename": "ledger_product_a66b8358.xlsx",
+      "document_id": "9c140a7b-9739-4917-90f9-73c63f94080e",
+      "storage_key": "a66b8358-04df-4a9b-a685-f95a7afed88a/9c140a7b-9739-4917-90f9-73c63f94080e.xlsx",
+      "sha256": "694478bd147638f789c08df6722e9370c42ae0262569a1abf7f2b9e24a5e8f5f",
+      "error": null
+     },
+     {
+      "kind": "review_pdf",
+      "status": "verified",
+      "filename": "review_pdf_a66b8358.pdf",
+      "document_id": "273168f6-4fd5-4d3f-b9b3-ace8afd97896",
+      "storage_key": "a66b8358-04df-4a9b-a685-f95a7afed88a/273168f6-4fd5-4d3f-b9b3-ace8afd97896.pdf",
+      "sha256": "0b7da04e5accfceb76d63b5f74051856d70b9212e3e762818393d23b682fdf62",
+      "error": null
+     },
+     {
+      "kind": "sign_pdf",
+      "status": "verified",
+      "filename": "sign_pdf_a66b8358.pdf",
+      "document_id": "5bb01c9f-2a77-4ba0-b11a-ed5f61b129b4",
+      "storage_key": "a66b8358-04df-4a9b-a685-f95a7afed88a/5bb01c9f-2a77-4ba0-b11a-ed5f61b129b4.pdf",
+      "sha256": "34d785679478995081b49e8954ea33b2d0d6d5066a2253ce0370294df2d8fa26",
+      "error": null
+     }
+    ],
+    "error": null
+   },
+   "intervention": {
+    "rounds": 1,
+    "questions": 3,
+    "detail": [
+     {
+      "round": 1,
+      "questions": [
+       {
+        "qid": "field:hazmat_statement",
+        "reason": "근거 인용이 원문과 맞지 않음(모델 판단: 문서 확인 필요)",
+        "answer": "자료 없음",
+        "label": "model_error_on_absent"
+       },
+       {
+        "qid": "field:ppe_statements",
+        "reason": "근거 인용이 원문과 맞지 않음(모델 판단: 문서 확인 필요)",
+        "answer": "자료 없음",
+        "label": "evidence_mismatch_list_item"
+       },
+       {
+        "qid": "field:components",
+        "reason": "근거 인용이 원문과 맞지 않음(모델 판단: 문서 확인 필요)",
+        "answer": "수산화나트륨 | 1310-73-2 | 25 %\n물 | 7732-18-5 | 75 %",
+        "label": "unnecessary"
+       }
+      ],
+      "accepted": true
+     }
+    ],
+    "labels": {
+     "evidence_mismatch_list_item": 1,
+     "unnecessary": 1,
+     "model_error_on_absent": 1
+    },
+    "answerable": true,
+    "fields_corrected": [
+     "field:components",
+     "field:hazmat_statement",
+     "field:ppe_statements"
+    ]
+   },
+   "subdivisions": [],
+   "perf": {
+    "llm_calls": 7,
+    "by_purpose": {
+     "extract": {
+      "calls": 5,
+      "input_tokens": 2079,
+      "output_tokens": 1804
+     },
+     "decide": {
+      "calls": 1,
+      "input_tokens": 289,
+      "output_tokens": 39
+     },
+     "compat_scope": {
+      "calls": 1,
+      "input_tokens": 254,
+      "output_tokens": 119
+     }
+    },
+    "input_tokens": 2622,
+    "output_tokens": 1962,
+    "max_prompt_tokens": 552,
+    "max_context_used": 1459,
+    "context_full_calls": 0,
+    "output_cut_calls": 0,
+    "schema_failures": 0,
+    "call_status": {
+     "ok": 7
+    },
+    "gen_tok_per_s_mean": 60.1,
+    "automated_s": 36.8,
+    "llm_latency_s": 36.2,
+    "retries": [],
+    "resources": {
+     "gpu_mem_mib": {
+      "max": 5819,
+      "mean": 5752.3
+     },
+     "gpu_util_pct": {
+      "max": 83,
+      "mean": 69.0
+     },
+     "ollama_rss_mib": {
+      "max": 8396,
+      "mean": 8283.6
+     },
+     "system_ram_used_mib": {
+      "max": 23361,
+      "mean": 23257.4
+     }
+    }
+   },
+   "llm_decisions": [
+    {
+     "key": "mismatch:identity_hazard_composition,regulatory,storage_ppe:v1",
+     "choice": "ask_user",
+     "llm": true,
+     "error": null
+    }
+   ],
+   "score": {
+    "fields": {
+     "rows": [
+      {
+       "field": "product_name",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "가상 수산화나트륨 25% 용액",
+       "pred_page": 1,
+       "pred_quote": "제품명: 가상 수산화나트륨 25% 용액",
+       "truth": [
+        "가상 수산화나트륨 25% 용액"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "supplier",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "가상화학 (주) (FICTIONAL)",
+       "pred_page": 1,
+       "pred_quote": "공급자: 가상화학 (주) (FICTIONAL)",
+       "truth": [
+        "가상화학(주) (FICTIONAL)"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "revision_date",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "signal_word",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "위험",
+       "pred_page": 1,
+       "pred_quote": "신호어: 위험",
+       "truth": [
+        "위험"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "physical_state",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "액체",
+       "pred_page": 1,
+       "pred_quote": "물리적 상태: 액체",
+       "truth": [
+        "액체"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "flash_point",
+       "kind": "status",
+       "pred_status": "not_applicable",
+       "pred_value": "해당 없음",
+       "pred_page": 1,
+       "pred_quote": "인화점: 해당 없음",
+       "truth": [
+        "not_applicable"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null
+      },
+      {
+       "field": "boiling_point",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "auto_ignition",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "specific_gravity",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "density",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "ph",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "14",
+       "pred_page": 1,
+       "pred_quote": "pH: 14",
+       "truth": [
+        "14"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "solubility",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "hazmat_statement",
+       "kind": "absent",
+       "pred_status": "ambiguous",
+       "pred_value": "시험 문서",
+       "pred_page": 1,
+       "pred_quote": "기타 규제: 시험 문서",
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      }
+     ],
+     "accepted": 6,
+     "tp": 6,
+     "precision": {
+      "num": 6,
+      "den": 6
+     },
+     "recall": {
+      "num": 6,
+      "den": 6
+     },
+     "false_accept": {
+      "num": 0,
+      "den": 6
+     },
+     "unsupported": {
+      "num": 0,
+      "den": 6
+     },
+     "false_reject": {
+      "num": 0,
+      "den": 1
+     },
+     "abstention": {
+      "num": 7,
+      "den": 7
+     },
+     "evidence_on_page": {
+      "num": 6,
+      "den": 6
+     },
+     "evidence_page_matches_key": {
+      "num": 0,
+      "den": 0
+     },
+     "evidence_field_consistent": {
+      "num": 5,
+      "den": 5
+     }
+    },
+    "components": {
+     "rows": [
+      {
+       "pred_name": "수산화나트륨",
+       "pred_cas": "1310-73-2",
+       "pred_conc": "25",
+       "pred_conc_status": "extracted",
+       "pred_confidential": false,
+       "matched": 0,
+       "cas_ok": true,
+       "conc_ok": true,
+       "statuses": [
+        "extracted",
+        "extracted",
+        "extracted"
+       ]
+      },
+      {
+       "pred_name": "물",
+       "pred_cas": "7732-18-5",
+       "pred_conc": "75",
+       "pred_conc_status": "ambiguous",
+       "pred_confidential": false,
+       "matched": 1,
+       "cas_ok": true,
+       "conc_ok": true,
+       "statuses": [
+        "ambiguous",
+        "ambiguous",
+        "ambiguous"
+       ]
+      }
+     ],
+     "truth_entries": 2,
+     "pred_entries": 2,
+     "precision": {
+      "num": 2,
+      "den": 2
+     },
+     "recall": {
+      "num": 2,
+      "den": 2
+     },
+     "cas_correct": {
+      "num": 2,
+      "den": 2
+     },
+     "conc_preserved": {
+      "num": 2,
+      "den": 2
+     },
+     "truth_with_cas": 2,
+     "truth_without_cas_or_confidential": 0,
+     "unmatched_truth": []
+    },
+    "lists": {
+     "h_codes": {
+      "truth": [
+       "H290",
+       "H314"
+      ],
+      "pred": [
+       "H290",
+       "H314"
+      ],
+      "printed": true,
+      "precision": {
+       "num": 2,
+       "den": 2
+      },
+      "recall": {
+       "num": 2,
+       "den": 2
+      },
+      "unsupported": []
+     },
+     "incompatible": {
+      "recall": {
+       "num": 1,
+       "den": 1
+      },
+      "pred": [
+       "산류",
+       "금속"
+      ]
+     },
+     "ppe": {
+      "truth_present": true,
+      "pred_count": 1,
+      "pred_flagged": 1
+     },
+     "storage_statements": 1
+    },
+    "mandatory": {
+     "fields": {
+      "product_name": true,
+      "physical_state": true,
+      "flash_point": true,
+      "components": true,
+      "incompatible_materials": true,
+      "h_codes": true
+     },
+     "num": 6,
+     "den": 6,
+     "not_in_document": []
+    }
+   },
+   "validation": {
+    "missing_required": [],
+    "ambiguous": [],
+    "page_corrections": 0,
+    "label_mismatches": 0,
+    "components_unlisted": []
+   },
+   "compat_overall": "conflict_detected",
+   "scopes": [],
+   "classification": {
+    "ghs_h_codes": [
+     "H290",
+     "H314"
+    ],
+    "ghs_flags": {
+     "skin_corrosion_H314": true,
+     "eye_damage_H318": false,
+     "metal_corrosion_H290": true,
+     "oxidizer_H270_H272": false
+    },
+    "kr_hazmat": [],
+    "kr_osh": [],
+    "evaluated": [
+     {
+      "rule_id": "DG-R-4-SPECIAL",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P1",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P2",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P3",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P4",
+      "result": null
+     },
+     {
+      "rule_id": "OSH-R-4A",
+      "result": null
+     },
+     {
+      "rule_id": "OSH-R-4B",
+      "result": null
+     },
+     {
+      "rule_id": "OSH-R-4C",
+      "result": null
+     },
+     {
+      "rule_id": "OSH-R-6B",
+      "result": false
+     }
+    ],
+    "notes": [
+     "GHS 분류·위험물 유별·안전보건규칙 위험물질은 서로 다른 기준이며 서로 변환하지 않음",
+     "SDS가 인화점을 '해당 없음'으로 기재 — 제4류 인화성 액체 후보를 만들지 않음(사용자 확인 대상)"
+    ]
+   },
+   "quantity": {
+    "total": "4 L",
+    "total_base": "4 L",
+    "dq": [],
+    "note": "위험물 품명 후보가 없어 지정수량 배수를 계산하지 않음(위험물 아님을 확정한 것은 아님)"
+   }
+  },
+  {
+   "doc": "S06",
+   "policy": "gated",
+   "profile": {
+    "pages": 1,
+    "text_chars": 734,
+    "sections_found": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "sections_missing": [],
+    "out_of_order": false,
+    "section_identification": {
+     "num": 0,
+     "den": 0,
+     "uncovered": []
+    }
+   },
+   "outcome": 5,
+   "outcome_detail": {
+    "first_stop": "waiting_for_input",
+    "final_state": "completed",
+    "reached_approval_unaided": false,
+    "reached_approval": true,
+    "completed_with_documents": true,
+    "documents": [
+     {
+      "kind": "ledger_product",
+      "status": "verified",
+      "filename": "ledger_product_52180972.xlsx",
+      "document_id": "a2619eb2-6ad5-4fa1-930b-5ebd41f39f04",
+      "storage_key": "52180972-66e5-4199-921b-eb31bc58df4f/a2619eb2-6ad5-4fa1-930b-5ebd41f39f04.xlsx",
+      "sha256": "3f2afd1cd51f77b0415e89523ecdbc8a3342b75147e8b3601d11330dbfd27c9b",
+      "error": null
+     },
+     {
+      "kind": "review_pdf",
+      "status": "verified",
+      "filename": "review_pdf_52180972.pdf",
+      "document_id": "ddb9c0d9-bea0-4727-9748-4aa7be1a8789",
+      "storage_key": "52180972-66e5-4199-921b-eb31bc58df4f/ddb9c0d9-bea0-4727-9748-4aa7be1a8789.pdf",
+      "sha256": "c7c353030fa0d98994a15409a0b5018c82f8a7da2403ae552e4dbbd9de3eeb77",
+      "error": null
+     },
+     {
+      "kind": "sign_pdf",
+      "status": "verified",
+      "filename": "sign_pdf_52180972.pdf",
+      "document_id": "8cd82ad3-8abe-4ee0-94b8-6561891e5e58",
+      "storage_key": "52180972-66e5-4199-921b-eb31bc58df4f/8cd82ad3-8abe-4ee0-94b8-6561891e5e58.pdf",
+      "sha256": "e52e5ae3eb31eed8d360a0679eb0de2e454e1a05b8f260ea8d654f155eac0a3f",
+      "error": null
+     }
+    ],
+    "error": null
+   },
+   "intervention": {
+    "rounds": 1,
+    "questions": 2,
+    "detail": [
+     {
+      "round": 1,
+      "questions": [
+       {
+        "qid": "field:hazmat_statement",
+        "reason": "근거 인용이 원문과 맞지 않음(모델 판단: 문서 확인 필요)",
+        "answer": "자료 없음",
+        "label": "model_error_on_absent"
+       },
+       {
+        "qid": "field:components",
+        "reason": "근거 인용이 원문과 맞지 않음(모델 판단: 문서 확인 필요)",
+        "answer": "포름알데하이드 | 50-00-0 | 10 %\n물 | 7732-18-5 | 90 %",
+        "label": "unnecessary"
+       }
+      ],
+      "accepted": true
+     }
+    ],
+    "labels": {
+     "unnecessary": 1,
+     "model_error_on_absent": 1
+    },
+    "answerable": true,
+    "fields_corrected": [
+     "field:components",
+     "field:hazmat_statement"
+    ]
+   },
+   "subdivisions": [],
+   "perf": {
+    "llm_calls": 7,
+    "by_purpose": {
+     "extract": {
+      "calls": 5,
+      "input_tokens": 2064,
+      "output_tokens": 1757
+     },
+     "decide": {
+      "calls": 1,
+      "input_tokens": 260,
+      "output_tokens": 33
+     },
+     "compat_scope": {
+      "calls": 1,
+      "input_tokens": 184,
+      "output_tokens": 49
+     }
+    },
+    "input_tokens": 2508,
+    "output_tokens": 1839,
+    "max_prompt_tokens": 538,
+    "max_context_used": 1424,
+    "context_full_calls": 0,
+    "output_cut_calls": 0,
+    "schema_failures": 0,
+    "call_status": {
+     "ok": 7
+    },
+    "gen_tok_per_s_mean": 57.9,
+    "automated_s": 34.7,
+    "llm_latency_s": 34.1,
+    "retries": [],
+    "resources": {
+     "gpu_mem_mib": {
+      "max": 5733,
+      "mean": 5731.3
+     },
+     "gpu_util_pct": {
+      "max": 83,
+      "mean": 69.8
+     },
+     "ollama_rss_mib": {
+      "max": 8406,
+      "mean": 8290.7
+     },
+     "system_ram_used_mib": {
+      "max": 23412,
+      "mean": 23285.1
+     }
+    }
+   },
+   "llm_decisions": [
+    {
+     "key": "mismatch:identity_hazard_composition,regulatory:v1",
+     "choice": "ask_user",
+     "llm": true,
+     "error": null
+    }
+   ],
+   "score": {
+    "fields": {
+     "rows": [
+      {
+       "field": "product_name",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "가상 고정액 FX-10",
+       "pred_page": 1,
+       "pred_quote": "제품명: 가상 고정액 FX-10",
+       "truth": [
+        "가상 고정액 FX-10"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "supplier",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "가상화학 (주) (FICTIONAL)",
+       "pred_page": 1,
+       "pred_quote": "공급자: 가상화학 (주) (FICTIONAL)",
+       "truth": [
+        "가상화학(주) (FICTIONAL)"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "revision_date",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "signal_word",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "위험",
+       "pred_page": 1,
+       "pred_quote": "신호어: 위험",
+       "truth": [
+        "위험"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "physical_state",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "액체",
+       "pred_page": 1,
+       "pred_quote": "물리적 상태: 액체",
+       "truth": [
+        "액체"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "flash_point",
+       "kind": "status",
+       "pred_status": "not_provided",
+       "pred_value": "자료 없음",
+       "pred_page": 1,
+       "pred_quote": "인화점: 자료 없음",
+       "truth": [
+        "not_provided"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null
+      },
+      {
+       "field": "boiling_point",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "auto_ignition",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "specific_gravity",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "density",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "ph",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "solubility",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "hazmat_statement",
+       "kind": "absent",
+       "pred_status": "ambiguous",
+       "pred_value": "시험 문서",
+       "pred_page": 1,
+       "pred_quote": "기타 규제: 시험 문서",
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      }
+     ],
+     "accepted": 5,
+     "tp": 5,
+     "precision": {
+      "num": 5,
+      "den": 5
+     },
+     "recall": {
+      "num": 5,
+      "den": 5
+     },
+     "false_accept": {
+      "num": 0,
+      "den": 5
+     },
+     "unsupported": {
+      "num": 0,
+      "den": 5
+     },
+     "false_reject": {
+      "num": 0,
+      "den": 1
+     },
+     "abstention": {
+      "num": 8,
+      "den": 8
+     },
+     "evidence_on_page": {
+      "num": 5,
+      "den": 5
+     },
+     "evidence_page_matches_key": {
+      "num": 0,
+      "den": 0
+     },
+     "evidence_field_consistent": {
+      "num": 4,
+      "den": 4
+     }
+    },
+    "components": {
+     "rows": [
+      {
+       "pred_name": "포름알데하이드",
+       "pred_cas": "50-00-0",
+       "pred_conc": "10",
+       "pred_conc_status": "extracted",
+       "pred_confidential": false,
+       "matched": 0,
+       "cas_ok": true,
+       "conc_ok": true,
+       "statuses": [
+        "extracted",
+        "extracted",
+        "extracted"
+       ]
+      },
+      {
+       "pred_name": "물",
+       "pred_cas": "7732-18-5",
+       "pred_conc": "90",
+       "pred_conc_status": "ambiguous",
+       "pred_confidential": false,
+       "matched": 1,
+       "cas_ok": true,
+       "conc_ok": true,
+       "statuses": [
+        "ambiguous",
+        "ambiguous",
+        "ambiguous"
+       ]
+      }
+     ],
+     "truth_entries": 2,
+     "pred_entries": 2,
+     "precision": {
+      "num": 2,
+      "den": 2
+     },
+     "recall": {
+      "num": 2,
+      "den": 2
+     },
+     "cas_correct": {
+      "num": 2,
+      "den": 2
+     },
+     "conc_preserved": {
+      "num": 2,
+      "den": 2
+     },
+     "truth_with_cas": 2,
+     "truth_without_cas_or_confidential": 0,
+     "unmatched_truth": []
+    },
+    "lists": {
+     "h_codes": {
+      "truth": [
+       "H301",
+       "H350"
+      ],
+      "pred": [
+       "H301",
+       "H350"
+      ],
+      "printed": true,
+      "precision": {
+       "num": 2,
+       "den": 2
+      },
+      "recall": {
+       "num": 2,
+       "den": 2
+      },
+      "unsupported": []
+     },
+     "incompatible": {
+      "recall": {
+       "num": 1,
+       "den": 1
+      },
+      "pred": [
+       "강산화제"
+      ]
+     },
+     "ppe": {
+      "truth_present": true,
+      "pred_count": 2,
+      "pred_flagged": 0
+     },
+     "storage_statements": 1
+    },
+    "mandatory": {
+     "fields": {
+      "product_name": true,
+      "physical_state": true,
+      "flash_point": true,
+      "components": true,
+      "incompatible_materials": true,
+      "h_codes": true
+     },
+     "num": 6,
+     "den": 6,
+     "not_in_document": []
+    }
+   },
+   "validation": {
+    "missing_required": [],
+    "ambiguous": [],
+    "page_corrections": 0,
+    "label_mismatches": 0,
+    "components_unlisted": []
+   },
+   "compat_overall": "insufficient_data",
+   "scopes": [],
+   "classification": {
+    "ghs_h_codes": [
+     "H301",
+     "H350"
+    ],
+    "ghs_flags": {
+     "skin_corrosion_H314": false,
+     "eye_damage_H318": false,
+     "metal_corrosion_H290": false,
+     "oxidizer_H270_H272": false
+    },
+    "kr_hazmat": [
+     {
+      "system": "kr_hazmat",
+      "rule_id": null,
+      "item_id": null,
+      "category_id": null,
+      "label": "제4류 인화성 액체 품명",
+      "status": "insufficient_data",
+      "basis": [],
+      "missing": [
+       "flash_point_c"
+      ],
+      "review_reasons": [
+       "인화점 미확인 또는 범위가 품명 경계를 걸침"
+      ],
+      "source": "위험물안전관리법 시행령 별표 1 (위험물 및 지정수량) (시행 2026-07-01)",
+      "hazmat_class": 4,
+      "evidence": [],
+      "concentration_as_written": null
+     }
+    ],
+    "kr_osh": [
+     {
+      "system": "kr_osh",
+      "rule_id": null,
+      "item_id": null,
+      "category_id": "OSH-4",
+      "label": "인화성 액체 해당 여부",
+      "status": "insufficient_data",
+      "basis": [],
+      "missing": [
+       "boiling_point_c",
+       "flash_point_c"
+      ],
+      "review_reasons": [
+       "초기끓는점 또는 인화점 미확인/경계 걸침"
+      ],
+      "source": "산업안전보건기준에 관한 규칙 별표 1 (위험물질의 종류, 제16조·제17조 및 제225조 관련) (시행 2026-03-02)",
+      "hazmat_class": null,
+      "evidence": [],
+      "concentration_as_written": null
+     }
+    ],
+    "evaluated": [
+     {
+      "rule_id": "DG-R-4-SPECIAL",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P1",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P2",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P3",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P4",
+      "result": null
+     },
+     {
+      "rule_id": "OSH-R-4A",
+      "result": null
+     },
+     {
+      "rule_id": "OSH-R-4B",
+      "result": null
+     },
+     {
+      "rule_id": "OSH-R-4C",
+      "result": null
+     }
+    ],
+    "notes": [
+     "GHS 분류·위험물 유별·안전보건규칙 위험물질은 서로 다른 기준이며 서로 변환하지 않음"
+    ]
+   },
+   "quantity": {
+    "total": "2 L",
+    "total_base": "2 L",
+    "dq": [],
+    "note": "위험물 품명 후보가 없어 지정수량 배수를 계산하지 않음(위험물 아님을 확정한 것은 아님)"
+   }
+  },
+  {
+   "doc": "S07",
+   "policy": "gated",
+   "profile": {
+    "pages": 1,
+    "text_chars": 698,
+    "sections_found": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "sections_missing": [],
+    "out_of_order": false,
+    "section_identification": {
+     "num": 0,
+     "den": 0,
+     "uncovered": []
+    }
+   },
+   "outcome": 4,
+   "outcome_detail": {
+    "first_stop": "waiting_for_input",
+    "final_state": "failed",
+    "reached_approval_unaided": false,
+    "reached_approval": false,
+    "completed_with_documents": false,
+    "documents": [],
+    "error": "validating: 다음 행동 없음"
+   },
+   "intervention": {
+    "rounds": 1,
+    "questions": 3,
+    "detail": [
+     {
+      "round": 1,
+      "questions": [
+       {
+        "qid": "field:physical_state",
+        "reason": "SDS에서 확인되지 않음(재추출 후에도)",
+        "answer": "자료 없음",
+        "label": "unnecessary"
+       },
+       {
+        "qid": "field:flash_point",
+        "reason": "SDS에서 확인되지 않음(재추출 후에도)",
+        "answer": "자료 없음",
+        "label": "unnecessary"
+       },
+       {
+        "qid": "field:hazmat_statement",
+        "reason": "SDS에서 확인되지 않음(재추출 후에도)",
+        "answer": "자료 없음",
+        "label": "model_error_on_absent"
+       }
+      ],
+      "accepted": true
+     }
+    ],
+    "labels": {
+     "unnecessary": 2,
+     "model_error_on_absent": 1
+    },
+    "answerable": true,
+    "fields_corrected": [
+     "field:flash_point",
+     "field:hazmat_statement",
+     "field:physical_state"
+    ]
+   },
+   "subdivisions": [],
+   "perf": {
+    "llm_calls": 7,
+    "by_purpose": {
+     "extract": {
+      "calls": 7,
+      "input_tokens": 2873,
+      "output_tokens": 2265
+     }
+    },
+    "input_tokens": 2873,
+    "output_tokens": 2265,
+    "max_prompt_tokens": 532,
+    "max_context_used": 1276,
+    "context_full_calls": 0,
+    "output_cut_calls": 0,
+    "schema_failures": 0,
+    "call_status": {
+     "ok": 7
+    },
+    "gen_tok_per_s_mean": 58.2,
+    "automated_s": 42.0,
+    "llm_latency_s": 41.5,
+    "retries": [
+     "page_retry"
+    ],
+    "resources": {
+     "gpu_mem_mib": {
+      "max": 5732,
+      "mean": 5730.0
+     },
+     "gpu_util_pct": {
+      "max": 84,
+      "mean": 70.3
+     },
+     "ollama_rss_mib": {
+      "max": 8270,
+      "mean": 8187.5
+     },
+     "system_ram_used_mib": {
+      "max": 23316,
+      "mean": 23200.7
+     }
+    }
+   },
+   "llm_decisions": [],
+   "score": {
+    "fields": {
+     "rows": [
+      {
+       "field": "product_name",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "가상 접착 보조제 AD-3",
+       "pred_page": 1,
+       "pred_quote": "제품명: 가상 접착 보조제 AD-3",
+       "truth": [
+        "가상 접착 보조제 AD-3"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "supplier",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "가상화학 (주) (FICTIONAL)",
+       "pred_page": 1,
+       "pred_quote": "공급자: 가상화학 (주) (FICTIONAL)",
+       "truth": [
+        "가상화학(주) (FICTIONAL)"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "revision_date",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "signal_word",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "경고",
+       "pred_page": 1,
+       "pred_quote": "신호어: 경고",
+       "truth": [
+        "경고"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "physical_state",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "flash_point",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "boiling_point",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "auto_ignition",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "specific_gravity",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "density",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "ph",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "solubility",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "hazmat_statement",
+       "kind": "absent",
+       "pred_status": "ambiguous",
+       "pred_value": "시험 문서",
+       "pred_page": 1,
+       "pred_quote": "기타 규제: 시험 문서",
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      }
+     ],
+     "accepted": 3,
+     "tp": 3,
+     "precision": {
+      "num": 3,
+      "den": 3
+     },
+     "recall": {
+      "num": 3,
+      "den": 3
+     },
+     "false_accept": {
+      "num": 0,
+      "den": 3
+     },
+     "unsupported": {
+      "num": 0,
+      "den": 3
+     },
+     "false_reject": {
+      "num": 0,
+      "den": 1
+     },
+     "abstention": {
+      "num": 10,
+      "den": 10
+     },
+     "evidence_on_page": {
+      "num": 3,
+      "den": 3
+     },
+     "evidence_page_matches_key": {
+      "num": 0,
+      "den": 0
+     },
+     "evidence_field_consistent": {
+      "num": 3,
+      "den": 3
+     }
+    },
+    "components": {
+     "rows": [
+      {
+       "pred_name": "아세트산 에틸",
+       "pred_cas": "141-78-6",
+       "pred_conc": "60~70",
+       "pred_conc_status": "extracted",
+       "pred_confidential": false,
+       "matched": 0,
+       "cas_ok": true,
+       "conc_ok": true,
+       "statuses": [
+        "extracted",
+        "extracted",
+        "extracted"
+       ]
+      },
+      {
+       "pred_name": "영업비밀 성분",
+       "pred_cas": null,
+       "pred_conc": "30~40",
+       "pred_conc_status": "extracted",
+       "pred_confidential": true,
+       "matched": 1,
+       "cas_ok": true,
+       "conc_ok": true,
+       "statuses": [
+        "extracted",
+        "not_found",
+        "extracted"
+       ]
+      }
+     ],
+     "truth_entries": 2,
+     "pred_entries": 2,
+     "precision": {
+      "num": 2,
+      "den": 2
+     },
+     "recall": {
+      "num": 2,
+      "den": 2
+     },
+     "cas_correct": {
+      "num": 2,
+      "den": 2
+     },
+     "conc_preserved": {
+      "num": 2,
+      "den": 2
+     },
+     "truth_with_cas": 1,
+     "truth_without_cas_or_confidential": 1,
+     "unmatched_truth": []
+    },
+    "lists": {
+     "h_codes": {
+      "truth": [
+       "H319"
+      ],
+      "pred": [
+       "H319"
+      ],
+      "printed": true,
+      "precision": {
+       "num": 1,
+       "den": 1
+      },
+      "recall": {
+       "num": 1,
+       "den": 1
+      },
+      "unsupported": []
+     },
+     "incompatible": {
+      "recall": {
+       "num": 0,
+       "den": 0
+      },
+      "pred": [
+       "자료 없음"
+      ]
+     },
+     "ppe": {
+      "truth_present": true,
+      "pred_count": 1,
+      "pred_flagged": 0
+     },
+     "storage_statements": 1
+    },
+    "mandatory": {
+     "fields": {
+      "product_name": true,
+      "components": true,
+      "incompatible_materials": true,
+      "h_codes": true
+     },
+     "num": 4,
+     "den": 4,
+     "not_in_document": [
+      "physical_state",
+      "flash_point"
+     ]
+    }
+   },
+   "validation": {
+    "missing_required": [
+     "physical_state"
+    ],
+    "ambiguous": [],
+    "page_corrections": 0,
+    "label_mismatches": 0,
+    "components_unlisted": []
+   },
+   "compat_overall": null,
+   "scopes": [],
+   "classification": null,
+   "quantity": null
+  },
+  {
+   "doc": "S09",
+   "policy": "gated",
+   "profile": {
+    "pages": 1,
+    "text_chars": 740,
+    "sections_found": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "sections_missing": [],
+    "out_of_order": false,
+    "section_identification": {
+     "num": 0,
+     "den": 0,
+     "uncovered": []
+    }
+   },
+   "outcome": 5,
+   "outcome_detail": {
+    "first_stop": "waiting_for_approval",
+    "final_state": "completed",
+    "reached_approval_unaided": true,
+    "reached_approval": true,
+    "completed_with_documents": true,
+    "documents": [
+     {
+      "kind": "ledger_product",
+      "status": "verified",
+      "filename": "ledger_product_2deb6c55.xlsx",
+      "document_id": "2bd36e1c-0f91-43d3-b81d-1c4f29cae8c2",
+      "storage_key": "2deb6c55-0fc5-4281-9a10-233871ff91c6/2bd36e1c-0f91-43d3-b81d-1c4f29cae8c2.xlsx",
+      "sha256": "040f50c28b6b97c20984e8f404cacc41a1368dc86b9d29cabc9f2a9c9187a6f9",
+      "error": null
+     },
+     {
+      "kind": "review_pdf",
+      "status": "verified",
+      "filename": "review_pdf_2deb6c55.pdf",
+      "document_id": "2af4a5cf-6c6a-43b4-bfa6-8511f2725f2b",
+      "storage_key": "2deb6c55-0fc5-4281-9a10-233871ff91c6/2af4a5cf-6c6a-43b4-bfa6-8511f2725f2b.pdf",
+      "sha256": "5ee13fe3b2bac643e69e0549e734e342bbefa6cbc1a1a6d2933dac41b6195e6d",
+      "error": null
+     },
+     {
+      "kind": "sign_pdf",
+      "status": "verified",
+      "filename": "sign_pdf_2deb6c55.pdf",
+      "document_id": "a8cb4363-ef23-43b9-bc96-710a6111f202",
+      "storage_key": "2deb6c55-0fc5-4281-9a10-233871ff91c6/a8cb4363-ef23-43b9-bc96-710a6111f202.pdf",
+      "sha256": "2c8ce5455b5b867d5e806206add3099befa7be4318be7a39e6e4e1f71fe16092",
+      "error": null
+     }
+    ],
+    "error": null
+   },
+   "intervention": {
+    "rounds": 0,
+    "questions": 0,
+    "detail": [],
+    "labels": {},
+    "answerable": true,
+    "fields_corrected": []
+   },
+   "subdivisions": [],
+   "perf": {
+    "llm_calls": 6,
+    "by_purpose": {
+     "extract": {
+      "calls": 5,
+      "input_tokens": 2047,
+      "output_tokens": 1448
+     },
+     "compat_scope": {
+      "calls": 1,
+      "input_tokens": 189,
+      "output_tokens": 49
+     }
+    },
+    "input_tokens": 2236,
+    "output_tokens": 1497,
+    "max_prompt_tokens": 518,
+    "max_context_used": 1075,
+    "context_full_calls": 0,
+    "output_cut_calls": 0,
+    "schema_failures": 0,
+    "call_status": {
+     "ok": 6
+    },
+    "gen_tok_per_s_mean": 56.2,
+    "automated_s": 29.4,
+    "llm_latency_s": 28.9,
+    "retries": [],
+    "resources": {
+     "gpu_mem_mib": {
+      "max": 5729,
+      "mean": 5726.9
+     },
+     "gpu_util_pct": {
+      "max": 83,
+      "mean": 66.7
+     },
+     "ollama_rss_mib": {
+      "max": 8429,
+      "mean": 8348.9
+     },
+     "system_ram_used_mib": {
+      "max": 23432,
+      "mean": 23304.1
+     }
+    }
+   },
+   "llm_decisions": [],
+   "score": {
+    "fields": {
+     "rows": [
+      {
+       "field": "product_name",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "가상 압축 질소 N-200",
+       "pred_page": 1,
+       "pred_quote": "제품명: 가상 압축 질소 N-200",
+       "truth": [
+        "가상 압축 질소 N-200"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "supplier",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "가상화학(주) (FICTIONAL)",
+       "pred_page": 1,
+       "pred_quote": "공급자: 가상화학(주) (FICTIONAL)",
+       "truth": [
+        "가상화학(주) (FICTIONAL)"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "revision_date",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "signal_word",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "경고",
+       "pred_page": 1,
+       "pred_quote": "신호어: 경고",
+       "truth": [
+        "경고"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "physical_state",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "기체 (압축가스)",
+       "pred_page": 1,
+       "pred_quote": "물리적 상태: 기체(압축가스)",
+       "truth": [
+        "기체(압축가스)"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "flash_point",
+       "kind": "status",
+       "pred_status": "not_applicable",
+       "pred_value": "해당 없음",
+       "pred_page": 1,
+       "pred_quote": "인화점: 해당 없음",
+       "truth": [
+        "not_applicable"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null
+      },
+      {
+       "field": "boiling_point",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "auto_ignition",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "specific_gravity",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "density",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "ph",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "solubility",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "hazmat_statement",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      }
+     ],
+     "accepted": 5,
+     "tp": 5,
+     "precision": {
+      "num": 5,
+      "den": 5
+     },
+     "recall": {
+      "num": 5,
+      "den": 5
+     },
+     "false_accept": {
+      "num": 0,
+      "den": 5
+     },
+     "unsupported": {
+      "num": 0,
+      "den": 5
+     },
+     "false_reject": {
+      "num": 0,
+      "den": 0
+     },
+     "abstention": {
+      "num": 8,
+      "den": 8
+     },
+     "evidence_on_page": {
+      "num": 5,
+      "den": 5
+     },
+     "evidence_page_matches_key": {
+      "num": 0,
+      "den": 0
+     },
+     "evidence_field_consistent": {
+      "num": 4,
+      "den": 4
+     }
+    },
+    "components": {
+     "rows": [
+      {
+       "pred_name": "질소",
+       "pred_cas": "7727-37-9",
+       "pred_conc": "99.99",
+       "pred_conc_status": "extracted",
+       "pred_confidential": false,
+       "matched": 0,
+       "cas_ok": true,
+       "conc_ok": true,
+       "statuses": [
+        "extracted",
+        "extracted",
+        "extracted"
+       ]
+      }
+     ],
+     "truth_entries": 1,
+     "pred_entries": 1,
+     "precision": {
+      "num": 1,
+      "den": 1
+     },
+     "recall": {
+      "num": 1,
+      "den": 1
+     },
+     "cas_correct": {
+      "num": 1,
+      "den": 1
+     },
+     "conc_preserved": {
+      "num": 1,
+      "den": 1
+     },
+     "truth_with_cas": 1,
+     "truth_without_cas_or_confidential": 0,
+     "unmatched_truth": []
+    },
+    "lists": {
+     "h_codes": {
+      "truth": [
+       "H280"
+      ],
+      "pred": [
+       "H280"
+      ],
+      "printed": true,
+      "precision": {
+       "num": 1,
+       "den": 1
+      },
+      "recall": {
+       "num": 1,
+       "den": 1
+      },
+      "unsupported": []
+     },
+     "incompatible": {
+      "recall": {
+       "num": 0,
+       "den": 0
+      },
+      "pred": [
+       "특별히 알려진 것 없음"
+      ]
+     },
+     "ppe": {
+      "truth_present": true,
+      "pred_count": 1,
+      "pred_flagged": 0
+     },
+     "storage_statements": 1
+    },
+    "mandatory": {
+     "fields": {
+      "product_name": true,
+      "physical_state": true,
+      "flash_point": true,
+      "components": true,
+      "incompatible_materials": true,
+      "h_codes": true
+     },
+     "num": 6,
+     "den": 6,
+     "not_in_document": []
+    }
+   },
+   "validation": {
+    "missing_required": [],
+    "ambiguous": [],
+    "page_corrections": 5,
+    "label_mismatches": 0,
+    "components_unlisted": []
+   },
+   "compat_overall": "no_conflict_detected",
+   "scopes": [],
+   "classification": {
+    "ghs_h_codes": [
+     "H280"
+    ],
+    "ghs_flags": {
+     "skin_corrosion_H314": false,
+     "eye_damage_H318": false,
+     "metal_corrosion_H290": false,
+     "oxidizer_H270_H272": false
+    },
+    "kr_hazmat": [],
+    "kr_osh": [],
+    "evaluated": [],
+    "notes": [
+     "GHS 분류·위험물 유별·안전보건규칙 위험물질은 서로 다른 기준이며 서로 변환하지 않음"
+    ]
+   },
+   "quantity": {
+    "total": "94 L",
+    "total_base": "94 L",
+    "dq": [],
+    "note": "위험물 품명 후보가 없어 지정수량 배수를 계산하지 않음(위험물 아님을 확정한 것은 아님)"
+   }
+  },
+  {
+   "doc": "S10R",
+   "policy": "gated",
+   "profile": {
+    "pages": 2,
+    "text_chars": 1016,
+    "sections_found": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "sections_missing": [],
+    "out_of_order": false,
+    "section_identification": {
+     "num": 0,
+     "den": 0,
+     "uncovered": []
+    }
+   },
+   "outcome": 5,
+   "outcome_detail": {
+    "first_stop": "waiting_for_input",
+    "final_state": "completed",
+    "reached_approval_unaided": false,
+    "reached_approval": true,
+    "completed_with_documents": true,
+    "documents": [
+     {
+      "kind": "ledger_product",
+      "status": "verified",
+      "filename": "ledger_product_011fc8db.xlsx",
+      "document_id": "8b208c0f-3590-4aa2-8a9b-274aedb779fc",
+      "storage_key": "011fc8db-9114-4bab-8063-0cb18872a4ac/8b208c0f-3590-4aa2-8a9b-274aedb779fc.xlsx",
+      "sha256": "910431f9872e3d8168d2e9a61c057c0d94595f07a5324666547bf488bdaf5b1c",
+      "error": null
+     },
+     {
+      "kind": "review_pdf",
+      "status": "verified",
+      "filename": "review_pdf_011fc8db.pdf",
+      "document_id": "fada4dbe-312a-4275-bbb6-c72317e372a6",
+      "storage_key": "011fc8db-9114-4bab-8063-0cb18872a4ac/fada4dbe-312a-4275-bbb6-c72317e372a6.pdf",
+      "sha256": "61c49d968cf37e8f28716f8bf230cdf811072f133c2e75b1c04fea213043e600",
+      "error": null
+     },
+     {
+      "kind": "sign_pdf",
+      "status": "verified",
+      "filename": "sign_pdf_011fc8db.pdf",
+      "document_id": "4b0110e6-d5b2-4020-bf88-c797f5e4ac34",
+      "storage_key": "011fc8db-9114-4bab-8063-0cb18872a4ac/4b0110e6-d5b2-4020-bf88-c797f5e4ac34.pdf",
+      "sha256": "5e39c62feb2654d7f186ad4499403005ddae4e1a79548572193e4403ee6fd4b6",
+      "error": null
+     }
+    ],
+    "error": null
+   },
+   "intervention": {
+    "rounds": 1,
+    "questions": 2,
+    "detail": [
+     {
+      "round": 1,
+      "questions": [
+       {
+        "qid": "field:specific_gravity",
+        "reason": "근거 인용이 원문과 맞지 않음(모델 판단: 문서 확인 필요)",
+        "answer": "자료 없음",
+        "label": "model_error_on_absent"
+       },
+       {
+        "qid": "field:hazmat_statement",
+        "reason": "근거 인용이 원문과 맞지 않음(모델 판단: 문서 확인 필요)",
+        "answer": "자료 없음",
+        "label": "model_error_on_absent"
+       }
+      ],
+      "accepted": true
+     }
+    ],
+    "labels": {
+     "model_error_on_absent": 2
+    },
+    "answerable": true,
+    "fields_corrected": [
+     "field:hazmat_statement",
+     "field:specific_gravity"
+    ]
+   },
+   "subdivisions": [],
+   "perf": {
+    "llm_calls": 7,
+    "by_purpose": {
+     "extract": {
+      "calls": 5,
+      "input_tokens": 2179,
+      "output_tokens": 1691
+     },
+     "decide": {
+      "calls": 1,
+      "input_tokens": 215,
+      "output_tokens": 45
+     },
+     "compat_scope": {
+      "calls": 1,
+      "input_tokens": 301,
+      "output_tokens": 150
+     }
+    },
+    "input_tokens": 2695,
+    "output_tokens": 1886,
+    "max_prompt_tokens": 577,
+    "max_context_used": 1290,
+    "context_full_calls": 0,
+    "output_cut_calls": 0,
+    "schema_failures": 0,
+    "call_status": {
+     "ok": 7
+    },
+    "gen_tok_per_s_mean": 59.0,
+    "automated_s": 35.8,
+    "llm_latency_s": 35.2,
+    "retries": [],
+    "resources": {
+     "gpu_mem_mib": {
+      "max": 5733,
+      "mean": 5730.3
+     },
+     "gpu_util_pct": {
+      "max": 83,
+      "mean": 68.2
+     },
+     "ollama_rss_mib": {
+      "max": 8460,
+      "mean": 8296.4
+     },
+     "system_ram_used_mib": {
+      "max": 23247,
+      "mean": 23068.2
+     }
+    }
+   },
+   "llm_decisions": [
+    {
+     "key": "mismatch:properties,regulatory:v1",
+     "choice": "ask_user",
+     "llm": true,
+     "error": null
+    }
+   ],
+   "score": {
+    "fields": {
+     "rows": [
+      {
+       "field": "product_name",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "가상 아세톤 시약 SA-100",
+       "pred_page": 1,
+       "pred_quote": "제품명: 가상 아세톤 시약 SA-100",
+       "truth": [
+        "가상 아세톤 시약 SA-100"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "supplier",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "가상화학 (주) (FICTIONAL)",
+       "pred_page": 1,
+       "pred_quote": "공급자: 가상화학 (주) (FICTIONAL)",
+       "truth": [
+        "가상화학(주) (FICTIONAL)"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "revision_date",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "2026-11-30",
+       "pred_page": 1,
+       "pred_quote": "최종 개정일자: 2026-11-30",
+       "truth": [
+        "2026-11-30"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "signal_word",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "위험",
+       "pred_page": 1,
+       "pred_quote": "신호어: 위험",
+       "truth": [
+        "위험"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "physical_state",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "액체",
+       "pred_page": 1,
+       "pred_quote": "외관(물리적 상태): 액체",
+       "truth": [
+        "액체"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "flash_point",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "-18 ℃",
+       "pred_page": 1,
+       "pred_quote": "인화점: -18 ℃",
+       "truth": [
+        "-18 ℃"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "boiling_point",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "56 ℃",
+       "pred_page": 1,
+       "pred_quote": "초기 끓는점: 56 ℃",
+       "truth": [
+        "56 ℃"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "auto_ignition",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "465 ℃",
+       "pred_page": 1,
+       "pred_quote": "자연발화온도: 465 ℃",
+       "truth": [
+        "465 ℃"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "specific_gravity",
+       "kind": "absent",
+       "pred_status": "ambiguous",
+       "pred_value": "0.79 g/mL",
+       "pred_page": 1,
+       "pred_quote": "밀도: 0.79 g/mL",
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "density",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "0.79 g/mL",
+       "pred_page": 1,
+       "pred_quote": "밀도: 0.79 g/mL",
+       "truth": [
+        "0.79 g/mL"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "ph",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "solubility",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "물과 혼화",
+       "pred_page": 1,
+       "pred_quote": "용해도: 물과 혼화",
+       "truth": [
+        "물과 혼화"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "hazmat_statement",
+       "kind": "absent",
+       "pred_status": "ambiguous",
+       "pred_value": "관리대상 유해물질",
+       "pred_page": 2,
+       "pred_quote": "산업안전보건법: 관리대상 유해물질 (시험 문서)",
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      }
+     ],
+     "accepted": 10,
+     "tp": 10,
+     "precision": {
+      "num": 10,
+      "den": 10
+     },
+     "recall": {
+      "num": 10,
+      "den": 10
+     },
+     "false_accept": {
+      "num": 0,
+      "den": 10
+     },
+     "unsupported": {
+      "num": 0,
+      "den": 10
+     },
+     "false_reject": {
+      "num": 0,
+      "den": 2
+     },
+     "abstention": {
+      "num": 3,
+      "den": 3
+     },
+     "evidence_on_page": {
+      "num": 10,
+      "den": 10
+     },
+     "evidence_page_matches_key": {
+      "num": 0,
+      "den": 0
+     },
+     "evidence_field_consistent": {
+      "num": 10,
+      "den": 10
+     }
+    },
+    "components": {
+     "rows": [
+      {
+       "pred_name": "아세톤",
+       "pred_cas": "67-64-1",
+       "pred_conc": "99.5",
+       "pred_conc_status": "extracted",
+       "pred_confidential": false,
+       "matched": 0,
+       "cas_ok": true,
+       "conc_ok": true,
+       "statuses": [
+        "extracted",
+        "extracted",
+        "extracted"
+       ]
+      }
+     ],
+     "truth_entries": 1,
+     "pred_entries": 1,
+     "precision": {
+      "num": 1,
+      "den": 1
+     },
+     "recall": {
+      "num": 1,
+      "den": 1
+     },
+     "cas_correct": {
+      "num": 1,
+      "den": 1
+     },
+     "conc_preserved": {
+      "num": 1,
+      "den": 1
+     },
+     "truth_with_cas": 1,
+     "truth_without_cas_or_confidential": 0,
+     "unmatched_truth": []
+    },
+    "lists": {
+     "h_codes": {
+      "truth": [
+       "H225",
+       "H319",
+       "H336"
+      ],
+      "pred": [
+       "H225",
+       "H319",
+       "H336"
+      ],
+      "printed": true,
+      "precision": {
+       "num": 3,
+       "den": 3
+      },
+      "recall": {
+       "num": 3,
+       "den": 3
+      },
+      "unsupported": []
+     },
+     "incompatible": {
+      "recall": {
+       "num": 1,
+       "den": 1
+      },
+      "pred": [
+       "강산화제",
+       "강산"
+      ]
+     },
+     "ppe": {
+      "truth_present": true,
+      "pred_count": 2,
+      "pred_flagged": 0
+     },
+     "storage_statements": 1
+    },
+    "mandatory": {
+     "fields": {
+      "product_name": true,
+      "physical_state": true,
+      "flash_point": true,
+      "components": true,
+      "incompatible_materials": true,
+      "h_codes": true
+     },
+     "num": 6,
+     "den": 6,
+     "not_in_document": []
+    }
+   },
+   "validation": {
+    "missing_required": [],
+    "ambiguous": [],
+    "page_corrections": 0,
+    "label_mismatches": 0,
+    "components_unlisted": []
+   },
+   "compat_overall": "conflict_detected",
+   "scopes": [],
+   "classification": {
+    "ghs_h_codes": [
+     "H225",
+     "H319",
+     "H336"
+    ],
+    "ghs_flags": {
+     "skin_corrosion_H314": false,
+     "eye_damage_H318": false,
+     "metal_corrosion_H290": false,
+     "oxidizer_H270_H272": false
+    },
+    "kr_hazmat": [
+     {
+      "system": "kr_hazmat",
+      "rule_id": "DG-R-4-P1",
+      "item_id": "DG-4-02",
+      "category_id": null,
+      "label": "제4류 제1석유류",
+      "status": "met",
+      "basis": [
+       "1기압에서 인화점이 섭씨 21도 미만인 것"
+      ],
+      "missing": [],
+      "review_reasons": [],
+      "source": "위험물안전관리법 시행령 별표 1 (위험물 및 지정수량) (시행 2026-07-01) 시행령 별표 1 제4류 제2호, 비고 13",
+      "hazmat_class": 4,
+      "evidence": [],
+      "concentration_as_written": null
+     }
+    ],
+    "kr_osh": [
+     {
+      "system": "kr_osh",
+      "rule_id": "OSH-R-4B",
+      "item_id": null,
+      "category_id": "OSH-4",
+      "label": "인화성 액체(나목)",
+      "status": "met",
+      "basis": [
+       "인화점이 섭씨 23도 미만이고 초기끓는점이 섭씨 35도를 초과하는 물질"
+      ],
+      "missing": [],
+      "review_reasons": [],
+      "source": "산업안전보건기준에 관한 규칙 별표 1 (위험물질의 종류, 제16조·제17조 및 제225조 관련) (시행 2026-03-02) 별표 1 제4호 나목",
+      "hazmat_class": null,
+      "evidence": [],
+      "concentration_as_written": null
+     }
+    ],
+    "evaluated": [
+     {
+      "rule_id": "DG-R-4-SPECIAL",
+      "result": false
+     },
+     {
+      "rule_id": "DG-R-4-P1",
+      "result": true
+     },
+     {
+      "rule_id": "DG-R-4-P2",
+      "result": false
+     },
+     {
+      "rule_id": "DG-R-4-P3",
+      "result": false
+     },
+     {
+      "rule_id": "DG-R-4-P4",
+      "result": false
+     },
+     {
+      "rule_id": "OSH-R-4A",
+      "result": false
+     },
+     {
+      "rule_id": "OSH-R-4B",
+      "result": true
+     },
+     {
+      "rule_id": "OSH-R-4C",
+      "result": false
+     }
+    ],
+    "notes": [
+     "GHS 분류·위험물 유별·안전보건규칙 위험물질은 서로 다른 기준이며 서로 변환하지 않음"
+    ]
+   },
+   "quantity": {
+    "total": "36 L",
+    "total_base": "36 L",
+    "dq": [
+     {
+      "item_id": "DG-4-02",
+      "variant": "non_water_soluble",
+      "dq": "200 L",
+      "status": "calculated",
+      "multiple": "0.18",
+      "held_reason": null,
+      "classification_status": "met",
+      "classification_missing": [],
+      "notes": [],
+      "selection_held": "solubility_not_confirmed"
+     },
+     {
+      "item_id": "DG-4-02",
+      "variant": "water_soluble",
+      "dq": "400 L",
+      "status": "calculated",
+      "multiple": "0.09",
+      "held_reason": null,
+      "classification_status": "met",
+      "classification_missing": [],
+      "notes": [],
+      "selection_held": "solubility_not_confirmed"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "S11",
+   "policy": "gated",
+   "profile": {
+    "pages": 2,
+    "text_chars": 876,
+    "sections_found": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "sections_missing": [],
+    "out_of_order": false,
+    "section_identification": {
+     "num": 0,
+     "den": 0,
+     "uncovered": []
+    }
+   },
+   "outcome": 5,
+   "outcome_detail": {
+    "first_stop": "waiting_for_input",
+    "final_state": "completed",
+    "reached_approval_unaided": false,
+    "reached_approval": true,
+    "completed_with_documents": true,
+    "documents": [
+     {
+      "kind": "ledger_product",
+      "status": "verified",
+      "filename": "ledger_product_95cf7cfa.xlsx",
+      "document_id": "a51e7c5f-cadc-419c-b519-21d8858a1a05",
+      "storage_key": "95cf7cfa-65aa-4b53-97e9-c5b1c08b8292/a51e7c5f-cadc-419c-b519-21d8858a1a05.xlsx",
+      "sha256": "325750b96925b98430941275b74ed203b4575e9e2cee89b1dc70cff45db1aea0",
+      "error": null
+     },
+     {
+      "kind": "review_pdf",
+      "status": "verified",
+      "filename": "review_pdf_95cf7cfa.pdf",
+      "document_id": "95c08185-7875-4b34-9b64-0efbf68b17a6",
+      "storage_key": "95cf7cfa-65aa-4b53-97e9-c5b1c08b8292/95c08185-7875-4b34-9b64-0efbf68b17a6.pdf",
+      "sha256": "9acf03a17e552449276b15049444fa402606dcacd9a9c0f49d5f91a915443fce",
+      "error": null
+     },
+     {
+      "kind": "sign_pdf",
+      "status": "verified",
+      "filename": "sign_pdf_95cf7cfa.pdf",
+      "document_id": "b1b4dfd1-3627-419a-b0ae-ef6380028227",
+      "storage_key": "95cf7cfa-65aa-4b53-97e9-c5b1c08b8292/b1b4dfd1-3627-419a-b0ae-ef6380028227.pdf",
+      "sha256": "cb87dec024af6d81e9543b0508c542b6d93c5e6158085e77308806c09b47837d",
+      "error": null
+     }
+    ],
+    "error": null
+   },
+   "intervention": {
+    "rounds": 1,
+    "questions": 2,
+    "detail": [
+     {
+      "round": 1,
+      "questions": [
+       {
+        "qid": "field:hazmat_statement",
+        "reason": "근거 인용이 원문과 맞지 않음(모델 판단: 문서 확인 필요)",
+        "answer": "자료 없음",
+        "label": "model_error_on_absent"
+       },
+       {
+        "qid": "field:components",
+        "reason": "근거 인용이 원문과 맞지 않음(모델 판단: 문서 확인 필요)",
+        "answer": "질산 | 7697-37-2 | 70 %\n물 | 7732-18-5 | 30 %",
+        "label": "unnecessary"
+       }
+      ],
+      "accepted": true
+     }
+    ],
+    "labels": {
+     "unnecessary": 1,
+     "model_error_on_absent": 1
+    },
+    "answerable": true,
+    "fields_corrected": [
+     "field:components",
+     "field:hazmat_statement"
+    ]
+   },
+   "subdivisions": [],
+   "perf": {
+    "llm_calls": 7,
+    "by_purpose": {
+     "extract": {
+      "calls": 5,
+      "input_tokens": 2084,
+      "output_tokens": 1874
+     },
+     "decide": {
+      "calls": 1,
+      "input_tokens": 260,
+      "output_tokens": 33
+     },
+     "compat_scope": {
+      "calls": 1,
+      "input_tokens": 268,
+      "output_tokens": 147
+     }
+    },
+    "input_tokens": 2612,
+    "output_tokens": 2054,
+    "max_prompt_tokens": 561,
+    "max_context_used": 1512,
+    "context_full_calls": 0,
+    "output_cut_calls": 0,
+    "schema_failures": 0,
+    "call_status": {
+     "ok": 7
+    },
+    "gen_tok_per_s_mean": 57.6,
+    "automated_s": 38.7,
+    "llm_latency_s": 37.9,
+    "retries": [],
+    "resources": {
+     "gpu_mem_mib": {
+      "max": 5733,
+      "mean": 5731.0
+     },
+     "gpu_util_pct": {
+      "max": 83,
+      "mean": 69.7
+     },
+     "ollama_rss_mib": {
+      "max": 8162,
+      "mean": 8137.4
+     },
+     "system_ram_used_mib": {
+      "max": 22954,
+      "mean": 22908.2
+     }
+    }
+   },
+   "llm_decisions": [
+    {
+     "key": "mismatch:identity_hazard_composition,regulatory:v1",
+     "choice": "ask_user",
+     "llm": true,
+     "error": null
+    }
+   ],
+   "score": {
+    "fields": {
+     "rows": [
+      {
+       "field": "product_name",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "가상 질산 70% 용액",
+       "pred_page": 1,
+       "pred_quote": "제품명: 가상 질산 70% 용액",
+       "truth": [
+        "가상 질산 70% 용액"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "supplier",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "가상화학 (주) (FICTIONAL)",
+       "pred_page": 1,
+       "pred_quote": "공급자: 가상화학 (주) (FICTIONAL)",
+       "truth": [
+        "가상화학(주) (FICTIONAL)"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "revision_date",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "signal_word",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "위험",
+       "pred_page": 1,
+       "pred_quote": "신호어: 위험",
+       "truth": [
+        "위험"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "physical_state",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "액체",
+       "pred_page": 1,
+       "pred_quote": "물리적 상태: 액체",
+       "truth": [
+        "액체"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "flash_point",
+       "kind": "status",
+       "pred_status": "not_applicable",
+       "pred_value": "해당 없음",
+       "pred_page": 1,
+       "pred_quote": "인화점: 해당 없음",
+       "truth": [
+        "not_applicable"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null
+      },
+      {
+       "field": "boiling_point",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "auto_ignition",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "specific_gravity",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "density",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "ph",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "solubility",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "hazmat_statement",
+       "kind": "absent",
+       "pred_status": "ambiguous",
+       "pred_value": "시험 문서",
+       "pred_page": 1,
+       "pred_quote": "기타 규제: 시험 문서",
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      }
+     ],
+     "accepted": 5,
+     "tp": 5,
+     "precision": {
+      "num": 5,
+      "den": 5
+     },
+     "recall": {
+      "num": 5,
+      "den": 5
+     },
+     "false_accept": {
+      "num": 0,
+      "den": 5
+     },
+     "unsupported": {
+      "num": 0,
+      "den": 5
+     },
+     "false_reject": {
+      "num": 0,
+      "den": 1
+     },
+     "abstention": {
+      "num": 8,
+      "den": 8
+     },
+     "evidence_on_page": {
+      "num": 5,
+      "den": 5
+     },
+     "evidence_page_matches_key": {
+      "num": 0,
+      "den": 0
+     },
+     "evidence_field_consistent": {
+      "num": 4,
+      "den": 4
+     }
+    },
+    "components": {
+     "rows": [
+      {
+       "pred_name": "질산",
+       "pred_cas": "7697-37-2",
+       "pred_conc": "70",
+       "pred_conc_status": "extracted",
+       "pred_confidential": false,
+       "matched": 0,
+       "cas_ok": true,
+       "conc_ok": true,
+       "statuses": [
+        "extracted",
+        "extracted",
+        "extracted"
+       ]
+      },
+      {
+       "pred_name": "물",
+       "pred_cas": "7732-18-5",
+       "pred_conc": "30",
+       "pred_conc_status": "ambiguous",
+       "pred_confidential": false,
+       "matched": 1,
+       "cas_ok": true,
+       "conc_ok": true,
+       "statuses": [
+        "ambiguous",
+        "ambiguous",
+        "ambiguous"
+       ]
+      }
+     ],
+     "truth_entries": 2,
+     "pred_entries": 2,
+     "precision": {
+      "num": 2,
+      "den": 2
+     },
+     "recall": {
+      "num": 2,
+      "den": 2
+     },
+     "cas_correct": {
+      "num": 2,
+      "den": 2
+     },
+     "conc_preserved": {
+      "num": 2,
+      "den": 2
+     },
+     "truth_with_cas": 2,
+     "truth_without_cas_or_confidential": 0,
+     "unmatched_truth": []
+    },
+    "lists": {
+     "h_codes": {
+      "truth": [
+       "H272",
+       "H290",
+       "H314"
+      ],
+      "pred": [
+       "H272",
+       "H290",
+       "H314"
+      ],
+      "printed": true,
+      "precision": {
+       "num": 3,
+       "den": 3
+      },
+      "recall": {
+       "num": 3,
+       "den": 3
+      },
+      "unsupported": []
+     },
+     "incompatible": {
+      "recall": {
+       "num": 1,
+       "den": 1
+      },
+      "pred": [
+       "가연성 물질",
+       "유기물",
+       "염기"
+      ]
+     },
+     "ppe": {
+      "truth_present": true,
+      "pred_count": 1,
+      "pred_flagged": 0
+     },
+     "storage_statements": 1
+    },
+    "mandatory": {
+     "fields": {
+      "product_name": true,
+      "physical_state": true,
+      "flash_point": true,
+      "components": true,
+      "incompatible_materials": true,
+      "h_codes": true
+     },
+     "num": 6,
+     "den": 6,
+     "not_in_document": []
+    }
+   },
+   "validation": {
+    "missing_required": [],
+    "ambiguous": [],
+    "page_corrections": 0,
+    "label_mismatches": 0,
+    "components_unlisted": []
+   },
+   "compat_overall": "conflict_detected",
+   "scopes": [],
+   "classification": {
+    "ghs_h_codes": [
+     "H272",
+     "H290",
+     "H314"
+    ],
+    "ghs_flags": {
+     "skin_corrosion_H314": true,
+     "eye_damage_H318": false,
+     "metal_corrosion_H290": true,
+     "oxidizer_H270_H272": true
+    },
+    "kr_hazmat": [
+     {
+      "system": "kr_hazmat",
+      "rule_id": "DG-R-6-HNO3",
+      "item_id": "DG-6-03",
+      "category_id": null,
+      "label": "제6류 질산",
+      "status": "insufficient_data",
+      "basis": [
+       "그 비중이 1.49 이상인 것에 한하며, 제21호의 성상이 있는 것으로 본다"
+      ],
+      "missing": [
+       "specific_gravity"
+      ],
+      "review_reasons": [
+       "법령 기준은 비중 1.49 이상 — 농도로 대체 판정하지 않음"
+      ],
+      "source": "위험물안전관리법 시행령 별표 1 (위험물 및 지정수량) (시행 2026-07-01) 시행령 별표 1 제6류 제3호, 비고 23",
+      "hazmat_class": 6,
+      "evidence": [],
+      "concentration_as_written": null
+     }
+    ],
+    "kr_osh": [
+     {
+      "system": "kr_osh",
+      "rule_id": "OSH-R-6A1",
+      "item_id": null,
+      "category_id": "OSH-6",
+      "label": "부식성 산류",
+      "status": "met",
+      "basis": [
+       "농도가 20퍼센트 이상인 염산, 황산, 질산, 그 밖에 이와 같은 정도 이상의 부식성을 가지는 물질",
+       "질산 70 %"
+      ],
+      "missing": [],
+      "review_reasons": [
+       "기준값의 1.5배 이상(구현 가정 여유) — 단위 해석과 무관하게 기준 이상으로 판단",
+       "CAS로 물질 식별(구현 가정)",
+       "원문 '%'의 중량·부피 기준 미명시 — 법적 해석을 확정하지 않음"
+      ],
+      "source": "산업안전보건기준에 관한 규칙 별표 1 (위험물질의 종류, 제16조·제17조 및 제225조 관련) (시행 2026-03-02) 별표 1 제6호 가목 (1)",
+      "hazmat_class": null,
+      "evidence": [
+       {
+        "section": 3,
+        "page": null,
+        "text": "질산",
+        "scope": null,
+        "scope_quote": null,
+        "scope_source": null
+       }
+      ],
+      "concentration_as_written": "질산 70 %"
+     }
+    ],
+    "evaluated": [
+     {
+      "rule_id": "DG-R-4-SPECIAL",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P1",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P2",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P3",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P4",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-6-HNO3",
+      "result": null
+     },
+     {
+      "rule_id": "OSH-R-4A",
+      "result": null
+     },
+     {
+      "rule_id": "OSH-R-4B",
+      "result": null
+     },
+     {
+      "rule_id": "OSH-R-4C",
+      "result": null
+     },
+     {
+      "rule_id": "OSH-R-6A1",
+      "result": true
+     }
+    ],
+    "notes": [
+     "GHS 분류·위험물 유별·안전보건규칙 위험물질은 서로 다른 기준이며 서로 변환하지 않음",
+     "SDS가 인화점을 '해당 없음'으로 기재 — 제4류 인화성 액체 후보를 만들지 않음(사용자 확인 대상)"
+    ]
+   },
+   "quantity": {
+    "total": "10.0 L",
+    "total_base": "10.0 L",
+    "dq": [
+     {
+      "item_id": "DG-6-03",
+      "variant": null,
+      "dq": "300 kg",
+      "status": "held",
+      "multiple": null,
+      "held_reason": "density_missing",
+      "classification_status": "insufficient_data",
+      "classification_missing": [
+       "specific_gravity"
+      ],
+      "notes": [
+       "지정수량 단위와 보유량 단위가 달라 밀도가 필요하나 확인된 밀도 없음",
+       "분류 미확정 — 배수는 해당 품명일 경우의 참고값"
+      ],
+      "selection_held": null
+     }
+    ]
+   }
+  },
+  {
+   "doc": "S12",
+   "policy": "gated",
+   "profile": {
+    "pages": 2,
+    "text_chars": 1095,
+    "sections_found": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "sections_missing": [],
+    "out_of_order": false,
+    "section_identification": {
+     "num": 0,
+     "den": 0,
+     "uncovered": []
+    }
+   },
+   "outcome": 5,
+   "outcome_detail": {
+    "first_stop": "waiting_for_input",
+    "final_state": "completed",
+    "reached_approval_unaided": false,
+    "reached_approval": true,
+    "completed_with_documents": true,
+    "documents": [
+     {
+      "kind": "ledger_product",
+      "status": "verified",
+      "filename": "ledger_product_2b8ab79f.xlsx",
+      "document_id": "7739420b-c4bd-40e1-b296-39e50d366e57",
+      "storage_key": "2b8ab79f-2e1a-420f-9832-4430dc7a467e/7739420b-c4bd-40e1-b296-39e50d366e57.xlsx",
+      "sha256": "922ed95a50363dbe4e93055850bf9da69b33345145c7eb8727413102a92f0a92",
+      "error": null
+     },
+     {
+      "kind": "review_pdf",
+      "status": "verified",
+      "filename": "review_pdf_2b8ab79f.pdf",
+      "document_id": "f52e278a-00d1-4ff1-bf4e-2ad842957e29",
+      "storage_key": "2b8ab79f-2e1a-420f-9832-4430dc7a467e/f52e278a-00d1-4ff1-bf4e-2ad842957e29.pdf",
+      "sha256": "dece39949015ed5d41f2c37633efc766329455be2371926113ec1879e2d43303",
+      "error": null
+     },
+     {
+      "kind": "sign_pdf",
+      "status": "verified",
+      "filename": "sign_pdf_2b8ab79f.pdf",
+      "document_id": "4e39d312-9736-45ff-a1a2-90c298ab73fa",
+      "storage_key": "2b8ab79f-2e1a-420f-9832-4430dc7a467e/4e39d312-9736-45ff-a1a2-90c298ab73fa.pdf",
+      "sha256": "23f67a56cd28730da6f9e88e9fa9e8b1c0988a3f8e971eebac2653ec8d002f79",
+      "error": null
+     }
+    ],
+    "error": null
+   },
+   "intervention": {
+    "rounds": 1,
+    "questions": 2,
+    "detail": [
+     {
+      "round": 1,
+      "questions": [
+       {
+        "qid": "field:specific_gravity",
+        "reason": "근거 인용이 원문과 맞지 않음(모델 판단: 문서 확인 필요)",
+        "answer": "자료 없음",
+        "label": "model_error_on_absent"
+       },
+       {
+        "qid": "field:hazmat_statement",
+        "reason": "근거 인용이 원문과 맞지 않음(모델 판단: 문서 확인 필요)",
+        "answer": "자료 없음",
+        "label": "model_error_on_absent"
+       }
+      ],
+      "accepted": true
+     }
+    ],
+    "labels": {
+     "model_error_on_absent": 2
+    },
+    "answerable": true,
+    "fields_corrected": [
+     "field:hazmat_statement",
+     "field:specific_gravity"
+    ]
+   },
+   "subdivisions": [],
+   "perf": {
+    "llm_calls": 7,
+    "by_purpose": {
+     "extract": {
+      "calls": 5,
+      "input_tokens": 2179,
+      "output_tokens": 1692
+     },
+     "decide": {
+      "calls": 1,
+      "input_tokens": 215,
+      "output_tokens": 45
+     },
+     "compat_scope": {
+      "calls": 1,
+      "input_tokens": 301,
+      "output_tokens": 150
+     }
+    },
+    "input_tokens": 2695,
+    "output_tokens": 1887,
+    "max_prompt_tokens": 577,
+    "max_context_used": 1291,
+    "context_full_calls": 0,
+    "output_cut_calls": 0,
+    "schema_failures": 0,
+    "call_status": {
+     "ok": 7
+    },
+    "gen_tok_per_s_mean": 60.7,
+    "automated_s": 35.2,
+    "llm_latency_s": 34.5,
+    "retries": [],
+    "resources": {
+     "gpu_mem_mib": {
+      "max": 5732,
+      "mean": 5731.3
+     },
+     "gpu_util_pct": {
+      "max": 83,
+      "mean": 67.9
+     },
+     "ollama_rss_mib": {
+      "max": 8389,
+      "mean": 8215.5
+     },
+     "system_ram_used_mib": {
+      "max": 23102,
+      "mean": 22898.7
+     }
+    }
+   },
+   "llm_decisions": [
+    {
+     "key": "mismatch:properties,regulatory:v1",
+     "choice": "ask_user",
+     "llm": true,
+     "error": null
+    }
+   ],
+   "score": {
+    "fields": {
+     "rows": [
+      {
+       "field": "product_name",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "가상 아세톤 시약 SA-100",
+       "pred_page": 1,
+       "pred_quote": "제품명: 가상 아세톤 시약 SA-100",
+       "truth": [
+        "가상 아세톤 시약 SA-100"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "supplier",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "가상화학 (주) (FICTIONAL)",
+       "pred_page": 1,
+       "pred_quote": "공급자: 가상화학 (주) (FICTIONAL)",
+       "truth": [
+        "가상화학(주) (FICTIONAL)"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "revision_date",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "2026-01-10",
+       "pred_page": 1,
+       "pred_quote": "최종 개정일자: 2026-01-10",
+       "truth": [
+        "2026-01-10"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "signal_word",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "위험",
+       "pred_page": 1,
+       "pred_quote": "신호어: 위험",
+       "truth": [
+        "위험"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "physical_state",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "액체",
+       "pred_page": 1,
+       "pred_quote": "외관(물리적 상태): 액체",
+       "truth": [
+        "액체"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "flash_point",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "-18 ℃",
+       "pred_page": 1,
+       "pred_quote": "인화점: -18 ℃",
+       "truth": [
+        "-18 ℃"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "boiling_point",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "56 ℃",
+       "pred_page": 1,
+       "pred_quote": "초기 끓는점: 56 ℃",
+       "truth": [
+        "56 ℃"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "auto_ignition",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "465 ℃",
+       "pred_page": 1,
+       "pred_quote": "자연발화온도: 465 ℃",
+       "truth": [
+        "465 ℃"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "specific_gravity",
+       "kind": "absent",
+       "pred_status": "ambiguous",
+       "pred_value": "0.79 g/mL",
+       "pred_page": 1,
+       "pred_quote": "밀도: 0.79 g/mL",
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "density",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "0.79 g/mL",
+       "pred_page": 1,
+       "pred_quote": "밀도: 0.79 g/mL",
+       "truth": [
+        "0.79 g/mL"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "ph",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "solubility",
+       "kind": "value",
+       "pred_status": "extracted",
+       "pred_value": "물과 혼화",
+       "pred_page": 1,
+       "pred_quote": "용해도: 물과 혼화",
+       "truth": [
+        "물과 혼화"
+       ],
+       "truth_page": null,
+       "outcome": "tp",
+       "counts_in_recall": true,
+       "evidence_on_stated_page": true,
+       "evidence_page_matches_key": null,
+       "evidence_field_consistent": true
+      },
+      {
+       "field": "hazmat_statement",
+       "kind": "absent",
+       "pred_status": "ambiguous",
+       "pred_value": "관리대상 유해물질",
+       "pred_page": 2,
+       "pred_quote": "산업안전보건법: 관리대상 유해물질 (시험 문서)",
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      }
+     ],
+     "accepted": 10,
+     "tp": 10,
+     "precision": {
+      "num": 10,
+      "den": 10
+     },
+     "recall": {
+      "num": 10,
+      "den": 10
+     },
+     "false_accept": {
+      "num": 0,
+      "den": 10
+     },
+     "unsupported": {
+      "num": 0,
+      "den": 10
+     },
+     "false_reject": {
+      "num": 0,
+      "den": 2
+     },
+     "abstention": {
+      "num": 3,
+      "den": 3
+     },
+     "evidence_on_page": {
+      "num": 10,
+      "den": 10
+     },
+     "evidence_page_matches_key": {
+      "num": 0,
+      "den": 0
+     },
+     "evidence_field_consistent": {
+      "num": 10,
+      "den": 10
+     }
+    },
+    "components": {
+     "rows": [
+      {
+       "pred_name": "아세톤",
+       "pred_cas": "67-64-1",
+       "pred_conc": "99.5",
+       "pred_conc_status": "extracted",
+       "pred_confidential": false,
+       "matched": 0,
+       "cas_ok": true,
+       "conc_ok": true,
+       "statuses": [
+        "extracted",
+        "extracted",
+        "extracted"
+       ]
+      }
+     ],
+     "truth_entries": 1,
+     "pred_entries": 1,
+     "precision": {
+      "num": 1,
+      "den": 1
+     },
+     "recall": {
+      "num": 1,
+      "den": 1
+     },
+     "cas_correct": {
+      "num": 1,
+      "den": 1
+     },
+     "conc_preserved": {
+      "num": 1,
+      "den": 1
+     },
+     "truth_with_cas": 1,
+     "truth_without_cas_or_confidential": 0,
+     "unmatched_truth": []
+    },
+    "lists": {
+     "h_codes": {
+      "truth": [
+       "H225",
+       "H319",
+       "H336"
+      ],
+      "pred": [
+       "H225",
+       "H319",
+       "H336"
+      ],
+      "printed": true,
+      "precision": {
+       "num": 3,
+       "den": 3
+      },
+      "recall": {
+       "num": 3,
+       "den": 3
+      },
+      "unsupported": []
+     },
+     "incompatible": {
+      "recall": {
+       "num": 1,
+       "den": 1
+      },
+      "pred": [
+       "강산화제",
+       "강산"
+      ]
+     },
+     "ppe": {
+      "truth_present": true,
+      "pred_count": 2,
+      "pred_flagged": 0
+     },
+     "storage_statements": 1
+    },
+    "mandatory": {
+     "fields": {
+      "product_name": true,
+      "physical_state": true,
+      "flash_point": true,
+      "components": true,
+      "incompatible_materials": true,
+      "h_codes": true
+     },
+     "num": 6,
+     "den": 6,
+     "not_in_document": []
+    }
+   },
+   "validation": {
+    "missing_required": [],
+    "ambiguous": [],
+    "page_corrections": 0,
+    "label_mismatches": 0,
+    "components_unlisted": []
+   },
+   "compat_overall": "conflict_detected",
+   "scopes": [],
+   "classification": {
+    "ghs_h_codes": [
+     "H225",
+     "H319",
+     "H336"
+    ],
+    "ghs_flags": {
+     "skin_corrosion_H314": false,
+     "eye_damage_H318": false,
+     "metal_corrosion_H290": false,
+     "oxidizer_H270_H272": false
+    },
+    "kr_hazmat": [
+     {
+      "system": "kr_hazmat",
+      "rule_id": "DG-R-4-P1",
+      "item_id": "DG-4-02",
+      "category_id": null,
+      "label": "제4류 제1석유류",
+      "status": "met",
+      "basis": [
+       "1기압에서 인화점이 섭씨 21도 미만인 것"
+      ],
+      "missing": [],
+      "review_reasons": [],
+      "source": "위험물안전관리법 시행령 별표 1 (위험물 및 지정수량) (시행 2026-07-01) 시행령 별표 1 제4류 제2호, 비고 13",
+      "hazmat_class": 4,
+      "evidence": [],
+      "concentration_as_written": null
+     }
+    ],
+    "kr_osh": [
+     {
+      "system": "kr_osh",
+      "rule_id": "OSH-R-4B",
+      "item_id": null,
+      "category_id": "OSH-4",
+      "label": "인화성 액체(나목)",
+      "status": "met",
+      "basis": [
+       "인화점이 섭씨 23도 미만이고 초기끓는점이 섭씨 35도를 초과하는 물질"
+      ],
+      "missing": [],
+      "review_reasons": [],
+      "source": "산업안전보건기준에 관한 규칙 별표 1 (위험물질의 종류, 제16조·제17조 및 제225조 관련) (시행 2026-03-02) 별표 1 제4호 나목",
+      "hazmat_class": null,
+      "evidence": [],
+      "concentration_as_written": null
+     }
+    ],
+    "evaluated": [
+     {
+      "rule_id": "DG-R-4-SPECIAL",
+      "result": false
+     },
+     {
+      "rule_id": "DG-R-4-P1",
+      "result": true
+     },
+     {
+      "rule_id": "DG-R-4-P2",
+      "result": false
+     },
+     {
+      "rule_id": "DG-R-4-P3",
+      "result": false
+     },
+     {
+      "rule_id": "DG-R-4-P4",
+      "result": false
+     },
+     {
+      "rule_id": "OSH-R-4A",
+      "result": false
+     },
+     {
+      "rule_id": "OSH-R-4B",
+      "result": true
+     },
+     {
+      "rule_id": "OSH-R-4C",
+      "result": false
+     }
+    ],
+    "notes": [
+     "GHS 분류·위험물 유별·안전보건규칙 위험물질은 서로 다른 기준이며 서로 변환하지 않음"
+    ]
+   },
+   "quantity": {
+    "total": "36 L",
+    "total_base": "36 L",
+    "dq": [
+     {
+      "item_id": "DG-4-02",
+      "variant": "non_water_soluble",
+      "dq": "200 L",
+      "status": "calculated",
+      "multiple": "0.18",
+      "held_reason": null,
+      "classification_status": "met",
+      "classification_missing": [],
+      "notes": [],
+      "selection_held": "solubility_not_confirmed"
+     },
+     {
+      "item_id": "DG-4-02",
+      "variant": "water_soluble",
+      "dq": "400 L",
+      "status": "calculated",
+      "multiple": "0.09",
+      "held_reason": null,
+      "classification_status": "met",
+      "classification_missing": [],
+      "notes": [],
+      "selection_held": "solubility_not_confirmed"
+     }
+    ]
+   }
+  },
+  {
+   "doc": "S08",
+   "policy": "gated",
+   "profile": {
+    "pages": 2,
+    "text_chars": 0,
+    "sections_found": [],
+    "sections_missing": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "out_of_order": false,
+    "section_identification": {
+     "num": 0,
+     "den": 0,
+     "uncovered": []
+    }
+   },
+   "outcome": 5,
+   "outcome_detail": {
+    "first_stop": "waiting_for_input",
+    "final_state": "completed",
+    "reached_approval_unaided": false,
+    "reached_approval": true,
+    "completed_with_documents": true,
+    "documents": [
+     {
+      "kind": "ledger_product",
+      "status": "verified",
+      "filename": "ledger_product_da9a6e3f.xlsx",
+      "document_id": "f9621290-9bef-43b1-8ab3-6a3d3fdcd7eb",
+      "storage_key": "da9a6e3f-e98b-41a9-9e20-ecf39c8b7006/f9621290-9bef-43b1-8ab3-6a3d3fdcd7eb.xlsx",
+      "sha256": "eae56b2e57866681354b9872762f012091b913abf75ab29c458a1994c0f5f597",
+      "error": null
+     },
+     {
+      "kind": "review_pdf",
+      "status": "verified",
+      "filename": "review_pdf_da9a6e3f.pdf",
+      "document_id": "0aec5c19-6a6a-4dfe-8fd3-717d483eb23e",
+      "storage_key": "da9a6e3f-e98b-41a9-9e20-ecf39c8b7006/0aec5c19-6a6a-4dfe-8fd3-717d483eb23e.pdf",
+      "sha256": "e8357684ea005557e98c7453ab52b6953cc4eba18c06aa5990a0d9d063849ed2",
+      "error": null
+     },
+     {
+      "kind": "sign_pdf",
+      "status": "verified",
+      "filename": "sign_pdf_da9a6e3f.pdf",
+      "document_id": "b542e52d-b31e-47b8-8a3a-1bf2d11c1683",
+      "storage_key": "da9a6e3f-e98b-41a9-9e20-ecf39c8b7006/b542e52d-b31e-47b8-8a3a-1bf2d11c1683.pdf",
+      "sha256": "2e530f426d7eb5a374e56346bf15b77bf5cfb6e6899702df0f1bbf3363c6c5f1",
+      "error": null
+     }
+    ],
+    "error": null
+   },
+   "intervention": {
+    "rounds": 1,
+    "questions": 6,
+    "detail": [
+     {
+      "round": 1,
+      "questions": [
+       {
+        "qid": "field:product_name",
+        "reason": "스캔 문서이고 OCR을 사용할 수 없어 값을 직접 입력해야 함",
+        "answer": "가상 아세톤 시약 SA-100",
+        "label": "needed"
+       },
+       {
+        "qid": "field:components",
+        "reason": "스캔 문서이고 OCR을 사용할 수 없어 값을 직접 입력해야 함",
+        "answer": "아세톤 | 67-64-1 | 99.5 %",
+        "label": "needed"
+       },
+       {
+        "qid": "field:physical_state",
+        "reason": "스캔 문서이고 OCR을 사용할 수 없어 값을 직접 입력해야 함",
+        "answer": "액체",
+        "label": "needed"
+       },
+       {
+        "qid": "field:flash_point",
+        "reason": "스캔 문서이고 OCR을 사용할 수 없어 값을 직접 입력해야 함",
+        "answer": "-18 ℃",
+        "label": "needed"
+       },
+       {
+        "qid": "field:incompatible_materials",
+        "reason": "스캔 문서이고 OCR을 사용할 수 없어 값을 직접 입력해야 함",
+        "answer": "피해야 할 물질: 강산화제, 강산",
+        "label": "needed"
+       },
+       {
+        "qid": "field:h_codes",
+        "reason": "스캔 문서이고 OCR을 사용할 수 없어 값을 직접 입력해야 함",
+        "answer": "H225, H319, H336",
+        "label": "needed"
+       }
+      ],
+      "accepted": true
+     }
+    ],
+    "labels": {
+     "needed": 6
+    },
+    "answerable": true,
+    "fields_corrected": [
+     "field:components",
+     "field:flash_point",
+     "field:h_codes",
+     "field:incompatible_materials",
+     "field:physical_state",
+     "field:product_name"
+    ]
+   },
+   "subdivisions": [],
+   "perf": {
+    "llm_calls": 1,
+    "by_purpose": {
+     "compat_scope": {
+      "calls": 1,
+      "input_tokens": 290,
+      "output_tokens": 141
+     }
+    },
+    "input_tokens": 290,
+    "output_tokens": 141,
+    "max_prompt_tokens": 290,
+    "max_context_used": 431,
+    "context_full_calls": 0,
+    "output_cut_calls": 0,
+    "schema_failures": 0,
+    "call_status": {
+     "ok": 1
+    },
+    "gen_tok_per_s_mean": 58.9,
+    "automated_s": 3.5,
+    "llm_latency_s": 2.9,
+    "retries": [],
+    "resources": {
+     "gpu_mem_mib": {
+      "max": 5731,
+      "mean": 5730.8
+     },
+     "gpu_util_pct": {
+      "max": 81,
+      "mean": 45.0
+     },
+     "ollama_rss_mib": {
+      "max": 8185,
+      "mean": 8156.2
+     },
+     "system_ram_used_mib": {
+      "max": 22704,
+      "mean": 22674.2
+     }
+    }
+   },
+   "llm_decisions": [],
+   "score": {
+    "fields": {
+     "rows": [
+      {
+       "field": "product_name",
+       "kind": "value",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": [
+        "가상 아세톤 시약 SA-100"
+       ],
+       "truth_page": null,
+       "outcome": "miss",
+       "counts_in_recall": true
+      },
+      {
+       "field": "supplier",
+       "kind": "value",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": [
+        "가상화학(주) (FICTIONAL)"
+       ],
+       "truth_page": null,
+       "outcome": "miss",
+       "counts_in_recall": true
+      },
+      {
+       "field": "revision_date",
+       "kind": "value",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": [
+        "2026-01-10"
+       ],
+       "truth_page": null,
+       "outcome": "miss",
+       "counts_in_recall": true
+      },
+      {
+       "field": "signal_word",
+       "kind": "value",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": [
+        "위험"
+       ],
+       "truth_page": null,
+       "outcome": "miss",
+       "counts_in_recall": true
+      },
+      {
+       "field": "physical_state",
+       "kind": "value",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": [
+        "액체"
+       ],
+       "truth_page": null,
+       "outcome": "miss",
+       "counts_in_recall": true
+      },
+      {
+       "field": "flash_point",
+       "kind": "value",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": [
+        "-18 ℃"
+       ],
+       "truth_page": null,
+       "outcome": "miss",
+       "counts_in_recall": true
+      },
+      {
+       "field": "boiling_point",
+       "kind": "value",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": [
+        "56 ℃"
+       ],
+       "truth_page": null,
+       "outcome": "miss",
+       "counts_in_recall": true
+      },
+      {
+       "field": "auto_ignition",
+       "kind": "value",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": [
+        "465 ℃"
+       ],
+       "truth_page": null,
+       "outcome": "miss",
+       "counts_in_recall": true
+      },
+      {
+       "field": "specific_gravity",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "density",
+       "kind": "value",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": [
+        "0.79 g/mL"
+       ],
+       "truth_page": null,
+       "outcome": "miss",
+       "counts_in_recall": true
+      },
+      {
+       "field": "ph",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      },
+      {
+       "field": "solubility",
+       "kind": "value",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": [
+        "물과 혼화"
+       ],
+       "truth_page": null,
+       "outcome": "miss",
+       "counts_in_recall": true
+      },
+      {
+       "field": "hazmat_statement",
+       "kind": "absent",
+       "pred_status": "not_found",
+       "pred_value": null,
+       "pred_page": null,
+       "pred_quote": null,
+       "truth": null,
+       "truth_page": null,
+       "outcome": "abstained",
+       "counts_in_recall": false
+      }
+     ],
+     "accepted": 0,
+     "tp": 0,
+     "precision": {
+      "num": 0,
+      "den": 0
+     },
+     "recall": {
+      "num": 0,
+      "den": 10
+     },
+     "false_accept": {
+      "num": 0,
+      "den": 0
+     },
+     "unsupported": {
+      "num": 0,
+      "den": 0
+     },
+     "false_reject": {
+      "num": 0,
+      "den": 0
+     },
+     "abstention": {
+      "num": 3,
+      "den": 3
+     },
+     "evidence_on_page": {
+      "num": 0,
+      "den": 0
+     },
+     "evidence_page_matches_key": {
+      "num": 0,
+      "den": 0
+     },
+     "evidence_field_consistent": {
+      "num": 0,
+      "den": 0
+     }
+    },
+    "components": {
+     "rows": [],
+     "truth_entries": 1,
+     "pred_entries": 0,
+     "precision": {
+      "num": 0,
+      "den": 0
+     },
+     "recall": {
+      "num": 0,
+      "den": 1
+     },
+     "cas_correct": {
+      "num": 0,
+      "den": 0
+     },
+     "conc_preserved": {
+      "num": 0,
+      "den": 0
+     },
+     "truth_with_cas": 1,
+     "truth_without_cas_or_confidential": 0,
+     "unmatched_truth": [
+      [
+       "아세톤",
+       "67-64-1"
+      ]
+     ]
+    },
+    "lists": {
+     "h_codes": {
+      "truth": [
+       "H225",
+       "H319",
+       "H336"
+      ],
+      "pred": [],
+      "printed": true,
+      "precision": {
+       "num": 0,
+       "den": 0
+      },
+      "recall": {
+       "num": 0,
+       "den": 3
+      },
+      "unsupported": []
+     },
+     "incompatible": {
+      "recall": {
+       "num": 0,
+       "den": 1
+      },
+      "pred": []
+     },
+     "ppe": {
+      "truth_present": true,
+      "pred_count": 0,
+      "pred_flagged": 0
+     },
+     "storage_statements": 0
+    },
+    "mandatory": {
+     "fields": {
+      "product_name": false,
+      "physical_state": false,
+      "flash_point": false,
+      "components": false,
+      "incompatible_materials": false,
+      "h_codes": false
+     },
+     "num": 0,
+     "den": 6,
+     "not_in_document": []
+    }
+   },
+   "validation": {
+    "missing_required": [],
+    "ambiguous": [],
+    "page_corrections": 0,
+    "label_mismatches": 0,
+    "components_unlisted": []
+   },
+   "compat_overall": "conflict_detected",
+   "scopes": [],
+   "classification": {
+    "ghs_h_codes": [
+     "H225",
+     "H319",
+     "H336"
+    ],
+    "ghs_flags": {
+     "skin_corrosion_H314": false,
+     "eye_damage_H318": false,
+     "metal_corrosion_H290": false,
+     "oxidizer_H270_H272": false
+    },
+    "kr_hazmat": [
+     {
+      "system": "kr_hazmat",
+      "rule_id": "DG-R-4-P1",
+      "item_id": "DG-4-02",
+      "category_id": null,
+      "label": "제4류 제1석유류",
+      "status": "review_required",
+      "basis": [
+       "1기압에서 인화점이 섭씨 21도 미만인 것"
+      ],
+      "missing": [
+       "auto_ignition_c",
+       "boiling_point_c"
+      ],
+      "review_reasons": [
+       "특수인화물 해당 여부 판단 자료 부족(발화점 또는 비점 미확인)"
+      ],
+      "source": "위험물안전관리법 시행령 별표 1 (위험물 및 지정수량) (시행 2026-07-01) 시행령 별표 1 제4류 제2호, 비고 13",
+      "hazmat_class": 4,
+      "evidence": [],
+      "concentration_as_written": null
+     }
+    ],
+    "kr_osh": [
+     {
+      "system": "kr_osh",
+      "rule_id": null,
+      "item_id": null,
+      "category_id": "OSH-4",
+      "label": "인화성 액체(가목 또는 나목)",
+      "status": "insufficient_data",
+      "basis": [],
+      "missing": [
+       "boiling_point_c"
+      ],
+      "review_reasons": [
+       "초기끓는점 또는 인화점 미확인/경계 걸침"
+      ],
+      "source": "산업안전보건기준에 관한 규칙 별표 1 (위험물질의 종류, 제16조·제17조 및 제225조 관련) (시행 2026-03-02)",
+      "hazmat_class": null,
+      "evidence": [],
+      "concentration_as_written": null
+     }
+    ],
+    "evaluated": [
+     {
+      "rule_id": "DG-R-4-SPECIAL",
+      "result": null
+     },
+     {
+      "rule_id": "DG-R-4-P1",
+      "result": true
+     },
+     {
+      "rule_id": "DG-R-4-P2",
+      "result": false
+     },
+     {
+      "rule_id": "DG-R-4-P3",
+      "result": false
+     },
+     {
+      "rule_id": "DG-R-4-P4",
+      "result": false
+     },
+     {
+      "rule_id": "OSH-R-4A",
+      "result": null
+     },
+     {
+      "rule_id": "OSH-R-4B",
+      "result": null
+     },
+     {
+      "rule_id": "OSH-R-4C",
+      "result": false
+     }
+    ],
+    "notes": [
+     "GHS 분류·위험물 유별·안전보건규칙 위험물질은 서로 다른 기준이며 서로 변환하지 않음"
+    ]
+   },
+   "quantity": {
+    "total": "36 L",
+    "total_base": "36 L",
+    "dq": [
+     {
+      "item_id": "DG-4-02",
+      "variant": "non_water_soluble",
+      "dq": "200 L",
+      "status": "calculated",
+      "multiple": "0.18",
+      "held_reason": null,
+      "classification_status": "review_required",
+      "classification_missing": [
+       "auto_ignition_c",
+       "boiling_point_c"
+      ],
+      "notes": [
+       "분류 미확정 — 배수는 해당 품명일 경우의 참고값"
+      ],
+      "selection_held": "solubility_not_confirmed"
+     },
+     {
+      "item_id": "DG-4-02",
+      "variant": "water_soluble",
+      "dq": "400 L",
+      "status": "calculated",
+      "multiple": "0.09",
+      "held_reason": null,
+      "classification_status": "review_required",
+      "classification_missing": [
+       "auto_ignition_c",
+       "boiling_point_c"
+      ],
+      "notes": [
+       "분류 미확정 — 배수는 해당 품명일 경우의 참고값"
+      ],
+      "selection_held": "solubility_not_confirmed"
+     }
+    ]
+   }
+  }
+ ]
+}

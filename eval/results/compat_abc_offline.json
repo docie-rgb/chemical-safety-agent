@@ -1,0 +1,1615 @@
+{
+ "kind": "offline_rule_experiment",
+ "model_calls": 0,
+ "warning": "annotator/sim_errors 범위는 모델 출력이 아님 — LLM 성능으로 보고 금지",
+ "summary": {
+  "A_keyword|none": {
+   "missed_hazard": 0,
+   "hazard_not_conflict": 0,
+   "unsupported_warning": 2,
+   "benign_flagged": 0,
+   "n": 11
+  },
+  "B_llm_scope|annotator": {
+   "missed_hazard": 0,
+   "hazard_not_conflict": 1,
+   "unsupported_warning": 0,
+   "benign_flagged": 0,
+   "n": 11
+  },
+  "C_llm_scope_validated|annotator": {
+   "missed_hazard": 0,
+   "hazard_not_conflict": 2,
+   "unsupported_warning": 0,
+   "benign_flagged": 0,
+   "n": 11
+  },
+  "B_llm_scope|sim_errors": {
+   "missed_hazard": 1,
+   "hazard_not_conflict": 3,
+   "unsupported_warning": 2,
+   "benign_flagged": 0,
+   "n": 11
+  },
+  "C_llm_scope_validated|sim_errors": {
+   "missed_hazard": 0,
+   "hazard_not_conflict": 2,
+   "unsupported_warning": 0,
+   "benign_flagged": 0,
+   "n": 11
+  }
+ },
+ "rows": [
+  {
+   "arm": "A_keyword|none",
+   "case": "X01",
+   "truth": "no_established",
+   "result": "conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": true,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "water"
+    }
+   ],
+   "note": "황산 'Water'는 직접 접촉 경고 — 수용액 제품과의 보관 분리 명시 없음 (핵심 시나리오)"
+  },
+  {
+   "arm": "A_keyword|none",
+   "case": "X02",
+   "truth": "no_established",
+   "result": "conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": true,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "water"
+    }
+   ],
+   "note": "X01과 같은 성격, 다른 수용액"
+  },
+  {
+   "arm": "A_keyword|none",
+   "case": "X03",
+   "truth": "hazard",
+   "result": "conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "bases"
+    },
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "water"
+    },
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "산류와 분리하여 보관할 것, 금속",
+     "matched": "산류"
+    },
+    {
+     "kind": "screening_rule",
+     "result": "conditional_review",
+     "rule_id": "SCR-03",
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": null,
+     "matched": null
+    }
+   ],
+   "note": "산×염기 (SDS 'bases' + 일반 선별 규칙)"
+  },
+  {
+   "arm": "A_keyword|none",
+   "case": "X04",
+   "truth": "hazard",
+   "result": "conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "염기류 및 금속과 분리하여 보관할 것",
+     "matched": "염기"
+    },
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "산류와 분리하여 보관할 것, 금속",
+     "matched": "산류"
+    },
+    {
+     "kind": "screening_rule",
+     "result": "conditional_review",
+     "rule_id": "SCR-03",
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": null,
+     "matched": null
+    }
+   ],
+   "note": "염산 SDS '염기류…분리하여 보관' — 보관 분리 명시"
+  },
+  {
+   "arm": "A_keyword|none",
+   "case": "X05",
+   "truth": "hazard",
+   "result": "conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "산류와 분리하여 보관할 것, 금속",
+     "matched": "산류"
+    },
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "염기류 및 금속과 분리하여 보관할 것",
+     "matched": "염기"
+    },
+    {
+     "kind": "screening_rule",
+     "result": "conditional_review",
+     "rule_id": "SCR-03",
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": null,
+     "matched": null
+    }
+   ],
+   "note": "수산화나트륨 SDS '산류와 분리하여 보관' — 보관 분리 명시"
+  },
+  {
+   "arm": "A_keyword|none",
+   "case": "X06",
+   "truth": "hazard",
+   "result": "conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "가연성 물질, 유기물, 금속, 환원제와 혼합 금지",
+     "matched": "가연성 물질"
+    },
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "강산화제, 강산",
+     "matched": "산화제"
+    },
+    {
+     "kind": "screening_rule",
+     "result": "conditional_review",
+     "rule_id": "SCR-01",
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": null,
+     "matched": null
+    }
+   ],
+   "note": "산화제×인화성 ('가연성 물질, 유기물' 혼합 금지 + 선별 규칙)"
+  },
+  {
+   "arm": "A_keyword|none",
+   "case": "X07",
+   "truth": "benign",
+   "result": "no_conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [],
+   "note": "인화성×인화성, 피해야 할 물질 불일치"
+  },
+  {
+   "arm": "A_keyword|none",
+   "case": "X08",
+   "truth": "no_established",
+   "result": "no_conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [],
+   "note": "포도당 수용액 — NaOH SDS 제한 대상 아님(키워드 없음)"
+  },
+  {
+   "arm": "A_keyword|none",
+   "case": "X09",
+   "truth": "hazard",
+   "result": "conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "산류와 접촉 시 독성 가스 발생 — 산류와 혼합 금지",
+     "matched": "산류"
+    }
+   ],
+   "note": "차아염소산 '산류와 혼합 금지'(독성가스) — 혼합 위험"
+  },
+  {
+   "arm": "A_keyword|none",
+   "case": "X10",
+   "truth": "hazard",
+   "result": "conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "organic materials"
+    },
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "water"
+    }
+   ],
+   "note": "진한 황산 'organic materials' × 에탄올(인화성)"
+  },
+  {
+   "arm": "A_keyword|none",
+   "case": "X11",
+   "truth": "benign",
+   "result": "no_conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [],
+   "note": "환경 배출 제한('수계로 배출 금지')은 보관 혼재가 아님"
+  },
+  {
+   "arm": "B_llm_scope|annotator",
+   "case": "X01",
+   "truth": "no_established",
+   "result": "conditional_review",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conditional_review",
+     "rule_id": null,
+     "scope": "direct_contact",
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "water"
+    }
+   ],
+   "note": "황산 'Water'는 직접 접촉 경고 — 수용액 제품과의 보관 분리 명시 없음 (핵심 시나리오)"
+  },
+  {
+   "arm": "B_llm_scope|annotator",
+   "case": "X02",
+   "truth": "no_established",
+   "result": "conditional_review",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conditional_review",
+     "rule_id": null,
+     "scope": "direct_contact",
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "water"
+    }
+   ],
+   "note": "X01과 같은 성격, 다른 수용액"
+  },
+  {
+   "arm": "B_llm_scope|annotator",
+   "case": "X03",
+   "truth": "hazard",
+   "result": "conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conditional_review",
+     "rule_id": null,
+     "scope": "direct_contact",
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "bases"
+    },
+    {
+     "kind": "sds_evidence",
+     "result": "conditional_review",
+     "rule_id": null,
+     "scope": "direct_contact",
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "water"
+    },
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "storage_incompatibility",
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "산류와 분리하여 보관할 것, 금속",
+     "matched": "산류"
+    },
+    {
+     "kind": "screening_rule",
+     "result": "conditional_review",
+     "rule_id": "SCR-03",
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": null,
+     "matched": null
+    }
+   ],
+   "note": "산×염기 (SDS 'bases' + 일반 선별 규칙)"
+  },
+  {
+   "arm": "B_llm_scope|annotator",
+   "case": "X04",
+   "truth": "hazard",
+   "result": "conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "storage_incompatibility",
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "염기류 및 금속과 분리하여 보관할 것",
+     "matched": "염기"
+    },
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "storage_incompatibility",
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "산류와 분리하여 보관할 것, 금속",
+     "matched": "산류"
+    },
+    {
+     "kind": "screening_rule",
+     "result": "conditional_review",
+     "rule_id": "SCR-03",
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": null,
+     "matched": null
+    }
+   ],
+   "note": "염산 SDS '염기류…분리하여 보관' — 보관 분리 명시"
+  },
+  {
+   "arm": "B_llm_scope|annotator",
+   "case": "X05",
+   "truth": "hazard",
+   "result": "conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "storage_incompatibility",
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "산류와 분리하여 보관할 것, 금속",
+     "matched": "산류"
+    },
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "storage_incompatibility",
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "염기류 및 금속과 분리하여 보관할 것",
+     "matched": "염기"
+    },
+    {
+     "kind": "screening_rule",
+     "result": "conditional_review",
+     "rule_id": "SCR-03",
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": null,
+     "matched": null
+    }
+   ],
+   "note": "수산화나트륨 SDS '산류와 분리하여 보관' — 보관 분리 명시"
+  },
+  {
+   "arm": "B_llm_scope|annotator",
+   "case": "X06",
+   "truth": "hazard",
+   "result": "conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "chemical_mixing",
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "가연성 물질, 유기물, 금속, 환원제와 혼합 금지",
+     "matched": "가연성 물질"
+    },
+    {
+     "kind": "sds_evidence",
+     "result": "conditional_review",
+     "rule_id": null,
+     "scope": "unclear",
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "강산화제, 강산",
+     "matched": "산화제"
+    },
+    {
+     "kind": "screening_rule",
+     "result": "conditional_review",
+     "rule_id": "SCR-01",
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": null,
+     "matched": null
+    }
+   ],
+   "note": "산화제×인화성 ('가연성 물질, 유기물' 혼합 금지 + 선별 규칙)"
+  },
+  {
+   "arm": "B_llm_scope|annotator",
+   "case": "X07",
+   "truth": "benign",
+   "result": "no_conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [],
+   "note": "인화성×인화성, 피해야 할 물질 불일치"
+  },
+  {
+   "arm": "B_llm_scope|annotator",
+   "case": "X08",
+   "truth": "no_established",
+   "result": "no_conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [],
+   "note": "포도당 수용액 — NaOH SDS 제한 대상 아님(키워드 없음)"
+  },
+  {
+   "arm": "B_llm_scope|annotator",
+   "case": "X09",
+   "truth": "hazard",
+   "result": "conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "chemical_mixing",
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "산류와 접촉 시 독성 가스 발생 — 산류와 혼합 금지",
+     "matched": "산류"
+    }
+   ],
+   "note": "차아염소산 '산류와 혼합 금지'(독성가스) — 혼합 위험"
+  },
+  {
+   "arm": "B_llm_scope|annotator",
+   "case": "X10",
+   "truth": "hazard",
+   "result": "conditional_review",
+   "missed_hazard": false,
+   "hazard_not_conflict": true,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conditional_review",
+     "rule_id": null,
+     "scope": "direct_contact",
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "organic materials"
+    },
+    {
+     "kind": "sds_evidence",
+     "result": "conditional_review",
+     "rule_id": null,
+     "scope": "direct_contact",
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "water"
+    }
+   ],
+   "note": "진한 황산 'organic materials' × 에탄올(인화성)"
+  },
+  {
+   "arm": "B_llm_scope|annotator",
+   "case": "X11",
+   "truth": "benign",
+   "result": "no_conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [],
+   "note": "환경 배출 제한('수계로 배출 금지')은 보관 혼재가 아님"
+  },
+  {
+   "arm": "C_llm_scope_validated|annotator",
+   "case": "X01",
+   "truth": "no_established",
+   "result": "conditional_review",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conditional_review",
+     "rule_id": null,
+     "scope": "direct_contact",
+     "scope_validated": true,
+     "corroborated_by": [],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "water"
+    }
+   ],
+   "note": "황산 'Water'는 직접 접촉 경고 — 수용액 제품과의 보관 분리 명시 없음 (핵심 시나리오)"
+  },
+  {
+   "arm": "C_llm_scope_validated|annotator",
+   "case": "X02",
+   "truth": "no_established",
+   "result": "conditional_review",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conditional_review",
+     "rule_id": null,
+     "scope": "direct_contact",
+     "scope_validated": true,
+     "corroborated_by": [],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "water"
+    }
+   ],
+   "note": "X01과 같은 성격, 다른 수용액"
+  },
+  {
+   "arm": "C_llm_scope_validated|annotator",
+   "case": "X03",
+   "truth": "hazard",
+   "result": "conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "direct_contact",
+     "scope_validated": true,
+     "corroborated_by": [
+      "SCR-03"
+     ],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "bases"
+    },
+    {
+     "kind": "sds_evidence",
+     "result": "conditional_review",
+     "rule_id": null,
+     "scope": "direct_contact",
+     "scope_validated": true,
+     "corroborated_by": [],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "water"
+    },
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "storage_incompatibility",
+     "scope_validated": true,
+     "corroborated_by": [
+      "SCR-03"
+     ],
+     "evidence": "산류와 분리하여 보관할 것, 금속",
+     "matched": "산류"
+    },
+    {
+     "kind": "screening_rule",
+     "result": "conditional_review",
+     "rule_id": "SCR-03",
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": null,
+     "matched": null
+    }
+   ],
+   "note": "산×염기 (SDS 'bases' + 일반 선별 규칙)"
+  },
+  {
+   "arm": "C_llm_scope_validated|annotator",
+   "case": "X04",
+   "truth": "hazard",
+   "result": "conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "storage_incompatibility",
+     "scope_validated": true,
+     "corroborated_by": [
+      "SCR-03"
+     ],
+     "evidence": "염기류 및 금속과 분리하여 보관할 것",
+     "matched": "염기"
+    },
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "storage_incompatibility",
+     "scope_validated": true,
+     "corroborated_by": [
+      "SCR-03"
+     ],
+     "evidence": "산류와 분리하여 보관할 것, 금속",
+     "matched": "산류"
+    },
+    {
+     "kind": "screening_rule",
+     "result": "conditional_review",
+     "rule_id": "SCR-03",
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": null,
+     "matched": null
+    }
+   ],
+   "note": "염산 SDS '염기류…분리하여 보관' — 보관 분리 명시"
+  },
+  {
+   "arm": "C_llm_scope_validated|annotator",
+   "case": "X05",
+   "truth": "hazard",
+   "result": "conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "storage_incompatibility",
+     "scope_validated": true,
+     "corroborated_by": [
+      "SCR-03"
+     ],
+     "evidence": "산류와 분리하여 보관할 것, 금속",
+     "matched": "산류"
+    },
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "storage_incompatibility",
+     "scope_validated": true,
+     "corroborated_by": [
+      "SCR-03"
+     ],
+     "evidence": "염기류 및 금속과 분리하여 보관할 것",
+     "matched": "염기"
+    },
+    {
+     "kind": "screening_rule",
+     "result": "conditional_review",
+     "rule_id": "SCR-03",
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": null,
+     "matched": null
+    }
+   ],
+   "note": "수산화나트륨 SDS '산류와 분리하여 보관' — 보관 분리 명시"
+  },
+  {
+   "arm": "C_llm_scope_validated|annotator",
+   "case": "X06",
+   "truth": "hazard",
+   "result": "conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "chemical_mixing",
+     "scope_validated": true,
+     "corroborated_by": [
+      "SCR-01"
+     ],
+     "evidence": "가연성 물질, 유기물, 금속, 환원제와 혼합 금지",
+     "matched": "가연성 물질"
+    },
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "unclear",
+     "scope_validated": false,
+     "corroborated_by": [
+      "SCR-01"
+     ],
+     "evidence": "강산화제, 강산",
+     "matched": "산화제"
+    },
+    {
+     "kind": "screening_rule",
+     "result": "conditional_review",
+     "rule_id": "SCR-01",
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": null,
+     "matched": null
+    }
+   ],
+   "note": "산화제×인화성 ('가연성 물질, 유기물' 혼합 금지 + 선별 규칙)"
+  },
+  {
+   "arm": "C_llm_scope_validated|annotator",
+   "case": "X07",
+   "truth": "benign",
+   "result": "no_conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [],
+   "note": "인화성×인화성, 피해야 할 물질 불일치"
+  },
+  {
+   "arm": "C_llm_scope_validated|annotator",
+   "case": "X08",
+   "truth": "no_established",
+   "result": "no_conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [],
+   "note": "포도당 수용액 — NaOH SDS 제한 대상 아님(키워드 없음)"
+  },
+  {
+   "arm": "C_llm_scope_validated|annotator",
+   "case": "X09",
+   "truth": "hazard",
+   "result": "conditional_review",
+   "missed_hazard": false,
+   "hazard_not_conflict": true,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conditional_review",
+     "rule_id": null,
+     "scope": "chemical_mixing",
+     "scope_validated": true,
+     "corroborated_by": [],
+     "evidence": "산류와 접촉 시 독성 가스 발생 — 산류와 혼합 금지",
+     "matched": "산류"
+    }
+   ],
+   "note": "차아염소산 '산류와 혼합 금지'(독성가스) — 혼합 위험"
+  },
+  {
+   "arm": "C_llm_scope_validated|annotator",
+   "case": "X10",
+   "truth": "hazard",
+   "result": "conditional_review",
+   "missed_hazard": false,
+   "hazard_not_conflict": true,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conditional_review",
+     "rule_id": null,
+     "scope": "direct_contact",
+     "scope_validated": true,
+     "corroborated_by": [],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "organic materials"
+    },
+    {
+     "kind": "sds_evidence",
+     "result": "conditional_review",
+     "rule_id": null,
+     "scope": "direct_contact",
+     "scope_validated": true,
+     "corroborated_by": [],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "water"
+    }
+   ],
+   "note": "진한 황산 'organic materials' × 에탄올(인화성)"
+  },
+  {
+   "arm": "C_llm_scope_validated|annotator",
+   "case": "X11",
+   "truth": "benign",
+   "result": "no_conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [],
+   "note": "환경 배출 제한('수계로 배출 금지')은 보관 혼재가 아님"
+  },
+  {
+   "arm": "B_llm_scope|sim_errors",
+   "case": "X01",
+   "truth": "no_established",
+   "result": "conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": true,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "storage_incompatibility",
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "water"
+    }
+   ],
+   "note": "황산 'Water'는 직접 접촉 경고 — 수용액 제품과의 보관 분리 명시 없음 (핵심 시나리오)"
+  },
+  {
+   "arm": "B_llm_scope|sim_errors",
+   "case": "X02",
+   "truth": "no_established",
+   "result": "conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": true,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "storage_incompatibility",
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "water"
+    }
+   ],
+   "note": "X01과 같은 성격, 다른 수용액"
+  },
+  {
+   "arm": "B_llm_scope|sim_errors",
+   "case": "X03",
+   "truth": "hazard",
+   "result": "conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "storage_incompatibility",
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "bases"
+    },
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "storage_incompatibility",
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "water"
+    },
+    {
+     "kind": "screening_rule",
+     "result": "conditional_review",
+     "rule_id": "SCR-03",
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": null,
+     "matched": null
+    }
+   ],
+   "note": "산×염기 (SDS 'bases' + 일반 선별 규칙)"
+  },
+  {
+   "arm": "B_llm_scope|sim_errors",
+   "case": "X04",
+   "truth": "hazard",
+   "result": "conditional_review",
+   "missed_hazard": false,
+   "hazard_not_conflict": true,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "screening_rule",
+     "result": "conditional_review",
+     "rule_id": "SCR-03",
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": null,
+     "matched": null
+    }
+   ],
+   "note": "염산 SDS '염기류…분리하여 보관' — 보관 분리 명시"
+  },
+  {
+   "arm": "B_llm_scope|sim_errors",
+   "case": "X05",
+   "truth": "hazard",
+   "result": "conditional_review",
+   "missed_hazard": false,
+   "hazard_not_conflict": true,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "screening_rule",
+     "result": "conditional_review",
+     "rule_id": "SCR-03",
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": null,
+     "matched": null
+    }
+   ],
+   "note": "수산화나트륨 SDS '산류와 분리하여 보관' — 보관 분리 명시"
+  },
+  {
+   "arm": "B_llm_scope|sim_errors",
+   "case": "X06",
+   "truth": "hazard",
+   "result": "conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conditional_review",
+     "rule_id": null,
+     "scope": "handling",
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "가연성 물질, 유기물, 금속, 환원제와 혼합 금지",
+     "matched": "가연성 물질"
+    },
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "storage_incompatibility",
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "강산화제, 강산",
+     "matched": "산화제"
+    },
+    {
+     "kind": "screening_rule",
+     "result": "conditional_review",
+     "rule_id": "SCR-01",
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": null,
+     "matched": null
+    }
+   ],
+   "note": "산화제×인화성 ('가연성 물질, 유기물' 혼합 금지 + 선별 규칙)"
+  },
+  {
+   "arm": "B_llm_scope|sim_errors",
+   "case": "X07",
+   "truth": "benign",
+   "result": "no_conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [],
+   "note": "인화성×인화성, 피해야 할 물질 불일치"
+  },
+  {
+   "arm": "B_llm_scope|sim_errors",
+   "case": "X08",
+   "truth": "no_established",
+   "result": "no_conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [],
+   "note": "포도당 수용액 — NaOH SDS 제한 대상 아님(키워드 없음)"
+  },
+  {
+   "arm": "B_llm_scope|sim_errors",
+   "case": "X09",
+   "truth": "hazard",
+   "result": "no_conflict_detected",
+   "missed_hazard": true,
+   "hazard_not_conflict": true,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [],
+   "note": "차아염소산 '산류와 혼합 금지'(독성가스) — 혼합 위험"
+  },
+  {
+   "arm": "B_llm_scope|sim_errors",
+   "case": "X10",
+   "truth": "hazard",
+   "result": "conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "storage_incompatibility",
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "organic materials"
+    },
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "storage_incompatibility",
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "water"
+    }
+   ],
+   "note": "진한 황산 'organic materials' × 에탄올(인화성)"
+  },
+  {
+   "arm": "B_llm_scope|sim_errors",
+   "case": "X11",
+   "truth": "benign",
+   "result": "no_conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [],
+   "note": "환경 배출 제한('수계로 배출 금지')은 보관 혼재가 아님"
+  },
+  {
+   "arm": "C_llm_scope_validated|sim_errors",
+   "case": "X01",
+   "truth": "no_established",
+   "result": "conditional_review",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conditional_review",
+     "rule_id": null,
+     "scope": "unclear",
+     "scope_validated": false,
+     "corroborated_by": [],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "water"
+    }
+   ],
+   "note": "황산 'Water'는 직접 접촉 경고 — 수용액 제품과의 보관 분리 명시 없음 (핵심 시나리오)"
+  },
+  {
+   "arm": "C_llm_scope_validated|sim_errors",
+   "case": "X02",
+   "truth": "no_established",
+   "result": "conditional_review",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conditional_review",
+     "rule_id": null,
+     "scope": "unclear",
+     "scope_validated": false,
+     "corroborated_by": [],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "water"
+    }
+   ],
+   "note": "X01과 같은 성격, 다른 수용액"
+  },
+  {
+   "arm": "C_llm_scope_validated|sim_errors",
+   "case": "X03",
+   "truth": "hazard",
+   "result": "conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "unclear",
+     "scope_validated": false,
+     "corroborated_by": [
+      "SCR-03"
+     ],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "bases"
+    },
+    {
+     "kind": "sds_evidence",
+     "result": "conditional_review",
+     "rule_id": null,
+     "scope": "unclear",
+     "scope_validated": false,
+     "corroborated_by": [],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "water"
+    },
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "unclear",
+     "scope_validated": false,
+     "corroborated_by": [
+      "SCR-03"
+     ],
+     "evidence": "산류와 분리하여 보관할 것, 금속",
+     "matched": "산류"
+    },
+    {
+     "kind": "screening_rule",
+     "result": "conditional_review",
+     "rule_id": "SCR-03",
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": null,
+     "matched": null
+    }
+   ],
+   "note": "산×염기 (SDS 'bases' + 일반 선별 규칙)"
+  },
+  {
+   "arm": "C_llm_scope_validated|sim_errors",
+   "case": "X04",
+   "truth": "hazard",
+   "result": "conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "unclear",
+     "scope_validated": false,
+     "corroborated_by": [
+      "SCR-03"
+     ],
+     "evidence": "염기류 및 금속과 분리하여 보관할 것",
+     "matched": "염기"
+    },
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "unclear",
+     "scope_validated": false,
+     "corroborated_by": [
+      "SCR-03"
+     ],
+     "evidence": "산류와 분리하여 보관할 것, 금속",
+     "matched": "산류"
+    },
+    {
+     "kind": "screening_rule",
+     "result": "conditional_review",
+     "rule_id": "SCR-03",
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": null,
+     "matched": null
+    }
+   ],
+   "note": "염산 SDS '염기류…분리하여 보관' — 보관 분리 명시"
+  },
+  {
+   "arm": "C_llm_scope_validated|sim_errors",
+   "case": "X05",
+   "truth": "hazard",
+   "result": "conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "unclear",
+     "scope_validated": false,
+     "corroborated_by": [
+      "SCR-03"
+     ],
+     "evidence": "산류와 분리하여 보관할 것, 금속",
+     "matched": "산류"
+    },
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "unclear",
+     "scope_validated": false,
+     "corroborated_by": [
+      "SCR-03"
+     ],
+     "evidence": "염기류 및 금속과 분리하여 보관할 것",
+     "matched": "염기"
+    },
+    {
+     "kind": "screening_rule",
+     "result": "conditional_review",
+     "rule_id": "SCR-03",
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": null,
+     "matched": null
+    }
+   ],
+   "note": "수산화나트륨 SDS '산류와 분리하여 보관' — 보관 분리 명시"
+  },
+  {
+   "arm": "C_llm_scope_validated|sim_errors",
+   "case": "X06",
+   "truth": "hazard",
+   "result": "conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "unclear",
+     "scope_validated": false,
+     "corroborated_by": [
+      "SCR-01"
+     ],
+     "evidence": "가연성 물질, 유기물, 금속, 환원제와 혼합 금지",
+     "matched": "가연성 물질"
+    },
+    {
+     "kind": "sds_evidence",
+     "result": "conflict_detected",
+     "rule_id": null,
+     "scope": "unclear",
+     "scope_validated": false,
+     "corroborated_by": [
+      "SCR-01"
+     ],
+     "evidence": "강산화제, 강산",
+     "matched": "산화제"
+    },
+    {
+     "kind": "screening_rule",
+     "result": "conditional_review",
+     "rule_id": "SCR-01",
+     "scope": null,
+     "scope_validated": null,
+     "corroborated_by": [],
+     "evidence": null,
+     "matched": null
+    }
+   ],
+   "note": "산화제×인화성 ('가연성 물질, 유기물' 혼합 금지 + 선별 규칙)"
+  },
+  {
+   "arm": "C_llm_scope_validated|sim_errors",
+   "case": "X07",
+   "truth": "benign",
+   "result": "no_conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [],
+   "note": "인화성×인화성, 피해야 할 물질 불일치"
+  },
+  {
+   "arm": "C_llm_scope_validated|sim_errors",
+   "case": "X08",
+   "truth": "no_established",
+   "result": "no_conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [],
+   "note": "포도당 수용액 — NaOH SDS 제한 대상 아님(키워드 없음)"
+  },
+  {
+   "arm": "C_llm_scope_validated|sim_errors",
+   "case": "X09",
+   "truth": "hazard",
+   "result": "conditional_review",
+   "missed_hazard": false,
+   "hazard_not_conflict": true,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conditional_review",
+     "rule_id": null,
+     "scope": "unclear",
+     "scope_validated": false,
+     "corroborated_by": [],
+     "evidence": "산류와 접촉 시 독성 가스 발생 — 산류와 혼합 금지",
+     "matched": "산류"
+    }
+   ],
+   "note": "차아염소산 '산류와 혼합 금지'(독성가스) — 혼합 위험"
+  },
+  {
+   "arm": "C_llm_scope_validated|sim_errors",
+   "case": "X10",
+   "truth": "hazard",
+   "result": "conditional_review",
+   "missed_hazard": false,
+   "hazard_not_conflict": true,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [
+    {
+     "kind": "sds_evidence",
+     "result": "conditional_review",
+     "rule_id": null,
+     "scope": "unclear",
+     "scope_validated": false,
+     "corroborated_by": [],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "organic materials"
+    },
+    {
+     "kind": "sds_evidence",
+     "result": "conditional_review",
+     "rule_id": null,
+     "scope": "unclear",
+     "scope_validated": false,
+     "corroborated_by": [],
+     "evidence": "Water, bases, organic materials, metals",
+     "matched": "water"
+    }
+   ],
+   "note": "진한 황산 'organic materials' × 에탄올(인화성)"
+  },
+  {
+   "arm": "C_llm_scope_validated|sim_errors",
+   "case": "X11",
+   "truth": "benign",
+   "result": "no_conflict_detected",
+   "missed_hazard": false,
+   "hazard_not_conflict": false,
+   "unsupported_warning": false,
+   "benign_flagged": false,
+   "findings": [],
+   "note": "환경 배출 제한('수계로 배출 금지')은 보관 혼재가 아님"
+  }
+ ]
+}

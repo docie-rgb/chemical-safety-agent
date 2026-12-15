@@ -1,0 +1,33 @@
+{
+ "kind": "pilot_dev_preservation",
+ "date": "2026-12-14",
+ "note": "Development-set pilot (S01, S02, S04). Used for tuning; NOT independent evaluation. Do not modify.",
+ "runs": {
+  "local_pilot_main.json": "before fixes",
+  "local_pilot_v2.json": "after evidence fixes 1-4 (page, label, schema-required, scope split)",
+  "local_pilot_ctx.json": "num_ctx 2048/4096 sweep (v2 code)",
+  "local_pilot_v3.json": "after provenance + composition + hazmat-label fixes",
+  "local_pilot_v4.json": "after answerable-field fix (S01, S04)",
+  "scope_pilot_local.json": "scope interpretation, 8 annotated sentences"
+ },
+ "results_sha256": {
+  "eval/local_pilot.py": "fd5486673240d4292e7a0e93547a0050cd7aaf2341148e77539782ff6ea9d38b",
+  "eval/results/scope_pilot.log": "7c419e09af16b09e06221863e6887292fa70c4c8bc0765771c7bc6c3900fde3b",
+  "eval/results/scope_pilot_local.json": "837dd326cbac8ccaf3ad7da54c67c203283bd3d2ee92cb1e3526120dee35096d",
+  "eval/results\\local_pilot_ctx.json": "106f2a108591d8009ecf361c193b8339dfc3b337c87f9217bede6752f305992f",
+  "eval/results\\local_pilot_ctx.log": "a329ef4147ca8c9bd58614cfe257413b1dc5f1a8642a358801c82e8862a131e6",
+  "eval/results\\local_pilot_main.json": "71baec7c1f1f18e4a0d775b633482ec8c2ceecf38556a91e2a74f614133ed867",
+  "eval/results\\local_pilot_main.log": "6d1569265c50d622649bc71dba3d90400fd804bce4cf4214c9ff9757c19a5b17",
+  "eval/results\\local_pilot_v2.json": "41114e10d654defdefb4828b6f9ccbee67e6c7acf7cd6230a2777bd3867c7466",
+  "eval/results\\local_pilot_v2.log": "b933ffd7e8d19231c18db0889da9d1271a621dea36c79ed29ee2ce60552d6a24",
+  "eval/results\\local_pilot_v3.json": "ea840943abbd8f1827d283e1261d4e83899e440bf90e976eae87c1230b4e0e39",
+  "eval/results\\local_pilot_v3.log": "533a53a9d70bbe1ad97bb26ef7afdfe49cf531674223d0e25ad69961fdfa55a9",
+  "eval/results\\local_pilot_v4.json": "7d08d98e5269baca29e77be17674c5f6c5868028ba889033044717c76a52296c",
+  "eval/scope_pilot.py": "4c352eb1248c81e3186061b3e9c026a0c73625844b80cde7c2f780165d16db9f"
+ },
+ "traces_local_only": {
+  "dir": "data/eval_traces/pilot_dev (git-ignored)",
+  "files": 93,
+  "sha256_of_listing": "6eb8f4b98465084fef393372c434147064a4ce2c61a480592eb944fca46eaf28"
+ }
+}

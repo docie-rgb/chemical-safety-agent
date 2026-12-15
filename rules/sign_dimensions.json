@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "rule_set": "sign_dimensions",
+  "law": "산업안전보건법 시행규칙 별표 9 (안전보건표지의 기본모형, 제40조제1항 관련)",
+  "source_id": "L2",
+  "effective_date": "2026-12-08",
+  "source_url": "https://www.law.go.kr/법령/산업안전보건법시행규칙",
+  "visual_check": "2026-12-14 원본 PDF 도식 400 dpi 확대 확인",
+  "L_definition": {"op_text": "L은 안전·보건표지를 인식할 수 있거나 인식해야 할 안전거리를 말한다(L과 a, b, d, e, h, l은 같은 단위로 계산해야 한다)", "article": "별표 9 (참고) 1", "verification": "verified"},
+  "pictogram_area_note": {"op_text": "점선 안쪽에는 표시사항과 관련된 부호 또는 그림을 그린다", "article": "별표 9 (참고) 2", "verification": "verified"},
+  "pictogram_size_requirement": {"article": "시행규칙 제40조제3항", "op_text": "그림 또는 부호의 크기는 … 안전보건표지 전체 규격의 30퍼센트 이상", "min_ratio": 0.3, "op": "gte", "ambiguity": "면적 기준인지 길이(치수) 기준인지 미명시 → 두 기준 모두 계산, 판정은 review_required", "verification": "verified"},
+  "models": [
+    {
+      "model": 1, "name": "원형 금지표지", "display": "금지", "applies_to_annex7": "금지표지 101~108",
+      "dimension_variable": "d", "variable_meaning": "바깥 원의 지름(외경)",
+      "minimum": {"op": "gte", "coef": 0.025, "power": 1, "expr": "d ≧ 0.025L"},
+      "internal": [
+        {"var": "d1", "meaning": "빨간 테 안쪽 원의 지름", "relation": "eq", "coef": 0.8, "expr": "d1 = 0.8d"},
+        {"var": "d2", "meaning": "점선 원(그림 영역)의 지름", "relation": "open_range", "low": 0.7, "high": 0.8, "expr": "0.7d < d2 < 0.8d"},
+        {"var": "d3", "meaning": "45° 사선 띠의 폭", "relation": "eq", "coef": 0.1, "expr": "d3 = 0.1d"}
+      ],
+      "bar_angle_deg": 45,
+      "verification": "verified"
+    },
+    {
+      "model": "2T", "name": "삼각형 경고표지", "display": "경고", "applies_to_annex7": "경고표지 중 206~213, 215 (별표 6 그림·별표 7 색채 단서로 확인)",
+      "dimension_variable": "a", "variable_meaning": "정삼각형 바깥 밑변(한 변)의 길이. 내각 60°",
+      "minimum": {"op": "gte", "coef": 0.034, "power": 1, "expr": "a ≧ 0.034L"},
+      "internal": [
+        {"var": "a1", "meaning": "안쪽 테 삼각형의 밑변", "relation": "eq", "coef": 0.8, "expr": "a1 = 0.8a"},
+        {"var": "a2", "meaning": "내부 영역 삼각형의 밑변", "relation": "open_range", "low": 0.7, "high": 0.8, "expr": "0.7a < a2 < 0.8a"}
+      ],
+      "verification": "verified"
+    },
+    {
+      "model": "2D", "name": "마름모형 경고표지", "display": "경고", "applies_to_annex7": "경고표지 중 201~205, 214",
+      "dimension_variable": "a", "variable_meaning": "마름모의 꼭짓점-꼭짓점 대각선 길이(가로 폭 = 세로 높이). 변의 길이가 아님. 한 변 = a/√2",
+      "minimum": {"op": "gte", "coef": 0.025, "power": 1, "expr": "a ≧ 0.025L"},
+      "internal": [
+        {"var": "a1", "meaning": "안쪽 테 마름모의 대각선", "relation": "eq", "coef": 0.8, "expr": "a1 = 0.8a"},
+        {"var": "a2", "meaning": "내부 영역 마름모의 대각선", "relation": "open_range", "low": 0.7, "high": 0.8, "expr": "0.7a < a2 < 0.8a"}
+      ],
+      "verification": "verified"
+    },
+    {
+      "model": 3, "name": "원형 지시표지", "display": "지시", "applies_to_annex7": "지시표지 301~309",
+      "dimension_variable": "d", "variable_meaning": "바깥 원의 지름",
+      "minimum": {"op": "gte", "coef": 0.025, "power": 1, "expr": "d ≧ 0.025L"},
+      "internal": [{"var": "d1", "meaning": "점선 원(그림 영역)의 지름", "relation": "eq", "coef": 0.8, "expr": "d1 = 0.8d"}],
+      "verification": "verified"
+    },
+    {
+      "model": 4, "name": "정사각형 안내표지", "display": "안내", "applies_to_annex7": "안내표지 402~408",
+      "dimension_variable": "b", "variable_meaning": "정사각형 한 변",
+      "minimum": {"op": "gte", "coef": 0.0224, "power": 1, "expr": "b ≧ 0.0224L"},
+      "internal": [{"var": "b2", "meaning": "점선 정사각형(그림 영역) 한 변", "relation": "eq", "coef": 0.8, "expr": "b2 = 0.8b"}],
+      "verification": "verified"
+    },
+    {
+      "model": 5, "name": "직사각형 안내표지", "display": "안내", "applies_to_annex7": "별표 7은 출입금지표지 501~503을 기본모형 5로 표기",
+      "dimension_variable": ["l", "h"], "variable_meaning": "l: 가로 길이, h: 세로 높이, l2·h2: 점선 영역, e2: 여백",
+      "minimum": {"op": "gte", "coef": 0.0005, "power": 2, "expr": "l × h ≧ 0.0005L²"},
+      "constraints": [
+        {"expr": "h < l", "relation": "lt"},
+        {"expr": "h2 = 0.8h", "relation": "eq", "coef": 0.8},
+        {"expr": "h − h2 = l − l2 = 2e2", "relation": "eq"},
+        {"expr": "l/h = 1, 2, 4, 8 (4종류)", "relation": "in", "values": [1, 2, 4, 8]}
+      ],
+      "unresolved": [
+        {"issue_id": "M5-RATIO1", "description": "'h < l'(엄격 부등식)과 'l/h = 1'(h = l)이 동시에 기재되어 서로 모순. 비율 1은 계산하되 review_required로 반환하고 임의로 해소하지 않음"}
+      ],
+      "verification": "verified"
+    },
+    {
+      "model": 6, "name": "관계자외 출입금지 (규격 1)", "display": "관계자외 출입금지",
+      "fixed_minimum_cm": {"width": 40, "height": 25},
+      "zones": "모형 안쪽 A, B, C 3개 구역에 글씨 기재",
+      "text_minimum_cm": {"A": {"width": 4, "height": 5}, "B": {"width": 2.5, "height": 3}, "C": {"width": 3, "height": 3.5}},
+      "unresolved": [{"issue_id": "M67-SELECT", "description": "모형 6과 7 중 어느 것을 적용하는지 별표 9에 기준이 없음. 또한 별표 7은 501~503을 기본모형 5로 표기 → 사용자가 선택, review_required"}],
+      "verification": "verified"
+    },
+    {
+      "model": 7, "name": "관계자외 출입금지 (규격 2)", "display": "관계자외 출입금지",
+      "fixed_minimum_cm": {"width": 70, "height": 50},
+      "zones": "모형 안쪽 A, B, C 3개 구역에 글씨 기재",
+      "text_minimum_cm": {"A": {"width": 8, "height": 10}, "B": {"width": 6, "height": 6}, "C": {"width": 6, "height": 6}},
+      "unresolved": [{"issue_id": "M67-SELECT", "description": "모형 6과 동일"}],
+      "verification": "verified"
+    }
+  ],
+  "implementation_assumptions": [
+    "입력 L은 미터(m) 또는 밀리미터(mm)로 받고 내부 계산은 mm, Decimal 사용",
+    "최소 치수는 정확값과 1 mm 단위 올림값을 함께 반환(올림은 인쇄 편의, 법령 요구 아님)",
+    "open_range(0.7 < x < 0.8) 내부 치수의 그리기 기본값은 중앙값 0.75 — 선택값이며 법령 지정값 아님",
+    "그림 영역 = 점선 영역. 제40조③ 30% 검토는 '그림 영역 치수/전체 치수'(길이)와 '그림 영역 면적/전체 면적'(면적)을 모두 보고"
+  ]
+}
