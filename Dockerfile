@@ -20,7 +20,6 @@ ENV CSA_PUBLIC=1 \
     PORT=8000
 # Cloud mode stays off unless CSA_ALLOW_CLOUD=1, GEMINI_API_KEY (secret) and verified quotas in config/llm_quota.json.
 # Set CSA_SESSION_SECRET as a platform secret so sessions survive restarts.
-RUN mkdir -p /data && useradd -m appuser && chown -R appuser /data
-USER appuser
+RUN mkdir -p /data
 EXPOSE 8000
 CMD ["sh", "-c", "uvicorn app.main:app --host 0.0.0.0 --port ${PORT}"]
