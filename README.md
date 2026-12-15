@@ -45,6 +45,14 @@ MSDS(SDS) PDF를 받아 다음 순서로 처리한다:
 
 Recorded Demo 기록(`demo/replay/`)은 S01의 로컬 실행(qwen3.5:4b, 2026-12-14) 1건이다. 다른 예제는 Demo로 재생할 수 없고, Cloud가 켜졌을 때만 실제로 실행된다.
 
+## 공개 데모
+
+- 주소: https://chemical-safety-agent-production.up.railway.app (Railway, 계정 등록 없이 가상 사용자로 접속)
+- 2026-12-15 공개 URL 인수 시험 통과:
+  - 업로드·Local 거부, Cloud 차단, CSRF 거부
+  - S01 Recorded Demo: 질문 → 검토자 승인 거부·잘못된 해시 거부 → 승인자 승인 → 등록 → xlsx·PDF 생성 (한글 글꼴 NanumGothic 포함)
+  - 메모리 약 90 MiB
+
 ## 실행 방법 (설치형, Windows PowerShell)
 
 ```powershell
@@ -95,6 +103,7 @@ python -m venv .venv
 - 사용자 답변 검사는 형식·물리 범위만 본다. 그럴듯하게 틀린 값은 검출하지 못한다.
 - 안전표지 그림문자 이미지는 재배포 허가가 확인되지 않아 저장소에 포함하지 않는다(`assets/private/`, git 제외). 공개 배포의 표지 PDF에는 그림 없이 텍스트로 표시된다.
 - 스캔 PDF는 OCR이 없어 수동 입력으로 처리한다.
+- 공개 데모의 방문자는 하나의 가상 작업공간과 가상 검토자·승인자 계정을 함께 쓴다. 다른 방문자의 데모 실행을 보고 승인할 수 있다. 가상 자료만 다루는 교육용 PoC이므로 방문자별 격리는 구현하지 않았다. 작업공간 간 격리는 구현·시험되어 있다.
 
 ## 데이터·보안 규칙
 
